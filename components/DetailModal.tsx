@@ -959,10 +959,15 @@ export default function DetailModal({
                     {(() => {
                       const oe = d?.skills.find((sk) => sk.slot === "OverExalt");
                       if (!oe) return null;
-                      // Over-Exalt is a single effect layered on Exalt at 200 Aliemus.
-                      // It has no level of its own — it follows the Exalt level and is
-                      // unlocked by the Over-Exalt enlighten milestone (+4 / 8 copies).
+                      // Over-Exalt is a single effect layered on Exalt and costs double
+                      // the Exalt's Aliemus (100 → 200, 150 → 300, 200 → 400). It has no
+                      // level of its own — it follows the Exalt level and is unlocked by
+                      // the Over-Exalt enlighten milestone (+4 / 8 copies).
                       const exaltLevel = e?.skillLevels?.Exalt ?? 1;
+                      const exaltCost = Number(
+                        d?.skills.find((sk) => sk.slot === "Exalt")?.cost ?? 100
+                      );
+                      const oeCost = (Number.isFinite(exaltCost) && exaltCost > 0 ? exaltCost : 100) * 2;
                       const unlocked = total >= 8;
                       const oeUp = applySkillUpgrades(
                         oe.descriptionTemplate,
@@ -983,7 +988,7 @@ export default function DetailModal({
                               Over-Exalt
                             </span>
                             <span className="text-[12px] text-[var(--text-dim)]">
-                              follows Exalt Lv{exaltLevel} · fires at 200 Aliemus
+                              follows Exalt Lv{exaltLevel} · fires at {oeCost} Aliemus
                             </span>
                             {!unlocked && (
                               <span className="ml-auto text-[12px] text-[var(--text-dim)]">
