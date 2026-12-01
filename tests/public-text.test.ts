@@ -61,3 +61,34 @@ describe('publicNote', () => {
   })
 })
 
+
+describe('meta and pull suggestions', () => {
+  it('curated lineup notes carry no names, sources or hearsay', async () => {
+    const { getMetaTeams } = await import('@/lib/db')
+    const offenders = getMetaTeams()
+      .teams.filter((t) => hasInternalSource(t.notes) || HEARSAY.test(t.notes) || /Source:/i.test(t.notes))
+      .map((t) => t.name)
+    expect(offenders).toEqual([])
+  })
+
+  it('meta lineup output never exposes where a lineup came from', async () => {
+    const db = await import('@/lib/db')
+    const { buildMetaAdvice } = await import('@/lib/pull-advice')
+    const { fullRoster } = await import('./helpers')
+    const advice = buildMetaAdvice(
+      db.getAwakeners(),
+      db.getWheels(),
+      db.getBisData(),
+      db.getMetaTeams().teams,
+      fullRoster(),
+      db.getWheelStarFloors(),
+      db.getPosses(),
+      db.getAcquisitionCatalog()
+    )
+    const json = JSON.stringify(advice)
+    expect(json).not.toMatch(/"source"\s*:/)
+    expect(json).not.toMatch(/"metaSource"\s*:/)
+    expect(hasInternalSource(json)).toBe(false)
+    expect(json).not.toMatch(/Community rank/)
+  })
+})

@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import { generateTeams } from '@/lib/generate'
-import { buildCandidateTeam, hasVariantConflict } from '@/lib/filter'
-import { getAwakeners, getWheels, getPosses, getCovenants, getTierLists } from '@/lib/db'
+import { buildCandidateTeam } from '@/lib/filter'
+import { getAwakeners, getWheels, getPosses, getCovenants, getTierLists, getMetaTeams } from '@/lib/db'
 import { fullRoster } from './helpers'
 
 const awk = getAwakeners()
@@ -52,22 +52,20 @@ describe('Tulu: Godking content drop is synced', () => {
   })
 })
 
-describe('Tulu and Tulu: Godking are one character', () => {
-  it('flags the pair as a variant conflict', () => {
-    expect(hasVariantConflict([idByName('Tulu'), idByName('Tulu: Godking')], awk)).toBe(true)
+describe('Tulu and Tulu: Godking can share a team', () => {
+  const lemurianComp = ['Tulu: Godking', 'Murphy: Fauxborn', 'Miryam', 'Tulu'].map(idByName)
+
+  it('generates the Lemurian team with both Tulus when they are pinned', () => {
+    const pins = [idByName('Tulu: Godking'), idByName('Tulu')]
+    const res = generateTeams({ roster: fullRoster(), mode: 'single', options: { pinnedIds: pins } as any })
+    expect(res.teams.length).toBeGreaterThan(0)
+    for (const t of res.teams) expect(teamIds(t)).toEqual(expect.arrayContaining(pins))
   })
 
-  it('never fields both, even with Godking pinned', () => {
-    const res = generateTeams({
-      roster: fullRoster(),
-      mode: 'single',
-      options: { pinnedIds: ['awakener-0063'] } as any,
-    })
-    expect(res.teams.length).toBeGreaterThan(0)
-    for (const t of res.teams) {
-      expect(teamIds(t)).toContain('awakener-0063')
-      expect(hasVariantConflict(teamIds(t), awk)).toBe(false)
-    }
+  it('ships the curated Godking / GMurphy / Miryam / Tulu lineup', () => {
+    const comp = getMetaTeams().teams.find((t) => t.awakenerIds.includes('awakener-0063'))
+    expect(comp).toBeDefined()
+    expect([...comp!.awakenerIds].sort()).toEqual([...lemurianComp].sort())
   })
 })
 
@@ -86,9 +84,11 @@ describe('Lemurian suggestions read from the data', () => {
     expect(hint).toMatch(/Miryam/)
   })
 
-  it('does not offer either Tulu form when Tulu is already on the team', () => {
+  it('still offers Godking when base Tulu is already on the team', () => {
     const hint = hintFor(['Murphy: Fauxborn', 'Tulu', 'Thais', 'Aigis'])
     expect(hint).toBeDefined()
-    expect(hint!.split('Lemurian options:')[1]).not.toMatch(/Tulu/)
+    const options = hint!.split('Lemurian options:')[1]
+    expect(options).toMatch(/Tulu: Godking/)
+    expect(options).not.toMatch(/(^|, )Tulu(,|\.|$)/)
   })
 })

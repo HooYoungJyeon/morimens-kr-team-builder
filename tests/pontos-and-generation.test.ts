@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import { generateTeams } from '@/lib/generate'
-import { baseCharacterName, hasVariantConflict } from '@/lib/filter'
+import { baseCharacterName } from '@/lib/filter'
 import { getAwakeners, getWheels, getPosses } from '@/lib/db'
 import { fullRoster } from './helpers'
 
@@ -38,39 +38,20 @@ describe('Pontos content drop is synced', () => {
   })
 })
 
-describe('variant exclusion — one base character per team', () => {
+describe('variants may share a team', () => {
   it('name prefix identifies the base character', () => {
     expect(baseCharacterName(awk[idByName('Ramona: Timeworn')])).toBe('Ramona')
     expect(baseCharacterName(awk[idByName('Ramona')])).toBe('Ramona')
     expect(baseCharacterName(awk[idByName('Murphy: Fauxborn')])).toBe('Murphy')
-    expect(
-      hasVariantConflict([idByName('Ramona'), idByName('Ramona: Timeworn')], awk)
-    ).toBe(true)
   })
 
-  it('no generated team fields two variants of the same character', () => {
-    const r = fullRoster()
-    for (const mode of ['single', 'dtide'] as const) {
-      const res = generateTeams({ roster: r, mode })
-      for (const t of res.teams) {
-        expect(hasVariantConflict(teamIds(t), awk)).toBe(false)
-      }
-    }
+  it('fields a character beside their own variant when both are pinned', () => {
+    const pins = [idByName('Ramona'), idByName('Ramona: Timeworn')]
+    const res = generateTeams({ roster: fullRoster(), mode: 'single', options: { pinnedIds: pins } as any })
+    expect(res.teams.length).toBeGreaterThan(0)
+    for (const t of res.teams) expect(teamIds(t)).toEqual(expect.arrayContaining(pins))
   })
 
-  it('pinning Ramona never brings Ramona: Timeworn onto the same team', () => {
-    const res = generateTeams({
-      roster: fullRoster(),
-      mode: 'single',
-      options: { pinnedIds: [idByName('Ramona')], maxResults: 4 },
-    })
-    for (const t of res.teams) {
-      const ids = teamIds(t)
-      if (ids.includes(idByName('Ramona'))) {
-        expect(ids).not.toContain(idByName('Ramona: Timeworn'))
-      }
-    }
-  })
 })
 
 describe('Generate rotates instead of repeating', () => {
@@ -458,19 +439,15 @@ describe('MRMS corrections — Propagation comp, isolated carry, D-Tide tier fil
     }
   })
 
-  it('every curated comp is legal: 4 unique units, <=2 realms, no variant clash', async () => {
+  it('every curated comp is legal: 4 unique units, <=2 realms', async () => {
     const { getMetaTeams } = await import('@/lib/db')
-    const { hasVariantConflict, getRealmsInTeam } = await import('@/lib/filter')
+    const { getRealmsInTeam } = await import('@/lib/filter')
     for (const t of getMetaTeams().teams) {
       expect(t.awakenerIds, `${t.name} is not four units`).toHaveLength(4)
       expect(new Set(t.awakenerIds).size, `${t.name} repeats a unit`).toBe(4)
       for (const id of t.awakenerIds) {
         expect(awk[id], `${t.name} references unknown ${id}`).toBeDefined()
       }
-      expect(
-        hasVariantConflict(t.awakenerIds, awk),
-        `${t.name} fields two variants of one character`
-      ).toBe(false)
       expect(
         getRealmsInTeam(t.awakenerIds, awk).length,
         `${t.name} spans more than two realms`

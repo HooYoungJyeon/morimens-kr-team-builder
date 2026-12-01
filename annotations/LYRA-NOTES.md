@@ -1134,8 +1134,8 @@ annotation and BiS are read off the kit text alone. Calls that are yours:
   event Mythics. It is a broadly useful Keyflare Rouse wheel, so pull it back
   out if you want it as generic filler.
 - The GMurphy Lemurian hint listed "Faros, Goliath, Miryam, Tulu" as a string.
-  It now reads Lemurians from the data and skips any base character already on
-  the team, so Godking appears and Tulu/Godking never suggest each other.
+  It now reads Lemurians from the data and skips only units already on the
+  team, so Godking appears (including beside base Tulu; see below).
 
 ### Handbook re-transcription (site source, mythaglibrary/website @ 4b927f3)
 
@@ -1185,3 +1185,44 @@ annotation) so they are live in scoring; `check-annotation-drift` stays at the
   list in realm-rewrite.test.ts would need her added too.
 - **Pontos** is listed under Benthos: Aequor on mythag.net but SKeyDB gives
   him no Divine Realm tag. Left as-is.
+
+### Later the same day — variant rule lifted, Gtulu lineup, public-text pass
+
+**Variants can share a team.** Felix confirmed in-game that a character and
+their variant can be fielded together (Tulu + Tulu: Godking, Helot + Helot:
+Catena, and so on). This reverses the old rule recorded above and in the
+meta-teams `_note` (the "B05 slot" claim). The generator and pull-advice
+legality check no longer reject variant pairs, `hasVariantConflict` is gone,
+and the tests that pinned exclusivity now pin the opposite.
+`baseCharacterName` stays for display grouping only.
+
+**Gtulu's best team is Tulu: Godking / Murphy: Fauxborn / Miryam / Tulu**
+(Felix). Added as a curated arc2 lineup, which also lets it bypass the
+one-carry and one-Assault heuristics it breaks (Godking and GMurphy are both
+main_dps; both Tulus are Assault). It generates second in single mode and as
+the first D-Tide board on a full roster. Tulu and Godking now list each other,
+and GHelot lists Helot, as her guide does.
+
+**Handbook guides from 11/21 and 11/28.** Tawil, GHelot and Horla (11/21);
+Murphy, Salvador, Sorel and Wanda (11/28). Additive only:
+
+- Salvador + Vortice, Caraboo
+- Sorel + GMurphy; posse Voracious Resolve
+- Wanda + Caecus, Pandia; posses Ephemeral Eternity, Festival of Tides
+- Tawil + "24", Lotan, GDoll, Vortice; posses Festival of Tides, All of Her;
+  breakpoint E3 added (guide: E2, E3, OE)
+- GHelot + Arachne, Celeste, Helot
+- Horla breakpoints E3 and OE added (guide: E1, E2, E3, OE)
+
+Not applied: Murphy's guide now lists only E1 as a stopping point; the
+annotation keeps E1 and OE. Your call whether OE comes off.
+
+**Public text.** Meta lineup notes were rewritten as plain statements with no
+names, sources or "Source:" lines (unslop-text version applied; the
+felix-voice alternative is in the handoff). `/api/meta-advice` no longer
+returns `source`, generated teams no longer carry `metaSource`, lineup notes
+pass through `publicNote`, pull reasons say "Ranked B as support" instead of
+"Community rank", and the synergy row of the score breakdown no longer cites
+annotations/awakeners.json. `tests/public-text.test.ts` now fails if any of
+that comes back. The `source` field stays in the admin meta-teams file for
+internal reference; "Felix — community curation" became "Maintainer curation".

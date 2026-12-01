@@ -12,6 +12,7 @@ Read as: `viabilityFloor` is the cheapest point a unit is worth fielding at,
 play, and the last breakpoint is the stopping point past which further copies
 are a luxury. **/
 
+import { publicNote } from './public-text'
 import type {
   EnrichedAwakener,
   EnrichedWheel,
@@ -27,7 +28,6 @@ import { getAwakenerEntry, getWheelEntry } from './roster'
 import {
   buildCandidateTeam,
   isValidRealmComposition,
-  hasVariantConflict,
 } from './filter'
 import {
   itemsForAwakener,
@@ -131,7 +131,6 @@ export interface BreakpointAdvice {
 export interface MetaLineupStatus {
   name: string
   realm: string
-  source?: string
   notes: string
   awakenerIds: string[]
   awakenerNames: string[]
@@ -293,8 +292,8 @@ const POOL_CAP = 28
 
 /**
  * The subset of the generator's legality rules that are real game constraints
- * rather than engine heuristics: at most two distinct realms, and never two
- * variants of the same base character. Coverage and class-limit heuristics are
+ * rather than engine heuristics: at most two distinct realms. A character and
+ * their variant may share a team. Coverage and class-limit heuristics are
  * deliberately left out — a hypothetical team is allowed to be badly shaped,
  * but it is not allowed to be unfieldable.
  */
@@ -302,7 +301,7 @@ function isLegalLineup(
   ids: string[],
   awakeners: Record<string, EnrichedAwakener>
 ): boolean {
-  return isValidRealmComposition(ids, awakeners) && !hasVariantConflict(ids, awakeners)
+  return isValidRealmComposition(ids, awakeners)
 }
 
 /**
@@ -549,7 +548,7 @@ export function buildPullTargets(
     const best = bestRankFor(ann)
     if (best) {
       reasons.push(
-        `Community rank ${best.rank} as ${best.role.toLowerCase()}` +
+        `Ranked ${best.rank} as ${best.role.toLowerCase()}` +
           (best.floor ? `, at ${best.floor}` : '')
       )
     }
@@ -715,7 +714,6 @@ export function buildWheelTargets(
 export interface MetaLineupStatus {
   name: string
   realm: string
-  source?: string
   notes: string
   awakenerIds: string[]
   awakenerNames: string[]
@@ -818,7 +816,6 @@ export function buildMetaLineupStatus(
 
       const candidate = buildCandidateTeam(team.awakenerIds, awakeners, ideal)
       candidate.metaName = team.name
-      candidate.metaSource = team.source
       const recommendation = buildTeamRecommendation(
         candidate,
         i + 1,
@@ -833,8 +830,7 @@ export function buildMetaLineupStatus(
       return {
         name: team.name,
         realm: team.realm,
-        source: team.source,
-        notes: team.notes,
+        notes: publicNote(team.notes) ?? '',
         awakenerIds: team.awakenerIds,
         awakenerNames: team.awakenerNames,
         ownedCount,

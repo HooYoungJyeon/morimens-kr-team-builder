@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest'
 import { buildPullTargets } from '@/lib/pull-advice'
 import { generateTeams } from '@/lib/generate'
 import { buildTeamRecommendation } from '@/lib/assign'
-import { buildCandidateTeam, getRealmsInTeam, baseCharacterName } from '@/lib/filter'
+import { buildCandidateTeam, getRealmsInTeam } from '@/lib/filter'
 import { getAwakeners, getPosses } from '@/lib/db'
 import { fullRoster, awakenerIdByName } from './helpers'
 import type { UserRoster } from '@/lib/types'
@@ -41,17 +41,6 @@ describe('Meta tab pull targets are fieldable lineups', () => {
         realms.length,
         `${target.name} → ${target.bestTeam.awakenerNames.join(', ')} spans ${realms.join('/')}`
       ).toBeLessThanOrEqual(2)
-    }
-  })
-
-  it('never proposes two variants of the same base character', () => {
-    for (const target of targets) {
-      if (!target.bestTeam) continue
-      const bases = target.bestTeam.awakenerIds.map((id) => baseCharacterName(awakeners[id]))
-      expect(
-        new Set(bases).size,
-        `${target.name} → ${target.bestTeam.awakenerNames.join(', ')}`
-      ).toBe(bases.length)
     }
   })
 

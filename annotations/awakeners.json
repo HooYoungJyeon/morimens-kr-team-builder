@@ -673,7 +673,9 @@
       "awakener-0048",
       "awakener-0003",
       "awakener-0023",
-      "awakener-0024"
+      "awakener-0024",
+      "awakener-0056",
+      "awakener-0009"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E3",
@@ -868,7 +870,9 @@
     "viabilityFloor": "E1",
     "enlightenBreakpoints": [
       "E1",
-      "E2"
+      "E2",
+      "E3",
+      "OE"
     ],
     "keySkillSlots": [],
     "keyTalents": [],
@@ -1594,7 +1598,9 @@
       "awakener-0048",
       "awakener-0054",
       "awakener-0024",
-      "awakener-0057"
+      "awakener-0057",
+      "awakener-0055",
+      "awakener-0060"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1674,7 +1680,8 @@
       "awakener-0040",
       "awakener-0048",
       "awakener-0028",
-      "awakener-0009"
+      "awakener-0009",
+      "awakener-0035"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1686,7 +1693,8 @@
     ],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0011"
+      "posse-0011",
+      "posse-0040"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -1724,12 +1732,17 @@
       "awakener-0035",
       "awakener-0043",
       "awakener-0026",
-      "awakener-0057"
+      "awakener-0057",
+      "awakener-0001",
+      "awakener-0031",
+      "awakener-0018",
+      "awakener-0055"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E2",
     "enlightenBreakpoints": [
       "E2",
+      "E3",
       "OE"
     ],
     "keySkillSlots": [
@@ -1737,7 +1750,9 @@
     ],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0004"
+      "posse-0004",
+      "posse-0025",
+      "posse-0022"
     ],
     "isDivineRealm": false,
     "tier": "A",
@@ -1832,7 +1847,8 @@
       "awakener-0035",
       "awakener-0021",
       "awakener-0005",
-      "awakener-0057"
+      "awakener-0057",
+      "awakener-0063"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1906,7 +1922,9 @@
       "awakener-0012",
       "awakener-0001",
       "awakener-0053",
-      "awakener-0057"
+      "awakener-0057",
+      "awakener-0006",
+      "awakener-0039"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1918,7 +1936,9 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0013"
+      "posse-0013",
+      "posse-0012",
+      "posse-0025"
     ],
     "isDivineRealm": false,
     "tier": "C",
@@ -2542,7 +2562,8 @@
       "awakener-0021",
       "awakener-0017",
       "awakener-0055",
-      "awakener-0058"
+      "awakener-0058",
+      "awakener-0050"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -2575,6 +2596,10 @@
       {
         "partnerId": "awakener-0032",
         "reason": "Lemurian Aliemus and Weakness/Vulnerable support that fills the turns before his Resonance cards are online"
+      },
+      {
+        "partnerId": "awakener-0050",
+        "reason": "Base Tulu's Exalt raises the Tentacle DMG and crit that World-Drowning Tide hits with, and he is a fourth Lemurian for the Soulforge Aliemus bonus"
       }
     ],
     "divineRealmNote": "Lightless Bottom turns Aequor into Benthos: Aequor, the same rewrite Murphy: Fauxborn and Vortice bring. Stances become stronger Benthos versions on a 3-turn cooldown and Realm Mastery counts as Benthos: Aequor Mastery.",

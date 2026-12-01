@@ -53,30 +53,15 @@ export function isValidRealmComposition(
 }
 
 /**
- * Base character behind a variant. "Ramona: Timeworn" and "Ramona" are the
- * same character in-game and can never share a team; likewise Doll / Doll:
- * Inferno, Helot / Helot: Catena, Murphy / Murphy: Fauxborn. SKeyDB encodes
- * variants as "<Base>: <Epithet>", so the name prefix is the identity.
+ * Base character behind a variant. "Ramona: Timeworn" and "Ramona" share a
+ * base; SKeyDB encodes variants as "<Base>: <Epithet>", so the name prefix is
+ * the identity. A character and their variant can be fielded together, so this
+ * is used for display grouping only, never to reject a lineup.
  */
 export function baseCharacterName(awakener: EnrichedAwakener | undefined): string {
   const name = awakener?.name ?? ''
   const idx = name.indexOf(':')
   return (idx === -1 ? name : name.slice(0, idx)).trim()
-}
-
-/** True when two team members are variants of the same base character. */
-export function hasVariantConflict(
-  awakenerIds: string[],
-  awakeners: Record<string, EnrichedAwakener>
-): boolean {
-  const seen = new Set<string>()
-  for (const id of awakenerIds) {
-    const base = baseCharacterName(awakeners[id])
-    if (!base) continue
-    if (seen.has(base)) return true
-    seen.add(base)
-  }
-  return false
 }
 
 // At most one ASSAULT-class unit per team. Each carry is so resource-hungry
@@ -367,16 +352,15 @@ export function isLemurian(awakener: EnrichedAwakener): boolean {
 
 /**
  * Lemurians not already on the team, read from the data so a new Lemurian
- * (Tulu: Godking) shows up without a code change. Variants of a base character
- * already on the team are left out, since they could never join it.
+ * (Tulu: Godking) shows up without a code change.
  */
 function lemurianOptions(
   awakenerIds: string[],
   awakeners: Record<string, EnrichedAwakener>
 ): string {
-  const onTeam = new Set(awakenerIds.map((id) => baseCharacterName(awakeners[id])))
+  const onTeam = new Set(awakenerIds)
   return Object.values(awakeners)
-    .filter((a) => isLemurian(a) && !onTeam.has(baseCharacterName(a)))
+    .filter((a) => isLemurian(a) && !onTeam.has(a.id))
     .map((a) => a.name)
     .sort()
     .join(', ')
@@ -585,7 +569,7 @@ export function buildCandidateTeam(
         label: 'Synergy',
         value: synergyBonus,
         detail:
-          'Credit for annotated pairings between members: shared realm mechanics, named key pairings, and complementary roles. Drawn from annotations/awakeners.json, so a missing edge here means a missing annotation rather than a missing interaction in the game.',
+          'Credit for known pairings between members: shared realm mechanics, named key pairings, and complementary roles. A pairing that is not listed may still work in the game.',
       },
       {
         label: 'Chaos splash',
@@ -667,7 +651,7 @@ export interface FilterOptions {
   excludeTeamKeys?: string[]
   // Last-resort D-Tide padding: drop the engine heuristics (DPS+sustain
   // requirement, one-ASSAULT cap) so a shallow roster can still field five
-  // teams. Real game rules (realm mixing, variant exclusivity) always hold;
+  // teams. Real game rules (realm mixing) always hold;
   // any gaps still show on the team card.
   relaxCoverage?: boolean
   // D-Tide only: per-board pins, index-aligned with the five teams. Each
@@ -747,9 +731,6 @@ export function generateCandidateTeams(
 
     // Realm validity
     if (!isValidRealmComposition(teamIds, awakeners)) continue
-
-    // Same base character twice (e.g. Ramona + Ramona: Timeworn) is illegal.
-    if (hasVariantConflict(teamIds, awakeners)) continue
 
     // Class limits (no more than one ASSAULT unit). Like minimum coverage,
     // this is an engine heuristic rather than a game rule — the D-Tide

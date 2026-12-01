@@ -83,7 +83,6 @@ function metaCandidates(
     }
     const cand = buildCandidateTeam(ids, awakeners, roster)
     cand.metaName = t.name
-    cand.metaSource = t.source
     // A curated comp is known-good, but that edge should track how built the
     // team actually is. We scale the bonus by the team's average viability, so a
     // fully-invested meta comp still leads while an owned-but-unleveled one (a

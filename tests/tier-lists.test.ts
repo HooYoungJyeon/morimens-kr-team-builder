@@ -141,7 +141,7 @@ describe('rank integration', () => {
     expect(targets.length).toBeGreaterThan(0)
     expect(targets.some((t) => t.dpsRank || t.supportRank)).toBe(true)
     expect(
-      targets.some((t) => t.reasons.some((r) => /Community rank/.test(r)))
+      targets.some((t) => t.reasons.some((r) => /^Ranked (S|A|B\+?|C\+?) as /.test(r)))
     ).toBe(true)
 
     const advice = buildBreakpointAdvice(awakeners, roster)

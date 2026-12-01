@@ -1,8 +1,8 @@
 {
-  "_note": "Curated reference compositions. This list is hand-picked and deliberately short \u2014 it is the canonical set, not a survey. It feeds two things: the Meta Lineups section of the Meta tab, and the curated-comp bonus in lib/generate.ts, so adding a team here makes the generator prefer it. Validated: every team is 4 unique awakeners, spans at most 2 distinct realms (Chaos counts toward that cap), and contains no two variants of the same base character (Helot / Helot: Catena share the in-game slot B05 and can never be fielded together \u2014 see LYRA-NOTES). All IDs verified against SKeyDB.",
+  "_note": "Curated reference compositions. This list is hand-picked and deliberately short — it is the canonical set, not a survey. It feeds two things: the Meta Lineups section of the Meta tab, and the curated-comp bonus in lib/generate.ts, so adding a team here makes the generator prefer it. Validated: every team is 4 unique awakeners, spans at most 2 distinct realms (Chaos counts toward that cap),. All IDs verified against SKeyDB. A character and their variant (Tulu and Tulu: Godking, Helot and Helot: Catena) can be fielded together. Notes here are shown to players: write them as plain statements with no names, sources or attributions.",
   "teams": [
     {
-      "name": "Kathigu-Ra \u2014 Ultra (Chaos+Ultra)",
+      "name": "Kathigu-Ra — Ultra (Chaos+Ultra)",
       "awakenerIds": [
         "awakener-0027",
         "awakener-0010",
@@ -17,10 +17,10 @@
       ],
       "realm": "ULTRA",
       "source": "Mythag Compendium Meta Team Comp",
-      "notes": "Kathigu-Ra DPS with Ultra support (Clementine/Horla weakness+vulnerable+Ultra access, Tinct buffs). Realm: CHAOS+ULTRA. Alternates (swap-ins if missing pieces): Ryker, Karen, Castor. Source: Mythag Compendium Meta Team Comp."
+      "notes": "Kathigu-Ra is the main DPS. Horla inflicts Weakness and Vulnerable and grants team-wide Crit, Clementine inflicts Psychic Trauma or Phobic Fixation and stacks STR, and Tinct grants Temporary Crit Rate and reduces Arithmetica costs for Kathigu-Ra's Combust cycles. Swap-ins: Ryker, Karen, Castor."
     },
     {
-      "name": "Tawil \u2014 Pure Chaos (Monowil)",
+      "name": "Tawil — Pure Chaos (Monowil)",
       "awakenerIds": [
         "awakener-0047",
         "awakener-0043",
@@ -35,10 +35,10 @@
       ],
       "realm": "CHAOS",
       "source": "Mythag Compendium Meta Team Comp",
-      "notes": "Tawil pure-Chaos carry (\"Monowil\") \u2014 aliemus/keyflare engine for endless exalts. Realm: CHAOS. Alternates (swap-ins if missing pieces): Ramona: Timeworn, Ogier, Ramona. Source: Mythag Compendium Meta Team Comp."
+      "notes": "Tawil carries a pure Chaos team, which can use dual Posse every turn. Ryker draws cards and grants Crit, Hameln generates Arithmetica and copies cards, and Karen banks Arithmetica with her Exalt to fuel Tawil's Wing cards. Swap-ins: Ramona: Timeworn, Ogier, Ramona."
     },
     {
-      "name": "Liz \u2014 Chaos (Ultra+Chaos)",
+      "name": "Liz — Chaos (Ultra+Chaos)",
       "awakenerIds": [
         "awakener-0030",
         "awakener-0029",
@@ -53,7 +53,7 @@
       ],
       "realm": "CHAOS",
       "source": "Mythag Compendium Meta Team Comp",
-      "notes": "Liz poison DPS with Chaos poison support and Clementine Ultra buffs. Realm: CHAOS+ULTRA. Source: Mythag Compendium Meta Team Comp."
+      "notes": "Liz inflicts heavy Poison with Deadly Flames once her Exalt is set up. GDoll grants Aliemus and DMG Amplification, Lily provides team sustain through shields and heals, and Clementine stacks STR."
     },
     {
       "name": "Poison (Chaos+Caro)",
@@ -71,10 +71,10 @@
       ],
       "realm": "CARO",
       "source": "Cheri New Player Handbook",
-      "notes": "Poison archetype: Xu applies/triggers, Nymphaea instant trigger, GDoll aliemus/weakness, Faint sustain. Realm: CHAOS+CARO. Source: Cheri New Player Handbook."
+      "notes": "Xu inflicts and triggers Poison and stacks Spellbound, Nymphaea's Exalt triggers Poison instantly, GDoll grants Aliemus and inflicts Weakness at E1, and Faint provides team sustain through Death Resistance, shields and heals."
     },
     {
-      "name": "Pollux \u2014 Pure Ultra",
+      "name": "Pollux — Pure Ultra",
       "awakenerIds": [
         "awakener-0008",
         "awakener-0041",
@@ -89,10 +89,10 @@
       ],
       "realm": "ULTRA",
       "source": "Mythag Compendium Meta Team Comp",
-      "notes": "Pollux scaling combo DPS (core Castor) with Ultra weak/vuln support. Realm: ULTRA. Alternates (swap-ins if missing pieces): Tinct, Winkle, Hameln. Source: Mythag Compendium Meta Team Comp."
+      "notes": "Pollux is the main DPS, strengthening Atonement by Pain after every fight in the exploration. Castor provides team shields and inflicts Corrosion, Horla inflicts Weakness and Vulnerable, and Clementine stacks STR. Swap-ins: Tinct, Winkle, Hameln."
     },
     {
-      "name": "Arachne \u2014 Singularity Ultra",
+      "name": "Arachne — Singularity Ultra",
       "awakenerIds": [
         "awakener-0056",
         "awakener-0008",
@@ -107,11 +107,11 @@
       ],
       "realm": "ULTRA",
       "source": "Cheri New Player Handbook",
-      "notes": "Mono-Ultra. Arachne Singularity carry with Daffodil/Castor and Jenkin crit buffs. Realm: ULTRA. Source: Cheri New Player Handbook.",
+      "notes": "Arachne brings Singularity: Ultra, buffing command cards and granting DMG Amplification. Daffodil generates Temporary Counter and Poison with Thousand Mirages, Castor provides team shields and inflicts Corrosion, and Jenkin grants Crit Rate and Crit DMG.",
       "tier": "S"
     },
     {
-      "name": "Doresain \u2014 Caro core",
+      "name": "Doresain — Caro core",
       "awakenerIds": [
         "awakener-0014",
         "awakener-0040",
@@ -126,10 +126,10 @@
       ],
       "realm": "CARO",
       "source": "Mythag Compendium Meta Team Comp",
-      "notes": "Doresain Corpse-stacking DPS (sole assault); Pickman builds STR, Thais enables embryo/copies, Saya provides corrosion + Aliemus battery. Realm: CARO. Alternates (swap-ins if Saya is missing): Aigis, then Faint. Source: Mythag Compendium Meta Team Comp."
+      "notes": "Doresain executes the lowest-HP enemy with STR-scaling hits. Pickman stacks Temporary STR and raises Exalt Final DMG, Thais generates embryos and copies cards, and Saya inflicts Corrosion and grants Aliemus. Without Saya, use Aigis, then Faint."
     },
     {
-      "name": "Sorel \u2014 Caro core",
+      "name": "Sorel — Caro core",
       "awakenerIds": [
         "awakener-0046",
         "awakener-0048",
@@ -143,11 +143,11 @@
         "Faint"
       ],
       "realm": "CARO",
-      "source": "Felix \u2014 community curation",
-      "notes": "Sorel does serious damage but is wholly dependent on being fed, so the other three exist to enable her. Thais is the embryo and Aliemus engine she scales on, Pickman stacks temporary STR onto her burst turn while generating embryos of his own, and Faint keeps a low-HP-scaling carry alive through hits that would otherwise end the run. Pure Caro."
+      "source": "Maintainer curation",
+      "notes": "Sorel deals high damage through Infinite Devour, which wants many embryos consumed at Exalt. Thais generates embryos and Aliemus, Pickman stacks Temporary STR and generates embryos, and Faint provides team sustain through Death Resistance, shields and heals."
     },
     {
-      "name": "Mouchette \u2014 Strike (Chaos+Caro)",
+      "name": "Mouchette — Strike (Chaos+Caro)",
       "awakenerIds": [
         "awakener-0033",
         "awakener-0023",
@@ -161,11 +161,11 @@
         "Thais"
       ],
       "realm": "CARO",
-      "source": "Felix \u2014 community curation",
-      "notes": "Strike hypercarry built around Mouchette, whose damage is among the highest in the game but who folds without breathing room. Helot is the multiplier: his Exalt draws two Strikes and raises all Strike damage for the turn. Aigis buys the turn Mouchette needs \u2014 her petrify is effectively a free round against a glass cannon \u2014 while feeding Keyflare and embryos. Thais covers the rest, generating embryos, Aliemus and Keyflare and copying cards. Realm: CHAOS+CARO."
+      "source": "Maintainer curation",
+      "notes": "Mouchette is the main DPS, built around Strikes. Helot's Exalt raises Strike Final DMG for the turn and draws Strikes on Devour, Aigis's Petrify provides a free turn and her Exalt inflicts Vulnerable, and Thais generates embryos, Aliemus and Keyflare."
     },
     {
-      "name": "Pontos \u2014 Discard (Aequor+Caro)",
+      "name": "Pontos — Discard (Aequor+Caro)",
       "awakenerIds": [
         "awakener-0011",
         "awakener-0005",
@@ -180,10 +180,10 @@
       ],
       "realm": "AEQUOR",
       "source": "Experimental log: Pontos",
-      "notes": "Pontos' best home \u2014 the discard core cycles to his cards constantly (Corposant's discard engine stacks STR/Tentacle DMG, Aurita is the multihit payoff enjoying his crit DMG buff), and at E3 Aftershock makes the team cheap on Arithmetica. Saya brings Corrosion and 0-cost copies whose goo cleans up on discard. Pontos covers the comp's squishiness with shields and AOE STR down. Realm: AEQUOR+CARO. Source: Experimental log: Pontos."
+      "notes": "Pontos anchors a discard team. Corposant discards and redraws to trigger Aftershock and stack STR and Tentacle DMG, Aurita's multihits trigger Tentacle attacks, and Saya inflicts Corrosion. Pontos provides team shields and temporarily reduces all enemies' STR."
     },
     {
-      "name": "Vortice \u2014 Divine Aequor",
+      "name": "Vortice — Divine Aequor",
       "awakenerIds": [
         "awakener-0055",
         "awakener-0034",
@@ -198,11 +198,11 @@
       ],
       "realm": "AEQUOR",
       "source": "Cheri New Player Handbook",
-      "notes": "Mono-Aequor. Vortice ramping AOE DPS (needs Drowned Innocence posse + Reload!/soulforge); defensive Aequor teammates stall while she ramps, Celeste revive. Realm: AEQUOR. Source: Cheri New Player Handbook.",
+      "notes": "Vortice brings Benthos: Aequor and ramps into AOE damage with her Drowned Innocence posse. Murphy reduces enemy damage and converts incoming hits to Sacrifice, Sanga provides team shields, and Celeste's Exalt revives the team once per battle.",
       "tier": "A"
     },
     {
-      "name": "Murphy: Fauxborn \u2014 Lemurian (Astral Reign only)",
+      "name": "Murphy: Fauxborn — Lemurian (Astral Reign only)",
       "awakenerIds": [
         "awakener-0035",
         "awakener-0032",
@@ -217,7 +217,26 @@
       ],
       "realm": "AEQUOR",
       "source": "Mythag Compendium Meta Team Comp",
-      "notes": "All-Lemurian GMurphy team; Soulforge scales with 3 other Lemurians (max HP/shield). Arc-2 only \u2014 Lemurian Soulforge is inert in Faded Legacy. Realm: AEQUOR. Alternates (swap-ins if missing pieces): Faros, Thais, Murphy. Source: Mythag Compendium Meta Team Comp.",
+      "notes": "GMurphy is the main DPS. Three other Lemurians unlock her full Soulforge bonus to Max HP and shields. Miryam inflicts Weakness and Vulnerable and grants Aliemus, Goliath stacks Temporary STR, and Tulu boosts Tentacle DMG and Crit Rate. Astral Reign only. Swap-ins: Faros, Thais, Murphy.",
+      "arcContext": "arc2"
+    },
+    {
+      "name": "Tulu: Godking — Lemurian (Astral Reign only)",
+      "awakenerIds": [
+        "awakener-0063",
+        "awakener-0035",
+        "awakener-0032",
+        "awakener-0050"
+      ],
+      "awakenerNames": [
+        "Tulu: Godking",
+        "Murphy: Fauxborn",
+        "Miryam",
+        "Tulu"
+      ],
+      "realm": "AEQUOR",
+      "source": "Maintainer curation (2026-11-30)",
+      "notes": "Tulu: Godking is the main DPS. Three other Lemurians grant every Awakener 30 Aliemus at battle start. Miryam inflicts Weakness and Vulnerable, and GMurphy and Tulu stack the Tentacle DMG that World-Drowning Tide scales on. Astral Reign only.",
       "arcContext": "arc2"
     }
   ]
