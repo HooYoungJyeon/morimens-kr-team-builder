@@ -1097,3 +1097,91 @@ again (Caraboo 4, Ogier: Oathbound xr, Vivian xs), which also closes the
 wheel-0177 `zf` question. Codes copied out of the game before the renumber
 will decode one place off; there is no version marker in the code to detect
 that. Covenants were not in this capture but never drifted upstream.
+
+## 2026-11-30 — Tulu: Godking drop, handbook re-transcription
+
+### Tulu: Godking (awakener-0063) — provisional annotation
+
+Synced with `scripts/oneoff-sync-gtulu.mjs`, plus A Sleepless Wish (0185),
+A Deathless Dream (0186), A Shore Unreached (0187, ownerless event SSR →
+MYTHIC), The Unfallen Throne (posse-0065) and three shop covenants that came
+with the patch: Lunawright (0022), Doom Recurring (0023), Mare Cogitans (0024).
+Every record ships with its upstream token now that the dictionary follows
+SKeyDB. The posse's character bonus is written `"Tulu: Godking": While on the
+field`, which the existing detector missed; the script adds a quoted-label
+pattern.
+
+No guide exists yet (no mythag.net page, no Compendium column), so the
+annotation and BiS are read off the kit text alone. Calls that are yours:
+
+- **realmRewrite DIVINE_AEQUOR.** Lightless Bottom turns Aequor into Benthos:
+  Aequor. The DIVINE_AEQUOR note now names Benthos, which is the in-game term
+  since the 2.6.x retranslation.
+- **tier A, unranked on tier-lists.json** (`unrankedSince: 2026-11-30`). The
+  tier-list test now accepts an entry that explicitly carries no grade.
+- **Roles** main_dps + weak/vuln + keyflare + aliemus + tentacle + shielder.
+  Weakness and Vulnerable only land on Resonance 3, the same shape as Xu.
+- **Breakpoints E1/E3/OE.** E1 scales Aliemus and Theophany's Fixed DMG off
+  Aliemus Regen; E3 triples the Exalt's last hit and Morimens and adds Fainted;
+  OE triples Exalt crit. E2 left off as the weakest rung. AA left off as usual.
+- **BiS** both signature wheels (both roll Aliemus Regen) and Lunawright
+  (3-piece Aliemus Regen Lv, 6-piece pays on Resonance). Marked provisional.
+- **Dei Gratia is not modelled.** In boss fights Erosion costs the team 10% Max
+  HP per stack each turn, then he becomes Theophany and fights alone for up to
+  six turns. The engine has no phase model, so this lives in notes and
+  contentNotes only.
+- A Shore Unreached added to NICHE_MYTHIC_WHEEL_IDS, matching the Vivian-drop
+  event Mythics. It is a broadly useful Keyflare Rouse wheel, so pull it back
+  out if you want it as generic filler.
+- The GMurphy Lemurian hint listed "Faros, Goliath, Miryam, Tulu" as a string.
+  It now reads Lemurians from the data and skips any base character already on
+  the team, so Godking appears and Tulu/Godking never suggest each other.
+
+### Handbook re-transcription (site source, mythaglibrary/website @ 4b927f3)
+
+Cheri's handbook moved onto mythag.net and the project PDF (17 June) is stale.
+Since the 2026-09-27 pass she added guides for Castor, Miryam and Xu and
+overhauled Lily, Tulu and Pickman. Read from the repo's markdown frontmatter
+rather than the rendered pages.
+
+Tier list changes applied:
+
+| Unit | Field | Was | Now |
+| --- | --- | --- | --- |
+| Miryam | dpsRank | — | B |
+| Aigis | supportRank | S | A |
+| Caraboo | supportRank / endgameSupport | A / A | S / S (E3) |
+| Doll / Ogier | supportFloor | — | E1 / E2 |
+| Alva, Corposant | endgameDpsRank | C | B |
+| Ramona: Timeworn | endgameDpsRank | C | A |
+| Ogier: Oathbound | endgameDpsRank | B | A |
+| Salvador / Pontos / Hameln | endgameDpsRank | — | A / B / C (AA) |
+| Pollux, Sorel | endgameDpsFloor | OE / — | AA |
+| Murphy: Fauxborn | endgameSupportRank | A | B |
+| Karen / Vivian | endgameSupportRank | — | B (OE / E3) |
+
+**Held back:** the newbie support list no longer includes GMurphy at all, but
+her own guide page still says Support A. Read as a list oversight; A kept.
+Raise it with Cheri if you agree.
+
+Guide additions (all additive; nothing the guides contradict was removed):
+Castor + Erica, Miryam + Murphy, Xu + GDoll/Caraboo/Lily, Lily +
+Xu/Nymphaea/Caraboo/"24", Pickman + Caecus as synergy edges; Miryam posses
+Plague of Illusions / Festival of Tides / The Lone Seed; Xu posses Plague of
+Illusions / Lakeside Glimpse. Each Lemurian that lists Tulu also lists Godking.
+
+These were written to both copies (annotations/ and the embedded db/
+annotation) so they are live in scoring; `check-annotation-drift` stays at the
+46-record backlog it reported before this change.
+
+### Outstanding
+
+- **wheel-0184 Next Time It Rains token.** Upstream now gives it `zk`; the
+  2026-11-21 capture proved `zi`. Not applied. Either upstream renumbered or
+  the game did with this patch; a capture with Next Time It Rains (or any of
+  zh/zg/zl) settles it. `sync-lineup-tokens --check` reports the drift until then.
+- **GMurphy has no realmRewrite** even though her kit carries the same
+  Benthos: Aequor text and she is flagged Divine. Not changed; the declared
+  list in realm-rewrite.test.ts would need her added too.
+- **Pontos** is listed under Benthos: Aequor on mythag.net but SKeyDB gives
+  him no Divine Realm tag. Left as-is.

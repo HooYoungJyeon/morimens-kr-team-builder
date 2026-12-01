@@ -788,5 +788,118 @@
       3,
       6
     ]
+  },
+  "covenant-0022": {
+    "schemaVersion": 3,
+    "kind": "covenant",
+    "id": "covenant-0022",
+    "name": "Lunawright",
+    "route": {
+      "slug": "lunawright",
+      "canonicalPath": "/database/covenants/lunawright"
+    },
+    "assets": {
+      "icon": "asset-covenant-0022-icon"
+    },
+    "acquisitionSource": "Purchase from Mythag Shop - Sediment Exchange. Clear Astral Reign Ch. 4 to unlock.",
+    "lineupToken": "H",
+    "setEffects": [
+      {
+        "set": 3,
+        "descriptionTemplate": "Aliemus Regen Lv. +[Arg1]",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "2.4"
+          }
+        }
+      },
+      {
+        "set": 6,
+        "descriptionTemplate": "{Team Unique}. {Turn Unique}: After the wielder triggers {Resonance} grant 5 Aliemus to other Awakeners.",
+        "descriptionArgs": {}
+      }
+    ],
+    "lore": "The real and the void, the within-reach and the out-of-reach—they shine upon each other.",
+    "setBonuses": [
+      3,
+      6
+    ]
+  },
+  "covenant-0023": {
+    "schemaVersion": 3,
+    "kind": "covenant",
+    "id": "covenant-0023",
+    "name": "Doom Recurring",
+    "route": {
+      "slug": "doom-recurring",
+      "canonicalPath": "/database/covenants/doom-recurring"
+    },
+    "assets": {
+      "icon": "asset-covenant-0023-icon"
+    },
+    "acquisitionSource": "Purchase from Mythag Shop - Lightless Exchange. Clear Astral Reign Ch. 5 to unlock.",
+    "lineupToken": "I",
+    "setEffects": [
+      {
+        "set": 3,
+        "descriptionTemplate": "{Death Resistance} +[Arg1]%",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "16.8",
+            "suffix": "%"
+          }
+        }
+      },
+      {
+        "set": 6,
+        "descriptionTemplate": "{Team Unique}. The wielder's {Pursuit} Base DMG is increased by 25%. Each time the wielder performs {Pursuit}, Temporary DMG Amplification increases by +10%, stacking up to 5 times.",
+        "descriptionArgs": {}
+      }
+    ],
+    "lore": "Hold your breath. Pray that before the unavoidable end, you may escape one more time.",
+    "setBonuses": [
+      3,
+      6
+    ]
+  },
+  "covenant-0024": {
+    "schemaVersion": 3,
+    "kind": "covenant",
+    "id": "covenant-0024",
+    "name": "Mare Cogitans",
+    "route": {
+      "slug": "mare-cogitans",
+      "canonicalPath": "/database/covenants/mare-cogitans"
+    },
+    "assets": {
+      "icon": "asset-covenant-0024-icon"
+    },
+    "acquisitionSource": "Purchase from Mythag Shop - D-Jewel Exchange. Clear Astral Reign Ch. 6 to unlock.",
+    "lineupToken": "J",
+    "setEffects": [
+      {
+        "set": 3,
+        "descriptionTemplate": "Crit. Rate +[Arg1]%",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "4.8",
+            "suffix": "%"
+          }
+        }
+      },
+      {
+        "set": 6,
+        "descriptionTemplate": "{Team Unique}. The wielder's fixed {Corrosion} +25%. {Turn Unique}: After the wielder inflicts {Corrosion}, inflict Temp. {STR▼} equal to 12% of the wielder's DEF on all enemies.",
+        "descriptionArgs": {}
+      }
+    ],
+    "lore": "The boundary between you and the alien thing gradually loses all meaning.",
+    "setBonuses": [
+      3,
+      6
+    ]
   }
 }

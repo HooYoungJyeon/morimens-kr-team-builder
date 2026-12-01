@@ -1,6 +1,6 @@
 {
   "_note": "Community tier lists, transcribed verbatim from mythag.net. Two SEPARATE rankings: how well a character carries as main DPS, and how much they improve a team as support. Keeping them apart is the whole point — Kathigu-Ra is A as a DPS and C as a support, Clementine is the reverse, and the single `tier` field on annotations/awakeners.json cannot express either. `dpsFloor` / `supportFloor` record the investment level the source printed in parentheses next to a portrait, e.g. \"Mouchette (E2)\"; that is the level at which the rank applies, and it is role-specific, so a unit can be listed at different floors on the two lists (Murphy: Fauxborn is E2 as a DPS and unqualified as a support). Absent from a list means the source did not rank them there at all — per its own note, you would need a crazy reason to use them in that role. That is meaningful data, so absence is left as absence rather than backfilled with a low grade.",
-  "_source": "mythag.net/handbook/tier-list and /handbook/tier-list-endgame, re-transcribed 2026-09-27 (GOgier drop). D-Effect Zone difficulties are Normal / Hard / Nightmare / Madness; the retired Alert 1-5 system covered only Normal (1-3) and Hard (4-5).",
+  "_source": "mythag.net/handbook/tier-list and /handbook/tier-list-endgame, re-transcribed 2026-11-30 from the site source (Tulu: Godking drop; previous pass 2026-09-27). D-Effect Zone difficulties are Normal / Hard / Nightmare / Madness; the retired Alert 1-5 system covered only Normal (1-3) and Hard (4-5).",
   "_dpsScale": {
     "S": "Newbie solo carry - very little investment needed to clear Normal and Hard stages.",
     "A": "Great in Hard - clears Normal and Hard stages as main DPS even with a suboptimal team.",
@@ -43,7 +43,7 @@
     },
     "awakener-0003": {
       "name": "Aigis",
-      "supportRank": "S",
+      "supportRank": "A",
       "endgameSupportRank": "A"
     },
     "awakener-0004": {
@@ -51,7 +51,7 @@
       "dpsRank": "B",
       "dpsFloor": "E3",
       "supportRank": "B",
-      "endgameDpsRank": "C",
+      "endgameDpsRank": "B",
       "endgameDpsFloor": "AA",
       "endgameSupportRank": "C"
     },
@@ -99,7 +99,7 @@
       "dpsFloor": "E3",
       "supportRank": "A",
       "supportFloor": "E3",
-      "endgameDpsRank": "C",
+      "endgameDpsRank": "B",
       "endgameDpsFloor": "AA",
       "endgameSupportRank": "B",
       "endgameSupportFloor": "AA"
@@ -116,7 +116,8 @@
       "name": "Doll",
       "supportRank": "B",
       "endgameSupportRank": "B",
-      "endgameSupportFloor": "AA"
+      "endgameSupportFloor": "AA",
+      "supportFloor": "E1"
     },
     "awakener-0014": {
       "name": "Doresain",
@@ -165,7 +166,7 @@
       "dpsRank": "C",
       "dpsFloor": "E2",
       "supportRank": "B",
-      "endgameDpsRank": "C",
+      "endgameDpsRank": "A",
       "endgameDpsFloor": "E2",
       "endgameSupportRank": "B"
     },
@@ -178,7 +179,9 @@
     "awakener-0022": {
       "name": "Hameln",
       "supportRank": "B",
-      "endgameSupportRank": "B"
+      "endgameSupportRank": "B",
+      "endgameDpsRank": "C",
+      "endgameDpsFloor": "AA"
     },
     "awakener-0023": {
       "name": "Helot",
@@ -206,7 +209,9 @@
     },
     "awakener-0026": {
       "name": "Karen",
-      "supportRank": "B"
+      "supportRank": "B",
+      "endgameSupportRank": "B",
+      "endgameSupportFloor": "OE"
     },
     "awakener-0027": {
       "name": "Kathigu-Ra",
@@ -250,7 +255,8 @@
     "awakener-0032": {
       "name": "Miryam",
       "supportRank": "A",
-      "endgameSupportRank": "B"
+      "endgameSupportRank": "B",
+      "dpsRank": "B"
     },
     "awakener-0033": {
       "name": "Mouchette",
@@ -275,7 +281,7 @@
       "supportRank": "A",
       "endgameDpsRank": "B",
       "endgameDpsFloor": "OE",
-      "endgameSupportRank": "A"
+      "endgameSupportRank": "B"
     },
     "awakener-0036": {
       "name": "Nautila",
@@ -295,7 +301,8 @@
       "name": "Ogier",
       "supportRank": "B",
       "endgameSupportRank": "B",
-      "endgameSupportFloor": "AA"
+      "endgameSupportFloor": "AA",
+      "supportFloor": "E2"
     },
     "awakener-0039": {
       "name": "Pandia",
@@ -315,7 +322,7 @@
       "dpsRank": "A",
       "dpsFloor": "E3",
       "endgameDpsRank": "B",
-      "endgameDpsFloor": "OE"
+      "endgameDpsFloor": "AA"
     },
     "awakener-0042": {
       "name": "Ramona",
@@ -332,7 +339,9 @@
       "dpsRank": "B",
       "dpsFloor": "E2",
       "supportRank": "A",
-      "endgameSupportRank": "A"
+      "endgameSupportRank": "A",
+      "endgameDpsRank": "A",
+      "endgameDpsFloor": "AA"
     },
     "awakener-0045": {
       "name": "Sanga",
@@ -343,7 +352,8 @@
       "name": "Sorel",
       "dpsRank": "B",
       "supportRank": "C",
-      "endgameDpsRank": "B"
+      "endgameDpsRank": "B",
+      "endgameDpsFloor": "AA"
     },
     "awakener-0047": {
       "name": "Tawil",
@@ -422,7 +432,9 @@
       "supportRank": "A",
       "supportFloor": "E3",
       "endgameSupportRank": "A",
-      "endgameSupportFloor": "E3"
+      "endgameSupportFloor": "E3",
+      "endgameDpsRank": "B",
+      "endgameDpsFloor": "AA"
     },
     "awakener-0059": {
       "name": "Lotan: Cetarchon",
@@ -436,21 +448,28 @@
       "name": "Caraboo",
       "dpsRank": "B+",
       "dpsFloor": "E1",
-      "supportRank": "A",
-      "endgameSupportRank": "A"
+      "supportRank": "S",
+      "endgameSupportRank": "S",
+      "endgameSupportFloor": "E3"
     },
     "awakener-0061": {
       "name": "Ogier: Oathbound",
       "dpsRank": "C",
       "dpsFloor": "E3",
       "supportRank": "B",
-      "endgameDpsRank": "B",
+      "endgameDpsRank": "A",
       "endgameDpsFloor": "AA",
       "endgameSupportRank": "B"
     },
     "awakener-0062": {
       "name": "Vivian",
-      "supportRank": "A"
+      "supportRank": "A",
+      "endgameSupportRank": "B",
+      "endgameSupportFloor": "E3"
+    },
+    "awakener-0063": {
+      "name": "Tulu: Godking",
+      "unrankedSince": "2026-11-30"
     }
   }
 }

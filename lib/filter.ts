@@ -365,6 +365,23 @@ export function isLemurian(awakener: EnrichedAwakener): boolean {
   return awakener.isLemurian ?? awakener.searchTags.includes('Lemurian')
 }
 
+/**
+ * Lemurians not already on the team, read from the data so a new Lemurian
+ * (Tulu: Godking) shows up without a code change. Variants of a base character
+ * already on the team are left out, since they could never join it.
+ */
+function lemurianOptions(
+  awakenerIds: string[],
+  awakeners: Record<string, EnrichedAwakener>
+): string {
+  const onTeam = new Set(awakenerIds.map((id) => baseCharacterName(awakeners[id])))
+  return Object.values(awakeners)
+    .filter((a) => isLemurian(a) && !onTeam.has(baseCharacterName(a)))
+    .map((a) => a.name)
+    .sort()
+    .join(', ')
+}
+
 export function countLemurians(
   awakenerIds: string[],
   awakeners: Record<string, EnrichedAwakener>
@@ -398,7 +415,7 @@ function checkRequiresConditions(
           `${awakeners[id].name} wants 3 other Lemurian teammates for full Soulforge scaling ` +
           `(+30% Max HP, 250% DEF shield per Lemurian Exalt). ` +
           `Currently ${otherLemurians.length}/3 present${present.length ? ` (${present.join(', ')})` : ''}. ` +
-          `Missing ${missing}. Lemurian options: Faros, Goliath, Miryam, Tulu.`
+          `Missing ${missing}. Lemurian options: ${lemurianOptions(awakenerIds, awakeners)}.`
         )
       }
     }
@@ -423,7 +440,8 @@ const REALM_REWRITE_NOTES: Record<RealmRewrite, RealmRewriteRule> = {
       'Propagation: Caro active. First-Devour shield/STR is replaced by Propagation Fiesta stacks, and the Embryo Fusion threshold rises — make sure the team survives without standard Devour sustain, and note that embryo-count scalers (Sorel) get less out of it.',
   },
   DIVINE_AEQUOR: {
-    note: 'Divine Aequor active — the realm\'s baseline rules are replaced for the whole team.',
+    note:
+      'Benthos: Aequor (Divine Aequor) active — stances become stronger Benthos versions on a 3-turn cooldown, and Realm Mastery counts as Benthos: Aequor Mastery.',
   },
   SINGULARITY_ULTRA: {
     note: 'Singularity: Ultra active — the realm\'s baseline rules are replaced for the whole team.',

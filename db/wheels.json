@@ -7210,5 +7210,176 @@
     "isMythic": true,
     "isNWheel": false,
     "hasCombatEffect": true
+  },
+  "wheel-0185": {
+    "schemaVersion": 3,
+    "kind": "wheel",
+    "id": "wheel-0185",
+    "name": "A Sleepless Wish",
+    "route": {
+      "slug": "a-sleepless-wish",
+      "canonicalPath": "/database/wheels/a-sleepless-wish"
+    },
+    "assets": {
+      "icon": "asset-wheel-0185-icon"
+    },
+    "availabilityType": "LIMITED_ASTRAL_REIGN",
+    "hasShopSource": false,
+    "acquisitionSource": "Astral Reign signature Wheel; featured in certain limited Wheel banners.",
+    "rarity": "SSR",
+    "realm": "AEQUOR",
+    "mainstatKey": "ALIEMUS_REGEN",
+    "ownerAwakenerId": "awakener-0063",
+    "ownerAwakenerName": "Tulu: Godking",
+    "lineupToken": "zh",
+    "descriptionTemplate": "{Team Unique}: Arithmetica Limit +1. Effects of the same type cannot stack. The wielder's {Fixed DMG} increases by [StateArg1]%, and the effect of commanding Tentacles increases by [StateArg2]%. The damage multiplier of Tentacle auto-attacks increases by [StateArg3]%.",
+    "descriptionArgs": {
+      "StateArg1": {
+        "kind": "scaling",
+        "values": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "suffix": "%"
+      },
+      "StateArg2": {
+        "kind": "scaling",
+        "values": [
+          "20",
+          "25",
+          "30",
+          "35"
+        ],
+        "suffix": "%"
+      },
+      "StateArg3": {
+        "kind": "scaling",
+        "values": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "suffix": "%"
+      }
+    },
+    "lore": "On the first night He could not sleep, the Godking sat upon His throne and looked down upon Lemuria for a long, long while. \nThe stars turned with the hours, rising at dusk and fading at dawn. \nAcross the land of dreams His people crawled upon the earth, and did not know they were watched. \nO King, who longed above all things to rest, yet never once looked away. \nOf such nights, thousands upon thousands more were still to come.\n\nOn the hundred and first night He could not sleep, the Godking sat upon His throne, holding His weary body upright by will alone. \nThe first of the faithful to make the long journey came before Him and laid stelae of stone at His feet, carved edge to edge with writing. \nThe record of a kingdom long gone—and in it, perhaps, the answer that would let Him close His eyes. \nThe King read the lost words, stele after stele, until the stone had worn to dust under His hands. \n\nNew stelae were brought. Those wore away in their turn. The dust lay in the courts of Lemuria, and no one swept it.\nOn the thousand and first night He could not sleep, the Godking sat upon His throne, His hollow eyes cast down. \nHe no longer hoped for dawn, for every dawn led only to another dawn. \nThe blue stone of the throne had worn to the shape of Him. \nHis one comfort was the living souls who wandered through the dream below: \n\nevery hour He kept His eyes open, they struggled on, searching for some way to endure.\nOn the ten thousand and first night He could not sleep, the Godking sat upon His throne and, softly, blinked. \nIn the dark of that one blink, the dream broke loose and took Him. \nThe heavens fell. The crown shattered. \nAll the days and nights He had kept His watch, thousands upon thousands of them, were undone in a breath. \nO King who may not sleep, Your penance must begin again. \nBefore the new dawn, gather every Silver Core drowned in the black sea. With such nights, reforge the Divine Realm of Your sleepless wish.",
+    "searchTags": [
+      "Arithmetica"
+    ],
+    "isMythic": false,
+    "isNWheel": false,
+    "hasCombatEffect": true
+  },
+  "wheel-0186": {
+    "schemaVersion": 3,
+    "kind": "wheel",
+    "id": "wheel-0186",
+    "name": "A Deathless Dream",
+    "route": {
+      "slug": "a-deathless-dream",
+      "canonicalPath": "/database/wheels/a-deathless-dream"
+    },
+    "assets": {
+      "icon": "asset-wheel-0186-icon"
+    },
+    "availabilityType": "EVENT",
+    "hasShopSource": false,
+    "acquisitionSource": "Event reward Wheel.",
+    "rarity": "SR",
+    "realm": "NEUTRAL",
+    "mainstatKey": "ALIEMUS_REGEN",
+    "ownerAwakenerId": "awakener-0063",
+    "ownerAwakenerName": "Tulu: Godking",
+    "lineupToken": "zg",
+    "descriptionTemplate": "The Effect of Command Tentacles is increased by [StateArg1]%. The DMG multiplier of Tentacles' automatic attacks is increased by [StateArg2]%. If the wielder is \"Tulu: Godking\" their Affinity gained from investigations is increased by [StateArg3]%. This Affinity bonus doubles during \"To the Other Shore\".",
+    "descriptionArgs": {
+      "StateArg1": {
+        "kind": "scaling",
+        "values": [
+          "9",
+          "11",
+          "13",
+          "15"
+        ],
+        "suffix": "%"
+      },
+      "StateArg2": {
+        "kind": "scaling",
+        "values": [
+          "13",
+          "17",
+          "21",
+          "25"
+        ],
+        "suffix": "%"
+      },
+      "StateArg3": {
+        "kind": "scaling",
+        "values": [
+          "10",
+          "15",
+          "20",
+          "25"
+        ],
+        "suffix": "%"
+      }
+    },
+    "lore": "A star chart hung before the Blue Stone Throne.\n\nIts golden tracks were far from neat. Some ran to the edge of the slate; some broke off halfway. Each time Lemuria collapsed, the stargazing priests recovered the old charts from whatever records survived, and carved the stars' present positions beside them.\n\nAfter one rebuilding, the chart brought to the Godking held a track that no one had carried on. The priest charged with watching it had died in the catastrophe. Those who came after searched the whole Valley of Stelae, and never found the last record he left.\n\n\"It's one star,\" said the Little Octopus. \"There are plenty more up there.\"\n\nThe Godking had it look at the broken line.\n\nLemuria had lost cities, roads, and more names than anyone could count. But as long as the chart remained, they could still follow the positions their forebears had left, and find the hour when the stars would meet again.\n\n\"This One needs to know where it went.\"\n\nIn the nights that followed, He watched that star Himself.\n\nThe sea hung high beneath the vault of the sky, and at times it hid the starlight. Then He would wait for the water to still, check the bearing, and add one more point to the slate.\n\nUntil one night, the newly carved points joined the old track at last.\n\nThe Little Octopus looked at it for a long while, and still thought it no different from any other star.\n\nBut the Godking remembered where it had broken off. He remembered, too, the people who never got to finish the chart.\n\nYears later, many more lines had been added. He watched the star tracks lengthen one by one, as if He could already see the night the stars would converge.\n\nWhen that night came, He would draw back the veil of the sky with His own hands. The names left on the stones, and the roads no one had finished walking, would all see daylight again, after that ancient and deathly silence.",
+    "isMythic": false,
+    "isNWheel": false,
+    "hasCombatEffect": true
+  },
+  "wheel-0187": {
+    "schemaVersion": 3,
+    "kind": "wheel",
+    "id": "wheel-0187",
+    "name": "A Shore Unreached",
+    "route": {
+      "slug": "a-shore-unreached",
+      "canonicalPath": "/database/wheels/a-shore-unreached"
+    },
+    "assets": {
+      "icon": "asset-wheel-0187-icon"
+    },
+    "availabilityType": "EVENT",
+    "hasShopSource": false,
+    "acquisitionSource": "Event reward Wheel.",
+    "rarity": "MYTHIC",
+    "realm": "NEUTRAL",
+    "mainstatKey": "CRIT_RATE",
+    "lineupToken": "zl",
+    "descriptionTemplate": "After the wielder plays their {Gnosis Rouse} card, they gain Temp. Crit. DMG based on the current turn number: +[StateArg1]% per turn. After they trigger {Keyflare Rouse}, they regain [StateArg2]% of the Keyflare spent.",
+    "descriptionArgs": {
+      "StateArg1": {
+        "kind": "scaling",
+        "values": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "suffix": "%"
+      },
+      "StateArg2": {
+        "kind": "scaling",
+        "values": [
+          "35",
+          "40",
+          "45",
+          "50"
+        ],
+        "suffix": "%"
+      }
+    },
+    "lore": "What shape does time take? No one has ever seen it. Perhaps time is a spiral, yearning to return to its origin, yearning to reach its end, forever wandering between the two, searching for a path to the other side. \n\nWhen the hand reaches the next mark, bygone days surge away like flowing water, and all love and hate dissolve into the current. \n\nOne day in the future, we too shall dissolve into the eternal cycle. Yet before that moment arrives—we still harbor Hope, until we reach the other shore.",
+    "searchTags": [
+      "Crit DMG"
+    ],
+    "isMythic": true,
+    "isNWheel": false,
+    "hasCombatEffect": true
   }
 }

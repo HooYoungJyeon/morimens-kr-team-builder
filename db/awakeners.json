@@ -6488,7 +6488,8 @@
         "awakener-0010",
         "awakener-0022",
         "awakener-0024",
-        "awakener-0053"
+        "awakener-0053",
+        "awakener-0015"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E0",
@@ -13993,7 +13994,8 @@
         "awakener-0054",
         "awakener-0018",
         "awakener-0005",
-        "awakener-0057"
+        "awakener-0057",
+        "awakener-0063"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E0",
@@ -17081,7 +17083,8 @@
         "awakener-0050",
         "awakener-0032",
         "awakener-0005",
-        "awakener-0057"
+        "awakener-0057",
+        "awakener-0063"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E0",
@@ -23713,7 +23716,11 @@
         "awakener-0018",
         "awakener-0012",
         "awakener-0030",
-        "awakener-0057"
+        "awakener-0057",
+        "awakener-0054",
+        "awakener-0037",
+        "awakener-0060",
+        "awakener-0001"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E3",
@@ -26402,7 +26409,9 @@
         "awakener-0035",
         "awakener-0001",
         "awakener-0045",
-        "awakener-0057"
+        "awakener-0057",
+        "awakener-0034",
+        "awakener-0063"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E0",
@@ -26411,7 +26420,11 @@
       ],
       "keySkillSlots": [],
       "keyTalents": [],
-      "recommendedPosses": [],
+      "recommendedPosses": [
+        "posse-0030",
+        "posse-0025",
+        "posse-0023"
+      ],
       "isDivineRealm": false,
       "tier": "A",
       "notes": "The premier do-everything Aequor support \u2014 makes Aliemus, applies premium Weakness/Vulnerable debuffs, boosts team damage, heals at low HP and triggers poison. One of only two units (with Vortice) who can stack Realm Mastery in combat. Reliant on her Rouse; staple of GMurphy Lemurian teams but fits any team 'with blue in it'.",
@@ -28834,7 +28847,8 @@
         "awakener-0032",
         "awakener-0050",
         "awakener-0021",
-        "awakener-0034"
+        "awakener-0034",
+        "awakener-0063"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E0",
@@ -33194,7 +33208,8 @@
         "awakener-0046",
         "awakener-0014",
         "awakener-0048",
-        "awakener-0055"
+        "awakener-0055",
+        "awakener-0006"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E2",
@@ -45127,7 +45142,10 @@
         "awakener-0030",
         "awakener-0017",
         "awakener-0002",
-        "awakener-0057"
+        "awakener-0057",
+        "awakener-0018",
+        "awakener-0060",
+        "awakener-0029"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E0",
@@ -45139,7 +45157,9 @@
       "keySkillSlots": [],
       "keyTalents": [],
       "recommendedPosses": [
-        "posse-0023"
+        "posse-0023",
+        "posse-0030",
+        "posse-0015"
       ],
       "isDivineRealm": false,
       "tier": "A",
@@ -51694,6 +51714,813 @@
         "arc2": "Strongest in Astral Reign, where Primordia: Chaos opens every fight with 2000 Keyflare and her talent doubles the Boiling Anger bonus."
       },
       "realmRewrite": "PRIMORDIA_CHAOS"
+    },
+    "annotationPending": false
+  },
+  "awakener-0063": {
+    "id": "awakener-0063",
+    "name": "Tulu: Godking",
+    "realm": "AEQUOR",
+    "type": "ASSAULT",
+    "faction": "Out of the Aeon",
+    "rarity": "Genesis",
+    "searchTags": [
+      "Weakness",
+      "Vulnerable",
+      "STR Down",
+      "Tentacle DMG",
+      "Stun",
+      "Fixed DMG",
+      "Divine Realm",
+      "Self-Damage",
+      "Lemurian",
+      "Tentacle Generation"
+    ],
+    "route": {
+      "slug": "tulu-godking",
+      "canonicalPath": "/database/awakeners/tulu-godking"
+    },
+    "assets": {
+      "icon": "asset-awakener-0063-icon"
+    },
+    "isDivineRealm": true,
+    "isLemurian": true,
+    "availabilityType": "LIMITED_ASTRAL_REIGN",
+    "aliases": [
+      "gtulu",
+      "g-tulu"
+    ],
+    "ingameId": "O01EX01",
+    "numericId": 63,
+    "lineupToken": "xt",
+    "primaryScalingBase": 20,
+    "baseStatsLv1": {
+      "CON": 39,
+      "ATK": 46,
+      "DEF": 26
+    },
+    "substatsLv1": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "enlightens": [
+      {
+        "schemaVersion": 3,
+        "kind": "enlighten",
+        "id": "enlighten.tulu-godking.by-this-flesh-i-endure",
+        "name": "By This Flesh, I Endure",
+        "route": {
+          "slug": "by-this-flesh-i-endure",
+          "canonicalPath": "/database/awakeners/tulu-godking/enlightens/by-this-flesh-i-endure"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "E1",
+        "descriptionTemplate": "{Turn Unique}: Tulu: Godking gains 5 Aliemus when he triggers {Resonance}. For each Aliemus Regen Lv. from himself, his Wheel of Destiny, and his Covenant, gain 0.5 additional Aliemus.\nTulu: Theophany's {Fixed DMG} multiplier increases by 30%, plus 2% per Aliemus Regen Lv. from those same sources.",
+        "descriptionArgs": {},
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "enlighten",
+        "id": "enlighten.tulu-godking.by-these-stars-i-kindle",
+        "name": "By These Stars, I Kindle",
+        "route": {
+          "slug": "by-these-stars-i-kindle",
+          "canonicalPath": "/database/awakeners/tulu-godking/enlightens/by-these-stars-i-kindle"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "E2",
+        "descriptionTemplate": "When Tulu: Godking triggers {Resonance}, the Command multiplier of the next {Great Old Decree} +15%, stacking up to 5 times.\n{Turn Unique}: After playing 2 {Asterisms}, the next Rune played this turn costs -2 Etched Memory stacks.",
+        "descriptionArgs": {},
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "enlighten",
+        "id": "enlighten.tulu-godking.by-this-stele-i-ordain",
+        "name": "By This Stele, I Ordain",
+        "route": {
+          "slug": "by-this-stele-i-ordain",
+          "canonicalPath": "/database/awakeners/tulu-godking/enlightens/by-this-stele-i-ordain"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "E3",
+        "descriptionTemplate": "The third hit of {World-Drowning Tide} deals triple DMG and triggers {Prepare} on every card in hand.\n{Morimens} deals triple DMG and inflicts {Fainted} on all enemies.",
+        "descriptionArgs": {},
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "enlighten",
+        "id": "enlighten.tulu-godking.lex-divina",
+        "name": "Lex Divina",
+        "route": {
+          "slug": "lex-divina",
+          "canonicalPath": "/database/awakeners/tulu-godking/enlightens/lex-divina"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "OverExalt",
+        "descriptionTemplate": "Triple Temporary Crit. Rate and Crit. DMG gained. Also gain +25% Crit. Rate and Crit. DMG.",
+        "descriptionArgs": {},
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "enlighten",
+        "id": "enlighten.tulu-godking.all-ye-stars-bow-down",
+        "name": "All Ye Stars, Bow Down",
+        "route": {
+          "slug": "all-ye-stars-bow-down",
+          "canonicalPath": "/database/awakeners/tulu-godking/enlightens/all-ye-stars-bow-down"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "AbsoluteAxiom",
+        "descriptionTemplate": "{Rouse} {Axis Mundis} is enhanced:\nTulu: Godking gains an additional 50% of his Base Aliemus.\n{Turn Unique}: When Tulu: Godking triggers {Resonance}, gain 1 stack of Etched Memory.",
+        "descriptionArgs": {},
+        "ownerAwakenerName": "Tulu: Godking"
+      }
+    ],
+    "skills": [
+      {
+        "schemaVersion": 3,
+        "kind": "skill",
+        "id": "skill.tulu-godking.axis-mundi",
+        "name": "Axis Mundis",
+        "route": {
+          "slug": "axis-mundis",
+          "canonicalPath": "/database/awakeners/tulu-godking/skills/axis-mundis"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "Rouse",
+        "cardFamily": "rouse",
+        "cardTypes": [
+          "rouse"
+        ],
+        "descriptionTemplate": "Tulu: Godking gains [Arg2]% Base Aliemus. {Gnosis Rouse}: Increase the Tentacle Limit and Tentacle count by [Arg3]. Gain [Arg5] {Etched Memory} the first time each other Awakener uses Exalt this battle.",
+        "descriptionArgs": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        },
+        "cardKeywords": [
+          {
+            "id": "mechanic.retain"
+          },
+          {
+            "id": "mechanic.prepare",
+            "value": 1
+          }
+        ],
+        "cost": "5",
+        "lore": "The petitioner's reply was faultless. Every phrase was lifted from the old oracles, every courtesy weighed and weighed again, and the closing benediction matched the one in Tulu's memory to the letter.\n\nBut He sat with His temple propped on one hand, and when it ended He still had not spoken.\n\nThe young man bowed and gathered up the document. Perhaps it was nerves. Perhaps it was only that he could not let it go. He added one sentence under his breath before he withdrew\u2014and then went rigid where he stood.\n\nIt was not written on the paper. It was nowhere near respectful.\n\nA corner of the curtain had been raised. The attendant drew breath to speak, and then saw the figure on the throne sit a little straighter.\n\n\"What did you just say...\"\n\nThe Godking repeated the offense. Nothing in His voice said whether it was anger or amusement. The young man bowed lower. The punishment did not come.\n\nThe lamps along the steps guttered low. He lifted a hand\u2014more oil, and then every one of them was to withdraw.\n\n\"All those watertight phrases on the paper do nothing but recite old business to This One. Business long since finished.\"\n\nThe King's voice came down from the height of the dais, level and deep, and heavy as the whole sea hanging overhead.\n\n\"Follow the oracles and repeat them, and you will only ever see the calm on the surface of the water.\"\n\nThe heavy doors closed slowly and shut out every prying eye. Only the newly filled lamps burned on the steps.\n\n\"It was the rude one that caught something of the current running underneath.\"\n\n\"Lift your head. Tell This One the other side of it\u2014the part you kept out of the document.\"",
+        "upgrades": [
+          {
+            "id": "upgrade.enlighten.tulu-godking.all-ye-stars-bow-down.skill.tulu-godking.axis-mundi",
+            "operation": "mixed",
+            "upgraderId": "enlighten.tulu-godking.all-ye-stars-bow-down",
+            "upgraderType": "enlighten",
+            "upgraderSlot": "AbsoluteAxiom",
+            "ownerAwakenerId": "awakener-0063",
+            "ownerAwakenerName": "Tulu: Godking",
+            "patch": {
+              "descriptionTemplate": "Tulu: Godking gains [Arg2]% Base Aliemus. {Gnosis Rouse}: Increase the Tentacle Limit and Tentacle count by [Arg3]. Gain [Arg5] {Etched Memory} the first time each other Awakener uses Exalt this battle.\n{Turn Unique}: Once Roused, Tulu gains 1 {Etched Memory} when he triggers {Resonance}.",
+              "descriptionArgs": {
+                "Arg2": {
+                  "kind": "scaling",
+                  "values": [
+                    "75",
+                    "80",
+                    "85",
+                    "90",
+                    "95",
+                    "100"
+                  ]
+                }
+              }
+            }
+          }
+        ],
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "skill",
+        "id": "skill.tulu-godking.defense",
+        "name": "Defense",
+        "route": {
+          "slug": "defense",
+          "canonicalPath": "/database/awakeners/tulu-godking/skills/defense"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "Defense",
+        "cardFamily": "command",
+        "cardTypes": [
+          "defense"
+        ],
+        "descriptionTemplate": "Gain [Block:Arg1] Shield. Tulu: Godking gains [Energy:Arg2] Aliemus.\n{Resonance 3}: Inflict [Arg3] {plural:[Arg3]|turn|turns} of {Weakness} on all enemies.",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "stat": "DEF",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        },
+        "cardKeywords": [
+          {
+            "id": "mechanic.retain"
+          },
+          {
+            "id": "mechanic.prepare",
+            "value": 1
+          }
+        ],
+        "cost": "2",
+        "lore": "He carved the world into His own flesh, and in that long night when even death has died, He could still hear the countless echoes of His subjects.",
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "skill",
+        "id": "skill.tulu-godking.great-old-decree",
+        "name": "Great Old Decree",
+        "route": {
+          "slug": "great-old-decree",
+          "canonicalPath": "/database/awakeners/tulu-godking/skills/great-old-decree"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "Skill2",
+        "cardFamily": "command",
+        "cardTypes": [
+          "skill"
+        ],
+        "descriptionTemplate": "Command all Tentacles to attack all enemies [Arg1] {plural:[Arg1]|time|times}, dealing [Arg6]% DMG. Other Awakeners gain [Energy:Arg8] Aliemus.\n{Resonance 3}: Other Awakeners gain [Energy:Arg3] Aliemus.",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg6": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "90",
+              "105",
+              "120",
+              "135",
+              "150"
+            ],
+            "suffix": "%"
+          },
+          "Arg8": {
+            "kind": "fixed",
+            "value": "5"
+          }
+        },
+        "cardKeywords": [
+          {
+            "id": "mechanic.retain"
+          },
+          {
+            "id": "mechanic.prepare",
+            "value": 1
+          }
+        ],
+        "cost": "5",
+        "lore": "When Lemuria fell, the King's decree was still travelling down into the deep.\n\nDissolution poured over the temple. The last echo broke off halfway.\n\nFor numberless long nights after, He remembered that instant, and was awake for every one of them.\n\nThe old inscriptions surfaced one by one along His joints. He gave the decree again in the tongue of Lemuria\u2014and the roar that had once drowned out every other sound now came from behind Him.\n\nIt was what was left of the devoured faithful: an unwilling note, still sounding.",
+        "upgrades": [
+          {
+            "id": "upgrade.enlighten.tulu-godking.by-these-stars-i-kindle.skill.tulu-godking.great-old-decree",
+            "operation": "replace_description",
+            "upgraderId": "enlighten.tulu-godking.by-these-stars-i-kindle",
+            "upgraderType": "enlighten",
+            "upgraderSlot": "E2",
+            "ownerAwakenerId": "awakener-0063",
+            "ownerAwakenerName": "Tulu: Godking",
+            "patch": {
+              "descriptionTemplate": "Command all Tentacles to attack all enemies [Arg1] {plural:[Arg1]|time|times}, dealing [Arg6]% DMG. Other Awakeners gain [Energy:Arg8] Aliemus.\n{Resonance 3}: Other Awakeners gain [Energy:Arg3] Aliemus.\nEach time Tulu triggers {Resonance}, the next {Great Old Decree}'s Command multiplier increases by 15 percentage points, up to five stacks."
+            }
+          }
+        ],
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "skill",
+        "id": "skill.tulu-godking.lex-divina",
+        "name": "Lex Divina",
+        "route": {
+          "slug": "lex-divina",
+          "canonicalPath": "/database/awakeners/tulu-godking/skills/lex-divina"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "OverExalt",
+        "cardFamily": "exalt",
+        "cardTypes": [
+          "over_exalt"
+        ],
+        "descriptionTemplate": "Triple Temporary Crit. Rate and Crit. DMG gained. Also gain +25% Crit. Rate and Crit. DMG.",
+        "descriptionArgs": {},
+        "cardKeywords": [],
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "skill",
+        "id": "skill.tulu-godking.strike",
+        "name": "Strike",
+        "route": {
+          "slug": "strike",
+          "canonicalPath": "/database/awakeners/tulu-godking/skills/strike"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "Strike",
+        "cardFamily": "command",
+        "cardTypes": [
+          "strike"
+        ],
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG. Tulu: Godking gains [Energy:Arg2] Aliemus.\n{Resonance 3}: Inflict [Arg3] {plural:[Arg3]|turn|turns} of {Vulnerable} on all enemies.",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "stat": "ATK",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        },
+        "cardKeywords": [
+          {
+            "id": "mechanic.retain"
+          },
+          {
+            "id": "mechanic.prepare",
+            "value": 1
+          }
+        ],
+        "cost": "2",
+        "lore": "The stars keep each to its own course, yet they answer only to His decree.",
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "skill",
+        "id": "skill.tulu-godking.undying-epitaph",
+        "name": "Undying Epitaph",
+        "route": {
+          "slug": "undying-epitaph",
+          "canonicalPath": "/database/awakeners/tulu-godking/skills/undying-epitaph"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "Skill1",
+        "cardFamily": "command",
+        "cardTypes": [
+          "skill"
+        ],
+        "descriptionTemplate": "Gain [Block:Arg1] Shield and [Arg2] Keyflare.\n{Resonance 3}: Gain [Arg5] Keyflare.",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "stat": "DEF",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ]
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ]
+          }
+        },
+        "cardKeywords": [
+          {
+            "id": "mechanic.retain"
+          },
+          {
+            "id": "mechanic.prepare",
+            "value": 1
+          }
+        ],
+        "cost": "3",
+        "lore": "The fragment of scroll carried into the temple came from a kingdom whose writing no living scholar could read.\n\nThe scholars gave it everything they had. On the front they made out the name of a king, a feast day, and several campaigns. The rest\u2014the scrawl along the bottom edge and across the back\u2014was entered in the ledgers as miscellany, and set down as beyond proving.\n\nTulu kept the fragment. He studied it a long while, and in the end He understood what remained.\n\nIt was a recipe for pickled fish. One man thought there was too much salt. The other insisted his mother had always made it that way.\n\nThe argument crowded itself smaller and smaller as it went, worked around the grease stains, and spilled over onto the back.\n\nHe knew these turns of phrase, so quick and so alive. Before this writing had grown old, people had argued exactly like this in the markets.\n\nThe masons had already left a space for the names of kings. He turned the fragment over, and handed them the back.",
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "skill",
+        "id": "skill.tulu-godking.world-drowning-tide",
+        "name": "World-Drowning Tide",
+        "route": {
+          "slug": "world-drowning-tide",
+          "canonicalPath": "/database/awakeners/tulu-godking/skills/world-drowning-tide"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "slot": "Exalt",
+        "cardFamily": "exalt",
+        "cardTypes": [
+          "exalt"
+        ],
+        "descriptionTemplate": "Temporary Crit. Rate and Crit. DMG +[Arg4]%. Deal DMG equal to [Arg2]% {Tentacle DMG} bonus to the Highest HP Enemy 3 times. The {ordinal:3rd} hit deals [Arg6]\u00d7 DMG.",
+        "descriptionArgs": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "300",
+              "360",
+              "420",
+              "480",
+              "540",
+              "600"
+            ],
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "25",
+            "suffix": "%"
+          },
+          "Arg6": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        },
+        "cardKeywords": [],
+        "cost": "150",
+        "lore": "\"This One knows the silence that comes with you.\n\n\"The last bell of Lemuria broke off there. Kingdom after kingdom went silent inside it. No one reads their languages now. There are no ruins left to find.\n\n\"Only This One has stayed awake\u2014and can still pick out every sound in the deep that has not yet faded.\n\n\"And now you stand before This One again.\n\n\"Here are mountains you have not overturned. Lamps you have not put out. This One stands among them, and all that stands behind is what you failed to take.\n\n\"Listen. Every echo This One sealed away has woken.\n\n\"You mean to bring the world down again. Then take this long-gathered tide for This One's answer.\"",
+        "upgrades": [
+          {
+            "id": "upgrade.enlighten.tulu-godking.by-this-stele-i-ordain.skill.tulu-godking.world-drowning-tide",
+            "operation": "mixed",
+            "upgraderId": "enlighten.tulu-godking.by-this-stele-i-ordain",
+            "upgraderType": "enlighten",
+            "upgraderSlot": "E3",
+            "ownerAwakenerId": "awakener-0063",
+            "ownerAwakenerName": "Tulu: Godking",
+            "patch": {
+              "descriptionTemplate": "Temporary Crit. Rate and Crit. DMG +[Arg4]%. Deal DMG equal to [Arg2]% {Tentacle DMG} bonus to the Highest HP Enemy 3 times. The {ordinal:3rd} hit deals [Arg6]\u00d7 DMG. Trigger {Prepare} on all cards in hand.",
+              "descriptionArgs": {
+                "Arg2": {
+                  "kind": "scaling",
+                  "values": [
+                    "300",
+                    "360",
+                    "420",
+                    "480",
+                    "540",
+                    "600"
+                  ],
+                  "suffix": "%"
+                },
+                "Arg4": {
+                  "kind": "fixed",
+                  "value": "25",
+                  "suffix": "%"
+                },
+                "Arg6": {
+                  "kind": "fixed",
+                  "value": "3"
+                }
+              }
+            }
+          }
+        ],
+        "ownerAwakenerName": "Tulu: Godking"
+      }
+    ],
+    "talents": [
+      {
+        "schemaVersion": 3,
+        "kind": "talent",
+        "id": "talent.tulu-godking.lightless-bottom",
+        "name": "Lightless Bottom",
+        "route": {
+          "slug": "lightless-bottom",
+          "canonicalPath": "/database/awakeners/tulu-godking/talents/lightless-bottom"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "family": "passive",
+        "descriptionTemplate": "When Tulu: Godking is on the team, the {Aequor Realm} transforms into {overlay:Benthos: Aequor} Realm.",
+        "descriptionArgs": {},
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "talent",
+        "id": "talent.tulu-godking.dei-gratia",
+        "name": "Dei Gratia",
+        "route": {
+          "slug": "dei-gratia",
+          "canonicalPath": "/database/awakeners/tulu-godking/talents/dei-gratia"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "family": "passive",
+        "descriptionTemplate": "In boss battles only:\nGodking gains 1 {Erosion} at the start of each turn. At the end of your turn, the team takes damage equal to 10% of its Max HP per stack.\nWhen an Awakener plays {Gnosis Rouse}, Godking gains 3 {Etched Memory}.\nWhen your team is about to be defeated or after six turns elapse, Godking spends all Awakeners' Aliemus, loses all {Erosion} and Godking Authority, and becomes {Tulu: Theophany}.",
+        "descriptionArgs": {},
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "talent",
+        "id": "talent.tulu-godking.madness-omen",
+        "name": "Madness Omen",
+        "route": {
+          "slug": "madness-omen",
+          "canonicalPath": "/database/awakeners/tulu-godking/talents/madness-omen"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "family": "madness_omen",
+        "maxLevel": 12,
+        "descriptionTemplate": "Obtain [Arg1] Aliemus after the start of exploration.",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gainPerLevel": "5"
+          }
+        },
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "talent",
+        "id": "talent.tulu-godking.soulforge-aptitude",
+        "name": "Soulforge Aptitude",
+        "route": {
+          "slug": "soulforge-aptitude",
+          "canonicalPath": "/database/awakeners/tulu-godking/talents/soulforge-aptitude"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "family": "soulforge_aptitude",
+        "maxLevel": 10,
+        "descriptionTemplate": "Only active in {Astral Reign} stages.\nCON, ATK, and DEF +[Arg1]%. Gain [Arg2] Keyflare after playing {Gnosis Rouse} for the first time.\nTentacle auto-attack DMG multiplier +[Arg5]%. Each {Resonance} increases the next {World-Drowning Tide}'s final DMG by [Arg4]%, stacking up to five times. With 1/2/3 other {Lemurian} Awakeners, each Awakener gains [Arg6]/[Arg7]/[Arg8] Aliemus at battle start.",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gainPerLevel": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gainPerLevel": "50"
+          },
+          "Arg3": {
+            "kind": "linear",
+            "base": "10",
+            "gainPerLevel": "10"
+          },
+          "Arg4": {
+            "kind": "linear",
+            "base": "3",
+            "gainPerLevel": "3"
+          },
+          "Arg5": {
+            "kind": "linear",
+            "base": "5",
+            "gainPerLevel": "5"
+          },
+          "Arg6": {
+            "kind": "fixed",
+            "value": "6"
+          },
+          "Arg7": {
+            "kind": "fixed",
+            "value": "15"
+          },
+          "Arg8": {
+            "kind": "fixed",
+            "value": "30"
+          }
+        },
+        "ownerAwakenerName": "Tulu: Godking"
+      },
+      {
+        "schemaVersion": 3,
+        "kind": "talent",
+        "id": "talent.tulu-godking.gnostic-potential",
+        "name": "Gnostic Potential",
+        "route": {
+          "slug": "gnostic-potential",
+          "canonicalPath": "/database/awakeners/tulu-godking/talents/gnostic-potential"
+        },
+        "ownerAwakenerId": "awakener-0063",
+        "family": "gnostic_potential",
+        "maxLevel": 5,
+        "defaultMaxed": true,
+        "descriptionTemplate": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n\u00b7CON +[Talent_Attr_Lv_physique]\n\u00b7ATK +[Talent_Attr_Lv_atk]\n\u00b7DEF +[Talent_Attr_Lv_def]",
+        "descriptionArgs": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gainPerLevel": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "12",
+              "15",
+              "19"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "9",
+              "13",
+              "18",
+              "22"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "12"
+            ]
+          }
+        },
+        "ownerAwakenerName": "Tulu: Godking"
+      }
+    ],
+    "build": null,
+    "annotation": {
+      "id": "awakener-0063",
+      "teamRoles": [
+        "main_dps",
+        "weak_applier",
+        "vuln_applier",
+        "keyflare_support",
+        "aliemus_battery",
+        "tentacle_enabler",
+        "shielder"
+      ],
+      "synergyTags": [
+        "divine_realm",
+        "lemurian_preferred",
+        "tentacle_scaling"
+      ],
+      "requires": [],
+      "synergizesWith": [
+        "awakener-0032",
+        "awakener-0035",
+        "awakener-0021",
+        "awakener-0017",
+        "awakener-0055",
+        "awakener-0058"
+      ],
+      "conflictsWith": [],
+      "viabilityFloor": "E0",
+      "enlightenBreakpoints": [
+        "E1",
+        "E3",
+        "OE"
+      ],
+      "keySkillSlots": [
+        "Skill1",
+        "Skill2",
+        "Exalt"
+      ],
+      "keyTalents": [
+        "soulforge_aptitude"
+      ],
+      "anchorPosse": "posse-0065",
+      "recommendedPosses": [
+        "posse-0065"
+      ],
+      "isDivineRealm": true,
+      "realmRewrite": "DIVINE_AEQUOR",
+      "tier": "A",
+      "notes": "Aequor Lemurian who brings Benthos: Aequor and turns boss fights into a two-phase plan. Every one of his cards has a Resonance 3 bonus that fires when three cards from other Awakeners are played before it. Resonance on his Strike puts Vulnerable on all enemies, Resonance on his Defense puts Weakness on all enemies, Undying Epitaph doubles its Keyflare, and Great Old Decree commands every Tentacle to hit all enemies while feeding the team Aliemus. His Exalt adds Temporary Crit and hits the highest-HP enemy three times off the team's Tentacle DMG, with the third hit doubled.\n\nIn boss fights Dei Gratia stacks Erosion every turn, and each stack costs the team 10% of its Max HP at end of turn. After six turns, or when the team is about to fall, he spends everyone's Aliemus and becomes Tulu: Theophany. Theophany fights alone for up to six turns with a separate deck of Asterisms that deal ATK-scaling Fixed DMG. Etched Memory banked before the switch, cleared Erosion and permanent Relics all strengthen this phase. When it ends, Morimens hits every enemy for a large Fixed DMG nuke, the team returns fully healed and Tulu leaves the battle. A free Stars Surge then fires at the start of each later turn.\n\nE1 adds Aliemus on Resonance and raises Theophany's Fixed DMG, both scaling with Aliemus Regen on him, his Wheel and his Covenant. E2 stacks Great Old Decree's multiplier and cheapens Runes. E3 triples the Exalt's last hit, Prepares every card in hand, and makes Morimens triple damage that also inflicts Fainted. OE triples the Temporary Crit his Exalt grants. He wants teammates with cheap cards to reach Resonance, and Lemurian partners add Aliemus at battle start in Astral Reign.",
+      "keyPairings": [
+        {
+          "partnerId": "awakener-0035",
+          "reason": "Both are Lemurians who run Benthos: Aequor, and her Tentacle DMG and card draw make his Resonance and Exalt land harder"
+        },
+        {
+          "partnerId": "awakener-0032",
+          "reason": "Lemurian Aliemus and Weakness/Vulnerable support that fills the turns before his Resonance cards are online"
+        }
+      ],
+      "divineRealmNote": "Lightless Bottom turns Aequor into Benthos: Aequor, the same rewrite Murphy: Fauxborn and Vortice bring. Stances become stronger Benthos versions on a 3-turn cooldown and Realm Mastery counts as Benthos: Aequor Mastery.",
+      "contentNotes": {
+        "arc2": "Soulforge adds Keyflare on his first Gnosis Rouse, raises Tentacle auto-attack damage, and lets each Resonance boost the next World-Drowning Tide. With 1/2/3 other Lemurians, every Awakener starts the battle with 6/15/30 Aliemus.",
+        "dtide": "The Theophany switch only happens in boss battles, so the full two-phase plan applies to boss waves. Erosion damage ramps each turn, so the team needs enough sustain to bank Etched Memory before the switch."
+      }
     },
     "annotationPending": false
   }

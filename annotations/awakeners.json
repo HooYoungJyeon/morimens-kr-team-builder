@@ -255,7 +255,8 @@
       "awakener-0010",
       "awakener-0022",
       "awakener-0024",
-      "awakener-0053"
+      "awakener-0053",
+      "awakener-0015"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -594,7 +595,8 @@
       "awakener-0054",
       "awakener-0018",
       "awakener-0005",
-      "awakener-0057"
+      "awakener-0057",
+      "awakener-0063"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -751,7 +753,8 @@
       "awakener-0050",
       "awakener-0032",
       "awakener-0005",
-      "awakener-0057"
+      "awakener-0057",
+      "awakener-0063"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1026,7 +1029,11 @@
       "awakener-0018",
       "awakener-0012",
       "awakener-0030",
-      "awakener-0057"
+      "awakener-0057",
+      "awakener-0054",
+      "awakener-0037",
+      "awakener-0060",
+      "awakener-0001"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E3",
@@ -1141,7 +1148,9 @@
       "awakener-0035",
       "awakener-0001",
       "awakener-0045",
-      "awakener-0057"
+      "awakener-0057",
+      "awakener-0034",
+      "awakener-0063"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1150,7 +1159,11 @@
     ],
     "keySkillSlots": [],
     "keyTalents": [],
-    "recommendedPosses": [],
+    "recommendedPosses": [
+      "posse-0030",
+      "posse-0025",
+      "posse-0023"
+    ],
     "isDivineRealm": false,
     "tier": "A",
     "notes": "The premier do-everything Aequor support \u2014 makes Aliemus, applies premium Weakness/Vulnerable debuffs, boosts team damage, heals at low HP and triggers poison. One of only two units (with Vortice) who can stack Realm Mastery in combat. Reliant on her Rouse; staple of GMurphy Lemurian teams but fits any team 'with blue in it'."
@@ -1255,7 +1268,8 @@
       "awakener-0032",
       "awakener-0050",
       "awakener-0021",
-      "awakener-0034"
+      "awakener-0034",
+      "awakener-0063"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1444,7 +1458,8 @@
       "awakener-0046",
       "awakener-0014",
       "awakener-0048",
-      "awakener-0055"
+      "awakener-0055",
+      "awakener-0006"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E2",
@@ -1960,7 +1975,10 @@
       "awakener-0037",
       "awakener-0030",
       "awakener-0017",
-      "awakener-0002"
+      "awakener-0002",
+      "awakener-0018",
+      "awakener-0060",
+      "awakener-0029"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1972,7 +1990,9 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0023"
+      "posse-0023",
+      "posse-0030",
+      "posse-0015"
     ],
     "isDivineRealm": false,
     "tier": "A",
@@ -2498,5 +2518,69 @@
       "arc2": "Strongest in Astral Reign, where Primordia: Chaos opens every fight with 2000 Keyflare and her talent doubles the Boiling Anger bonus."
     },
     "realmRewrite": "PRIMORDIA_CHAOS"
+  },
+  "awakener-0063": {
+    "id": "awakener-0063",
+    "teamRoles": [
+      "main_dps",
+      "weak_applier",
+      "vuln_applier",
+      "keyflare_support",
+      "aliemus_battery",
+      "tentacle_enabler",
+      "shielder"
+    ],
+    "synergyTags": [
+      "divine_realm",
+      "lemurian_preferred",
+      "tentacle_scaling"
+    ],
+    "requires": [],
+    "synergizesWith": [
+      "awakener-0032",
+      "awakener-0035",
+      "awakener-0021",
+      "awakener-0017",
+      "awakener-0055",
+      "awakener-0058"
+    ],
+    "conflictsWith": [],
+    "viabilityFloor": "E0",
+    "enlightenBreakpoints": [
+      "E1",
+      "E3",
+      "OE"
+    ],
+    "keySkillSlots": [
+      "Skill1",
+      "Skill2",
+      "Exalt"
+    ],
+    "keyTalents": [
+      "soulforge_aptitude"
+    ],
+    "anchorPosse": "posse-0065",
+    "recommendedPosses": [
+      "posse-0065"
+    ],
+    "isDivineRealm": true,
+    "realmRewrite": "DIVINE_AEQUOR",
+    "tier": "A",
+    "notes": "Aequor Lemurian who brings Benthos: Aequor and turns boss fights into a two-phase plan. Every one of his cards has a Resonance 3 bonus that fires when three cards from other Awakeners are played before it. Resonance on his Strike puts Vulnerable on all enemies, Resonance on his Defense puts Weakness on all enemies, Undying Epitaph doubles its Keyflare, and Great Old Decree commands every Tentacle to hit all enemies while feeding the team Aliemus. His Exalt adds Temporary Crit and hits the highest-HP enemy three times off the team's Tentacle DMG, with the third hit doubled.\n\nIn boss fights Dei Gratia stacks Erosion every turn, and each stack costs the team 10% of its Max HP at end of turn. After six turns, or when the team is about to fall, he spends everyone's Aliemus and becomes Tulu: Theophany. Theophany fights alone for up to six turns with a separate deck of Asterisms that deal ATK-scaling Fixed DMG. Etched Memory banked before the switch, cleared Erosion and permanent Relics all strengthen this phase. When it ends, Morimens hits every enemy for a large Fixed DMG nuke, the team returns fully healed and Tulu leaves the battle. A free Stars Surge then fires at the start of each later turn.\n\nE1 adds Aliemus on Resonance and raises Theophany's Fixed DMG, both scaling with Aliemus Regen on him, his Wheel and his Covenant. E2 stacks Great Old Decree's multiplier and cheapens Runes. E3 triples the Exalt's last hit, Prepares every card in hand, and makes Morimens triple damage that also inflicts Fainted. OE triples the Temporary Crit his Exalt grants. He wants teammates with cheap cards to reach Resonance, and Lemurian partners add Aliemus at battle start in Astral Reign.",
+    "keyPairings": [
+      {
+        "partnerId": "awakener-0035",
+        "reason": "Both are Lemurians who run Benthos: Aequor, and her Tentacle DMG and card draw make his Resonance and Exalt land harder"
+      },
+      {
+        "partnerId": "awakener-0032",
+        "reason": "Lemurian Aliemus and Weakness/Vulnerable support that fills the turns before his Resonance cards are online"
+      }
+    ],
+    "divineRealmNote": "Lightless Bottom turns Aequor into Benthos: Aequor, the same rewrite Murphy: Fauxborn and Vortice bring. Stances become stronger Benthos versions on a 3-turn cooldown and Realm Mastery counts as Benthos: Aequor Mastery.",
+    "contentNotes": {
+      "arc2": "Soulforge adds Keyflare on his first Gnosis Rouse, raises Tentacle auto-attack damage, and lets each Resonance boost the next World-Drowning Tide. With 1/2/3 other Lemurians, every Awakener starts the battle with 6/15/30 Aliemus.",
+      "dtide": "The Theophany switch only happens in boss battles, so the full two-phase plan applies to boss waves. Erosion damage ramps each turn, so the team needs enough sustain to bank Etched Memory before the switch."
+    }
   }
 }

@@ -50,13 +50,16 @@ describe('tier list data', () => {
       if (entry.endgameSupportRank) {
         expect(['S', 'A', 'B', 'C']).toContain(entry.endgameSupportRank)
       }
-      // Every entry has to say something, or it should not be in the file.
-      expect(
-        entry.dpsRank ||
-          entry.supportRank ||
-          entry.endgameDpsRank ||
-          entry.endgameSupportRank
-      ).toBeTruthy()
+      // Every entry has to say something, or it should not be in the file. A
+      // unit released after the last publication says so with unrankedSince
+      // and must then carry no grade at all.
+      const graded =
+        entry.dpsRank || entry.supportRank || entry.endgameDpsRank || entry.endgameSupportRank
+      if (entry.unrankedSince) {
+        expect(graded, `${entry.name} is marked unranked but carries a grade`).toBeFalsy()
+      } else {
+        expect(graded).toBeTruthy()
+      }
     }
   })
 
@@ -168,7 +171,10 @@ describe('endgame tier lists', () => {
     const graded = Object.values(tiers).filter(
       (t) => t.endgameDpsRank || t.endgameSupportRank
     )
-    expect(graded.length).toBe(51)
+    // 53 as of the 2026-11-30 re-transcription: Karen and Vivian joined.
+    // Hameln, Salvador and Pontos picked up endgame DPS grades on top of
+    // support grades they already had, so they do not move the count.
+    expect(graded.length).toBe(53)
 
     const caecus = tiers[awakenerIdByName('Caecus')]
     expect(caecus.supportRank).toBe('B')

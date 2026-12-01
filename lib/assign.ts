@@ -135,6 +135,7 @@ const NICHE_MYTHIC_WHEEL_IDS = new Set([
   'wheel-0165', // Sakura Reveries — paid event wheel
   'wheel-0183', // Imago's Clinic — event wheel, exploration-start card
   'wheel-0184', // Next Time It Rains — event wheel, exploration-start sigils/card
+  'wheel-0187', // A Shore Unreached — event wheel, Gnosis Rouse crit + Keyflare Rouse refund
 ])
 
 // Assign up to 2 wheels to a unit, best-tier-first, from owned inventory.

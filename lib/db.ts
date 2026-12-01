@@ -147,6 +147,12 @@ export interface TierListEntry {
   endgameDpsFloor?: string
   endgameSupportFloor?: string
   source?: string
+  /**
+   * Set when a unit is newer than the published lists. The entry exists so the
+   * every-awakener coverage check still holds, but it carries no grade: absence
+   * stays absence until the source ranks them.
+   */
+  unrankedSince?: string
 }
 
 /**
