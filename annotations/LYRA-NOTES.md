@@ -1274,3 +1274,46 @@ Tinct, Winkle, Jenkin, Casiah. The free starters (Ramona, Doll, Lotan, Ogier)
 and the other standard units are not on that list. Items now take an optional
 `pool` of exact ids for named sets like this; it ranks with realm-and-arc packs
 when the advice engine picks a route.
+
+## 2026-12-03 — Team Unique covenants are worn once per team
+
+Reported in the community Discord: a generated team gave Life Drain to both
+Aigis and Thais. Since 2.6.0 the engine tracks covenants per copy, so a player
+holding two Life Drain copies could field both. That is right for ordinary sets
+(two Burial Ground's Sighs both work) but wrong for Team Unique sets, whose
+6-piece bonus only applies once per team. `isTeamUniqueCovenant` reads "Team
+Unique" from the set text (12 sets today: Life Drain, April Tribute, Dream of
+Medicine, Paradox, Ring of Chamber 36, Unstained Chronicle, Organic Form,
+Photosynthesis Ritual, Cocoon of the Maiden, Sweet Slug, Re-evolution,
+Returnal Line). Within a team the first wearer keeps it, in carry-first gearing
+order; later teammates fall through to their next recommended set. The board
+shows a "2nd pick" label under that covenant, with the reason on hover. Covenant
+reuse across D-Tide teams is unchanged. Made the default rather than the
+suggested toggle, since the duplicate set does nothing.
+
+### Same day — BiS covenant pairs now lead with the handbook's
+
+Felix: each handbook build names two covenant sets, and those should drive the
+fallback when a Team Unique set is taken. `db/bis.json` covenant lists had
+drifted toward the Compendium's endgame picks (Re-evolution in many second
+slots), so 55 variants now lead with the handbook pair from mythaglibrary/website
+@ a43f162. Mapping: a DPS-named variant takes the guide's DPS build, a support-,
+tank- or defence-named variant takes the guide's support or tank build, and a
+"standard" variant goes by the character's primary role (main_dps → DPS build,
+otherwise the first non-DPS build). Sets already listed stay after the handbook
+pair as deeper fallbacks; nothing was removed. Variants whose role has no
+matching guide build ("24" Support, Salvador DPS, Pickman Sub DPS) were left
+unchanged.
+
+Example: Aigis and Thais both lead with Life Drain, then Deus Ex Machina. On one
+team, the first one geared keeps Life Drain and the other gets Deus Ex Machina,
+or the next set in their list if no copy of it is free.
+
+### Same day — who keeps a contested Team Unique set
+
+Felix: Thais's best set is Life Drain. Covenants are now claimed in their own
+order: carries first (main_dps, then sub_dps), then the remaining teammates
+by newbie support rank (S > A > B+ > B > C+ > C), with the old gear order as
+the final tie-break. On Mouchette / Helot / Aigis / Thais, Thais (S) keeps Life
+Drain and Aigis (A) falls back to Deus Ex Machina, or her next free set.
+Wheel gearing order is unchanged.

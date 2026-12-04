@@ -24,6 +24,8 @@ export interface SlotPlan {
   blurb?: string;
   wheelIds?: string[]; // up to two equipped wheels
   covenantId?: string;
+  /** Why the covenant is a fallback (a Team Unique set a teammate already wears). */
+  covenantNote?: string;
 }
 
 export interface GearOptions {
@@ -564,6 +566,15 @@ function Slot({
             <span className="w-full truncate text-center text-[11px] leading-tight text-[var(--text-muted)]">
               {covenantName ?? (editable ? "Set" : "—")}
             </span>
+            {plan?.covenantNote && (
+              <span
+                className="cursor-help rounded border border-[var(--border)] px-1 text-[9px] leading-tight text-[var(--text-muted)]"
+                title={plan.covenantNote}
+                aria-label={plan.covenantNote}
+              >
+                2nd pick
+              </span>
+            )}
           </div>
         </div>
 
@@ -663,7 +674,7 @@ export default function FormationBoard({
   posseId?: string;
   onChangeSlots: (next: (string | null)[]) => void;
   gear?: GearOptions;
-  onChangeSlotGear?: (slotIndex: number, patch: { wheelIds?: string[]; covenantId?: string }) => void;
+  onChangeSlotGear?: (slotIndex: number, patch: { wheelIds?: string[]; covenantId?: string; covenantNote?: string }) => void;
   onChangePosse?: (id: string | undefined) => void;
   onClearAll?: () => void;
   onImport?: (lineup: {
@@ -896,7 +907,8 @@ export default function FormationBoard({
         })),
         currentId: sid && plans ? plans[sid]?.covenantId : undefined,
         onSelect: (id) => {
-          onChangeSlotGear?.(picker.slotIndex, { covenantId: id ?? undefined });
+          // A hand-picked covenant is no longer the engine's fallback.
+          onChangeSlotGear?.(picker.slotIndex, { covenantId: id ?? undefined, covenantNote: undefined });
           setPicker(null);
         },
         onClose: () => setPicker(null),

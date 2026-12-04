@@ -33,7 +33,7 @@ import {
   rankCopiesFor,
   getPosseEntry,
 } from './roster'
-import { getBisData, getWheels, getWheelPurposeOverrides, type BisVariant } from './db'
+import { getBisData, getCovenants, getTierLists, getWheels, getWheelPurposeOverrides, type BisVariant } from './db'
 import { analyzeTeam } from './team-analysis'
 import { wheelFitScore, type WheelPurposeOverrides } from './wheel-fit'
 import { teamWants, posseFitScore, posseFitReason } from './posse-fit'
@@ -435,15 +435,44 @@ function allCopiesBound(
 
 // Pick the best owned recommended covenant (or the top recommendation as a
 // target if none are owned), with completion info and priority substats.
+/**
+ * Whether a covenant's 6-piece bonus is Team Unique. A second copy of such a
+ * set on the same team does nothing, so it may only be worn once per team.
+ * Read from the set text rather than a hand list so new covenants are covered.
+ */
+export function isTeamUniqueCovenant(covenantId: string): boolean {
+  const cov = getCovenants()[covenantId]
+  return !!cov?.setEffects?.some((e) => /^Team Unique\b/i.test(e.descriptionTemplate ?? ''))
+}
+
 export function recommendCovenant(
   awakener: EnrichedAwakener,
   roster: UserRoster,
   role?: string,
-  usedCovenantIds: Set<string> = new Set()
+  usedCovenantIds: Set<string> = new Set(),
+  /** Team Unique sets already worn on this team, keyed by set id → wearer's name. */
+  teamUniqueHolders: Map<string, string> = new Map()
 ): CovenantRecommendation {
   const variant = primaryVariant(awakener)
   const ids = recommendedCovenantsFor(awakener, role)
   const prioritySubstats = substatPriorityFor(awakener, role)
+  const covenantName = (id: string) => getCovenants()[id]?.name ?? id
+  // The first Team Unique set this awakener would have worn but a teammate
+  // already holds. Reported on whatever is picked instead.
+  let blockedBy: { setId: string; holder: string } | undefined
+  const blocked = (covenantId: string): boolean => {
+    const holder = teamUniqueHolders.get(covenantId)
+    if (!holder || !isTeamUniqueCovenant(covenantId)) return false
+    blockedBy ??= { setId: covenantId, holder }
+    return true
+  }
+  const fallbackNote = () =>
+    blockedBy
+      ? `${covenantName(blockedBy.setId)} is Team Unique and already worn by ${blockedBy.holder}, so this is the next-best set.`
+      : undefined
+  const claim = (covenantId: string) => {
+    if (isTeamUniqueCovenant(covenantId)) teamUniqueHolders.set(covenantId, awakener.name)
+  }
 
   // A covenant copy is a physical item: two characters can't wear the same one.
   // Before 2.6.0 that made the whole set unique, which is what `usedCovenantIds`
@@ -452,12 +481,14 @@ export function recommendCovenant(
   // legitimately appears on three boards. Copies bound to somebody else are
   // filtered out upstream by rankCopiesFor.
   for (const covenantId of ids) {
+    if (blocked(covenantId)) continue
     const entry = getCovenantEntry(roster, covenantId)
     const copy = rankCopiesFor(entry, awakener.id, prioritySubstats).find(
       (c) => !usedCovenantIds.has(copyKey(covenantId, c.id))
     )
     if (copy) {
       usedCovenantIds.add(copyKey(covenantId, copy.id))
+      claim(covenantId)
       const prismatic = copy.boundTo === awakener.id
       return {
         covenantId,
@@ -469,6 +500,7 @@ export function recommendCovenant(
         note: prismatic
           ? 'Bound to this awakener — Prismatic, +50% main attribute.'
           : undefined,
+        teamUniqueFallback: fallbackNote(),
       }
     }
   }
@@ -479,8 +511,10 @@ export function recommendCovenant(
   // already wearing. Telling someone to "build toward" a set sitting in their
   // inventory is the failure mode worth avoiding here.
   for (const target of ids) {
+    if (blocked(target)) continue
     if (usedCovenantIds.has(copyKey(target, 'target'))) continue
     usedCovenantIds.add(copyKey(target, 'target'))
+    claim(target)
     const entry = getCovenantEntry(roster, target)
     const held = covenantCopies(entry).length
     let acquisitionNote = 'Not owned — recommended covenant to build toward.'
@@ -496,6 +530,7 @@ export function recommendCovenant(
       sixPieceAvailable: false,
       prioritySubstats,
       acquisitionNote,
+      teamUniqueFallback: fallbackNote(),
     }
   }
 
@@ -758,6 +793,10 @@ export function buildTeamRecommendation(
   // Covenants are per-team unique by copy — one physical set can't be worn by
   // two characters, but a player holding duplicates can field the set twice.
   const usedCovenantIds = new Set<string>()
+  // A Team Unique set (Life Drain, April Tribute, …) only works once per team,
+  // so even a player holding two copies gets it on one teammate; the next
+  // teammate who wants it falls through to their next recommended set.
+  const teamUniqueHolders = new Map<string, string>()
 
   // Gear the carry FIRST. Wheels are claimed from a shared pool, so whoever is
   // geared earlier gets first pick of idle SSRs — gearing in raw slot order let
@@ -775,6 +814,27 @@ export function buildTeamRecommendation(
   const reserved =
     reservedWheels ?? reserveBisWheels([candidate], roster, awakeners)
 
+  // Covenants are claimed in their own order. Carries still go first, but among
+  // the rest the stronger support wins a contested set: when Aigis and Thais both
+  // lead with Life Drain, which is Team Unique, Thais (S support) keeps it and
+  // Aigis (A) falls back to her second set. Wheels keep the gear order above.
+  const tiers = getTierLists()
+  const SUPPORT_RANK = ['S', 'A', 'B+', 'B', 'C+', 'C']
+  const supportRank = (id: string): number => {
+    const i = SUPPORT_RANK.indexOf(tiers[id]?.supportRank ?? '')
+    return i === -1 ? SUPPORT_RANK.length : i
+  }
+  const covenantOrder = [...gearOrder].sort(
+    (a, b) => gearRank(a) - gearRank(b) || supportRank(a) - supportRank(b)
+  )
+  const covenantById: Record<string, CovenantRecommendation> = {}
+  for (const id of covenantOrder) {
+    const awakener = awakeners[id]
+    if (!awakener) continue
+    const role = awakener.annotation?.teamRoles?.[0] ?? 'flex'
+    covenantById[id] = recommendCovenant(awakener, roster, role, usedCovenantIds, teamUniqueHolders)
+  }
+
   const assignmentById: Record<string, CharacterAssignment> = {}
   for (const id of gearOrder) {
     const awakener = awakeners[id]
@@ -782,7 +842,7 @@ export function buildTeamRecommendation(
     const ann = awakener.annotation
     const role = ann?.teamRoles?.[0] ?? 'flex'
     const wheelAssignments = assignWheels(awakener, roster, usedWheelIds, role, reserved)
-    const covenantRecommendation = recommendCovenant(awakener, roster, role, usedCovenantIds)
+    const covenantRecommendation = covenantById[id]
 
     if (wheelAssignments.some(w => w.tier === 'FALLBACK')) {
       investmentWarnings.push(`${awakener.name} is missing recommended wheels.`)

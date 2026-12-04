@@ -23,12 +23,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0014",
-            "covenantName": "April Tribute"
-          },
-          {
             "covenantId": "covenant-0020",
             "covenantName": "Steppenwolf"
+          },
+          {
+            "covenantId": "covenant-0004",
+            "covenantName": "Crimson Pulse"
+          },
+          {
+            "covenantId": "covenant-0014",
+            "covenantName": "April Tribute"
           }
         ],
         "preferredStats": [
@@ -105,6 +109,10 @@
         ],
         "covenants": [
           {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
             "covenantId": "covenant-0018",
             "covenantName": "Feast from Afar"
           }
@@ -139,6 +147,10 @@
           {
             "covenantId": "covenant-0017",
             "covenantName": "Dream of Medicine"
+          },
+          {
+            "covenantId": "covenant-0018",
+            "covenantName": "Feast from Afar"
           },
           {
             "covenantId": "covenant-0014",
@@ -177,6 +189,10 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0019",
+            "covenantName": "Unstained Chronicle"
+          },
           {
             "covenantId": "covenant-0002",
             "covenantName": "Re-evolution"
@@ -219,12 +235,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0002",
-            "covenantName": "Re-evolution"
-          },
-          {
             "covenantId": "covenant-0017",
             "covenantName": "Dream of Medicine"
+          },
+          {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0002",
+            "covenantName": "Re-evolution"
           }
         ],
         "preferredStats": [
@@ -305,6 +325,14 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0018",
+            "covenantName": "Feast from Afar"
+          },
+          {
+            "covenantId": "covenant-0009",
+            "covenantName": "Paradox"
+          },
           {
             "covenantId": "covenant-0014",
             "covenantName": "April Tribute"
@@ -390,12 +418,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0002",
-            "covenantName": "Re-evolution"
-          },
-          {
             "covenantId": "covenant-0001",
             "covenantName": "Deus Ex Machina"
+          },
+          {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0002",
+            "covenantName": "Re-evolution"
           }
         ],
         "preferredStats": [
@@ -517,6 +549,10 @@
             "covenantName": "April Tribute"
           },
           {
+            "covenantId": "covenant-0004",
+            "covenantName": "Crimson Pulse"
+          },
+          {
             "covenantId": "covenant-0017",
             "covenantName": "Dream of Medicine"
           }
@@ -554,12 +590,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0018",
-            "covenantName": "Feast from Afar"
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
           },
           {
             "covenantId": "covenant-0008",
             "covenantName": "Cursed Rabbit"
+          },
+          {
+            "covenantId": "covenant-0018",
+            "covenantName": "Feast from Afar"
           }
         ],
         "preferredStats": [
@@ -600,12 +640,12 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0020",
-            "covenantName": "Steppenwolf"
-          },
-          {
             "covenantId": "covenant-0013",
             "covenantName": "Life Drain"
+          },
+          {
+            "covenantId": "covenant-0020",
+            "covenantName": "Steppenwolf"
           }
         ],
         "preferredStats": [
@@ -636,12 +676,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0018",
-            "covenantName": "Feast from Afar"
-          },
-          {
             "covenantId": "covenant-0008",
             "covenantName": "Cursed Rabbit"
+          },
+          {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0018",
+            "covenantName": "Feast from Afar"
           }
         ],
         "preferredStats": [
@@ -676,6 +720,10 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0013",
+            "covenantName": "Life Drain"
+          },
           {
             "covenantId": "covenant-0004",
             "covenantName": "Crimson Pulse"
@@ -805,6 +853,10 @@
         ],
         "covenants": [
           {
+            "covenantId": "covenant-0004",
+            "covenantName": "Crimson Pulse"
+          },
+          {
             "covenantId": "covenant-0009",
             "covenantName": "Paradox"
           },
@@ -855,6 +907,10 @@
             "covenantName": "Scarlet Embrace"
           },
           {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
             "covenantId": "covenant-0004",
             "covenantName": "Crimson Pulse"
           }
@@ -901,6 +957,10 @@
             "covenantName": "Dream of Medicine"
           },
           {
+            "covenantId": "covenant-0004",
+            "covenantName": "Crimson Pulse"
+          },
+          {
             "covenantId": "covenant-0014",
             "covenantName": "April Tribute"
           }
@@ -943,12 +1003,12 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0003",
-            "covenantName": "Scarlet Embrace"
-          },
-          {
             "covenantId": "covenant-0004",
             "covenantName": "Crimson Pulse"
+          },
+          {
+            "covenantId": "covenant-0003",
+            "covenantName": "Scarlet Embrace"
           }
         ],
         "preferredStats": [
@@ -989,12 +1049,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0018",
-            "covenantName": "Feast from Afar"
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
           },
           {
             "covenantId": "covenant-0008",
             "covenantName": "Cursed Rabbit"
+          },
+          {
+            "covenantId": "covenant-0018",
+            "covenantName": "Feast from Afar"
           }
         ],
         "preferredStats": [
@@ -1025,12 +1089,12 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0014",
-            "covenantName": "April Tribute"
-          },
-          {
             "covenantId": "covenant-0020",
             "covenantName": "Steppenwolf"
+          },
+          {
+            "covenantId": "covenant-0014",
+            "covenantName": "April Tribute"
           }
         ],
         "preferredStats": [
@@ -1071,12 +1135,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0008",
-            "covenantName": "Cursed Rabbit"
-          },
-          {
             "covenantId": "covenant-0006",
             "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
+          },
+          {
+            "covenantId": "covenant-0008",
+            "covenantName": "Cursed Rabbit"
           }
         ],
         "preferredStats": [
@@ -1113,7 +1181,11 @@
         "covenants": [
           {
             "covenantId": "covenant-0017",
-            "covenantName": "Dream of Medicaments"
+            "covenantName": "Dream of Medicine"
+          },
+          {
+            "covenantId": "covenant-0004",
+            "covenantName": "Crimson Pulse"
           },
           {
             "covenantId": "covenant-0014",
@@ -1150,6 +1222,10 @@
           {
             "covenantId": "covenant-0006",
             "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0004",
+            "covenantName": "Crimson Pulse"
           },
           {
             "covenantId": "covenant-0008",
@@ -1192,6 +1268,14 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
+          },
           {
             "covenantId": "covenant-0018",
             "covenantName": "Feast from Afar"
@@ -1239,12 +1323,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0002",
-            "covenantName": "Re-evolution"
-          },
-          {
             "covenantId": "covenant-0006",
             "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0003",
+            "covenantName": "Scarlet Embrace"
+          },
+          {
+            "covenantId": "covenant-0002",
+            "covenantName": "Re-evolution"
           }
         ],
         "preferredStats": [
@@ -1279,6 +1367,14 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
+          },
           {
             "covenantId": "covenant-0002",
             "covenantName": "Re-evolution"
@@ -1372,12 +1468,12 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0017",
-            "covenantName": "Dream of Medicine"
-          },
-          {
             "covenantId": "covenant-0013",
             "covenantName": "Life Drain"
+          },
+          {
+            "covenantId": "covenant-0017",
+            "covenantName": "Dream of Medicine"
           }
         ],
         "preferredStats": [
@@ -1415,6 +1511,10 @@
           {
             "covenantId": "covenant-0017",
             "covenantName": "Dream of Medicine"
+          },
+          {
+            "covenantId": "covenant-0004",
+            "covenantName": "Crimson Pulse"
           },
           {
             "covenantId": "covenant-0014",
@@ -1459,12 +1559,12 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0012",
-            "covenantName": "Ring of Chamber 36"
-          },
-          {
             "covenantId": "covenant-0006",
             "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0012",
+            "covenantName": "Ring of Chamber 36"
           }
         ],
         "preferredStats": [
@@ -1504,6 +1604,14 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
+          },
           {
             "covenantId": "covenant-0002",
             "covenantName": "Re-evolution"
@@ -1587,12 +1695,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0020",
-            "covenantName": "Steppenwolf"
+            "covenantId": "covenant-0017",
+            "covenantName": "Dream of Medicine"
           },
           {
-            "covenantId": "covenant-0017",
-            "covenantName": "Dream of Medicaments"
+            "covenantId": "covenant-0004",
+            "covenantName": "Crimson Pulse"
+          },
+          {
+            "covenantId": "covenant-0020",
+            "covenantName": "Steppenwolf"
           }
         ],
         "preferredStats": [
@@ -1628,12 +1740,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0018",
-            "covenantName": "Feast from Afar"
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
           },
           {
             "covenantId": "covenant-0008",
             "covenantName": "Cursed Rabbit"
+          },
+          {
+            "covenantId": "covenant-0018",
+            "covenantName": "Feast from Afar"
           }
         ],
         "preferredStats": [
@@ -1676,6 +1792,10 @@
           {
             "covenantId": "covenant-0013",
             "covenantName": "Life Drain"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
           },
           {
             "covenantId": "covenant-0003",
@@ -1805,6 +1925,10 @@
             "covenantName": "April Tribute"
           },
           {
+            "covenantId": "covenant-0020",
+            "covenantName": "Steppenwolf"
+          },
+          {
             "covenantId": "covenant-0004",
             "covenantName": "Crimson Pulse"
           }
@@ -1848,12 +1972,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0002",
-            "covenantName": "Re-evolution"
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
           },
           {
             "covenantId": "covenant-0006",
             "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0002",
+            "covenantName": "Re-evolution"
           }
         ],
         "preferredStats": [
@@ -1882,6 +2010,10 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0020",
+            "covenantName": "Steppenwolf"
+          },
           {
             "covenantId": "covenant-0014",
             "covenantName": "April Tribute"
@@ -1929,12 +2061,12 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0008",
-            "covenantName": "Cursed Rabbit"
-          },
-          {
             "covenantId": "covenant-0006",
             "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0008",
+            "covenantName": "Cursed Rabbit"
           }
         ],
         "preferredStats": [
@@ -1970,7 +2102,11 @@
         "covenants": [
           {
             "covenantId": "covenant-0017",
-            "covenantName": "Dream of Medicaments"
+            "covenantName": "Dream of Medicine"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
           },
           {
             "covenantId": "covenant-0002",
@@ -2132,12 +2268,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0014",
-            "covenantName": "April Tribute"
-          },
-          {
             "covenantId": "covenant-0012",
             "covenantName": "Ring of Chamber 36"
+          },
+          {
+            "covenantId": "covenant-0004",
+            "covenantName": "Crimson Pulse"
+          },
+          {
+            "covenantId": "covenant-0014",
+            "covenantName": "April Tribute"
           }
         ],
         "preferredStats": [
@@ -2180,6 +2320,10 @@
           {
             "covenantId": "covenant-0013",
             "covenantName": "Life Drain"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
           },
           {
             "covenantId": "covenant-0002",
@@ -2259,8 +2403,16 @@
         ],
         "covenants": [
           {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0007",
+            "covenantName": "Twisted Twins: White"
+          },
+          {
             "covenantId": "covenant-0017",
-            "covenantName": "Dream of Medicaments"
+            "covenantName": "Dream of Medicine"
           },
           {
             "covenantId": "covenant-0002",
@@ -2302,6 +2454,10 @@
           {
             "covenantId": "covenant-0017",
             "covenantName": "Dream of Medicine"
+          },
+          {
+            "covenantId": "covenant-0003",
+            "covenantName": "Scarlet Embrace"
           },
           {
             "covenantId": "covenant-0006",
@@ -2346,6 +2502,14 @@
         ],
         "covenants": [
           {
+            "covenantId": "covenant-0020",
+            "covenantName": "Steppenwolf"
+          },
+          {
+            "covenantId": "covenant-0010",
+            "covenantName": "Photosynthesis Ritual"
+          },
+          {
             "covenantId": "covenant-0017",
             "covenantName": "Dream of Medicine"
           },
@@ -2385,6 +2549,10 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0017",
+            "covenantName": "Dream of Medicine"
+          },
           {
             "covenantId": "covenant-0008",
             "covenantName": "Cursed Rabbit"
@@ -2427,12 +2595,20 @@
         ],
         "covenants": [
           {
+            "covenantId": "covenant-0017",
+            "covenantName": "Dream of Medicine"
+          },
+          {
+            "covenantId": "covenant-0008",
+            "covenantName": "Cursed Rabbit"
+          },
+          {
             "covenantId": "covenant-0005",
             "covenantName": "Twisted Twins: Black"
           },
           {
             "covenantId": "covenant-0010",
-            "covenantName": "Photosynthesis Rite"
+            "covenantName": "Photosynthesis Ritual"
           }
         ],
         "preferredStats": [
@@ -2513,12 +2689,12 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0014",
-            "covenantName": "April Tribute"
-          },
-          {
             "covenantId": "covenant-0020",
             "covenantName": "Steppenwolf"
+          },
+          {
+            "covenantId": "covenant-0014",
+            "covenantName": "April Tribute"
           }
         ],
         "preferredStats": [
@@ -2605,6 +2781,14 @@
         ],
         "covenants": [
           {
+            "covenantId": "covenant-0007",
+            "covenantName": "Twisted Twins: White"
+          },
+          {
+            "covenantId": "covenant-0005",
+            "covenantName": "Twisted Twins: Black"
+          },
+          {
             "covenantId": "covenant-0006",
             "covenantName": "Burial Ground's Sighs"
           }
@@ -2682,12 +2866,16 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0002",
-            "covenantName": "Re-evolution"
+            "covenantId": "covenant-0003",
+            "covenantName": "Scarlet Embrace"
           },
           {
             "covenantId": "covenant-0006",
             "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0002",
+            "covenantName": "Re-evolution"
           }
         ],
         "preferredStats": [
@@ -2728,12 +2916,12 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0020",
-            "covenantName": "Steppenwolf"
-          },
-          {
             "covenantId": "covenant-0014",
             "covenantName": "April Tribute"
+          },
+          {
+            "covenantId": "covenant-0020",
+            "covenantName": "Steppenwolf"
           }
         ],
         "preferredStats": [
@@ -2814,6 +3002,14 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
+          },
           {
             "covenantId": "covenant-0018",
             "covenantName": "Feast from Afar"
@@ -2901,6 +3097,14 @@
         ],
         "covenants": [
           {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
+          },
+          {
             "covenantId": "covenant-0002",
             "covenantName": "Re-evolution"
           },
@@ -2951,6 +3155,10 @@
             "covenantName": "Doom Recurring"
           },
           {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
             "covenantId": "covenant-0001",
             "covenantName": "Deus Ex Machina"
           },
@@ -2986,6 +3194,14 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0017",
+            "covenantName": "Dream of Medicine"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
+          },
           {
             "covenantId": "covenant-0002",
             "covenantName": "Re-evolution"
@@ -3045,6 +3261,10 @@
           {
             "covenantId": "covenant-0017",
             "covenantName": "Dream of Medicine"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
           },
           {
             "covenantId": "covenant-0002",
@@ -3132,6 +3352,10 @@
             "covenantName": "April Tribute"
           },
           {
+            "covenantId": "covenant-0004",
+            "covenantName": "Crimson Pulse"
+          },
+          {
             "covenantId": "covenant-0009",
             "covenantName": "Paradox"
           },
@@ -3188,6 +3412,14 @@
         ],
         "covenants": [
           {
+            "covenantId": "covenant-0003",
+            "covenantName": "Scarlet Embrace"
+          },
+          {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
+          },
+          {
             "covenantId": "covenant-0014",
             "covenantName": "April Tribute"
           },
@@ -3198,10 +3430,6 @@
           {
             "covenantId": "covenant-0013",
             "covenantName": "Life Drain"
-          },
-          {
-            "covenantId": "covenant-0006",
-            "covenantName": "Burial Ground's Sighs"
           }
         ],
         "preferredStats": [
@@ -3332,6 +3560,10 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0005",
+            "covenantName": "Twisted Twins: Black"
+          },
           {
             "covenantId": "covenant-0017",
             "covenantName": "Dream of Medicine"

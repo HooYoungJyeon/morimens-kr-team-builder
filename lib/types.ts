@@ -546,6 +546,11 @@ export interface CovenantRecommendation {
   prioritySubstats: string[]
   acquisitionNote?: string
   note?: string
+  /**
+   * Set when the awakener's first-choice set is Team Unique and a teammate
+   * already wears it, so this is their next-best set. Shown beside the covenant.
+   */
+  teamUniqueFallback?: string
 }
 
 export interface PosseRecommendation {

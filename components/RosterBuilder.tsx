@@ -772,6 +772,7 @@ export default function RosterBuilder({ catalog }: { catalog: Catalog }) {
       blurb: c.skillNote || c.talentNote || undefined,
       wheelIds: c.wheelAssignments.map((w) => w.wheelId).filter(Boolean),
       covenantId: c.covenantRecommendation?.covenantId || undefined,
+      covenantNote: c.covenantRecommendation?.teamUniqueFallback,
     };
   }
 
