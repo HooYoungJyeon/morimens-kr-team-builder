@@ -211,3 +211,37 @@ describe('wheel targets', () => {
     }
   })
 })
+
+describe('Protoparadise', () => {
+  const proto = () => catalog.items.find((i) => i.slug === 'protoparadise')!
+  const slugsFor = (name: string, roster: UserRoster) =>
+    itemsForAwakener(awakeners[awakenerIdByName(name)], catalog, roster).map((i) => i.slug)
+
+  it('is in the catalog as a choose-one awakener selector over the 20 Realms Research characters', () => {
+    const p = proto()
+    expect(p).toBeDefined()
+    expect([p.grants, p.selection]).toEqual(['awakener', 'choose'])
+    expect(p.pool).toHaveLength(20)
+    for (const id of p.pool!) {
+      expect(awakeners[id], id).toBeDefined()
+      expect(awakeners[id].availabilityType).toBe('PERMANENT')
+    }
+  })
+
+  it('can grant a pool character whether or not it is owned', () => {
+    expect(slugsFor('Faint', emptyRoster())).toContain('protoparadise')
+    expect(slugsFor('Faint', fullRoster())).toContain('protoparadise')
+  })
+
+  it('cannot grant anyone outside the pool', () => {
+    for (const name of ['Ramona', 'Doll', 'Thais', 'Tulu: Godking']) {
+      expect(slugsFor(name, fullRoster()), name).not.toContain('protoparadise')
+    }
+  })
+
+  it('is named as the route when the player holds one', () => {
+    const roster = { ...emptyRoster(), currencies: { protoparadise: 2 } }
+    const items = itemsForAwakener(awakeners[awakenerIdByName('Winkle')], catalog, roster)
+    expect(routeSummary(items, roster)).toBe('You hold 2× Protoparadise')
+  })
+})

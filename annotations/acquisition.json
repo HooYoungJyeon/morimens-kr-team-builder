@@ -1,5 +1,5 @@
 {
-  "_note": "Every route by which a player can obtain a character copy or a Wheel of Destiny, described declaratively so the advice engine can say WHICH item gets a given recommendation rather than only naming the target. Each item states what it grants (awakener or wheel), whether the player picks the reward or it is random, and what pool it draws from. Constraints compose: `arc` limits to that arc's limited pool, `realm` limits to that realm, `ownedOnly` means it can only duplicate something already in the collection. Items are keyed by a stable slug so roster counts survive a rename.",
+  "_note": "Every route by which a player can obtain a character copy or a Wheel of Destiny, described declaratively so the advice engine can say WHICH item gets a given recommendation rather than only naming the target. Each item states what it grants (awakener or wheel), whether the player picks the reward or it is random, and what pool it draws from. Constraints compose: `arc` limits to that arc's limited pool, `realm` limits to that realm, `ownedOnly` means it can only duplicate something already in the collection, and `pool` lists the exact ids an item can grant when its pool is a named set. Items are keyed by a stable slug so roster counts survive a rename.",
   "_arcNames": {
     "FADED_LEGACY": "Faded Legacy (Arc 1)",
     "ASTRAL_REIGN": "Astral Reign (Arc 2)"
@@ -31,7 +31,10 @@
       "name": "Soul Rewind Core",
       "grants": "awakener",
       "selection": "choose",
-      "synthesis": { "from": "Soul Rewind Shard", "count": 10 },
+      "synthesis": {
+        "from": "Soul Rewind Shard",
+        "count": 10
+      },
       "note": "Free awakener selector. Synthesised from 10 Soul Rewind Shards, which drop when you pull a character already at +12."
     },
     {
@@ -39,10 +42,41 @@
       "name": "Fate Rewind Core",
       "grants": "wheel",
       "selection": "choose",
-      "synthesis": { "from": "Fate Rewind Shard", "count": 10 },
+      "synthesis": {
+        "from": "Fate Rewind Shard",
+        "count": 10
+      },
       "note": "Free Wheel of Destiny selector. Synthesised from 10 Fate Rewind Shards, which drop when you pull a wheel already at +12."
     },
-
+    {
+      "slug": "protoparadise",
+      "name": "Protoparadise",
+      "grants": "awakener",
+      "selection": "choose",
+      "pool": [
+        "awakener-0036",
+        "awakener-0037",
+        "awakener-0039",
+        "awakener-0004",
+        "awakener-0026",
+        "awakener-0021",
+        "awakener-0017",
+        "awakener-0006",
+        "awakener-0045",
+        "awakener-0009",
+        "awakener-0023",
+        "awakener-0002",
+        "awakener-0051",
+        "awakener-0028",
+        "awakener-0016",
+        "awakener-0030",
+        "awakener-0049",
+        "awakener-0053",
+        "awakener-0025",
+        "awakener-0007"
+      ],
+      "note": "Choose one Realms Research character: Nautila, Nymphaea, Pandia, Alva, Karen, Goliath, Faros, Caecus, Sanga, Celeste, Helot, Agrippa, Uvhash, Leigh, Faint, Liz, Tinct, Winkle, Jenkin or Casiah. Works for a new character or a duplicate."
+    },
     {
       "slug": "sepirot-captures-fl",
       "name": "Sepirot Captures: Faded Legacy",
@@ -121,7 +155,6 @@
       "arc": "FADED_LEGACY",
       "realm": "CHAOS"
     },
-
     {
       "slug": "sepirot-captures-ar",
       "name": "Sepirot Captures: Astral Reign",

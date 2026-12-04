@@ -1226,3 +1226,51 @@ pass through `publicNote`, pull reasons say "Ranked B as support" instead of
 annotations/awakeners.json. `tests/public-text.test.ts` now fails if any of
 that comes back. The `source` field stays in the admin meta-teams file for
 internal reference; "Felix — community curation" became "Maintainer curation".
+
+## 2026-12-01 — Handbook adds Tulu: Godking (3rd anniversary update)
+
+Read from mythaglibrary/website @ 13aedc7. Gtulu's provisional data was
+replaced with the guide's:
+
+- **Ranks:** newbie DPS C (S against bosses), support A; endgame DPS X at OE,
+  support A at E3. `unrankedSince` removed.
+- **Roles reordered support-first** (aliemus_battery leads, main_dps last), so
+  he never counts as a second carry beside GMurphy.
+- **Notes rewritten** from the guide: Etched Memory comes from Gnosis Rouses
+  and from rousing him in exploration; Theophany's Max HP scales with how long
+  the team survived; Asterism colours and combos; Morimens Fainted at E3; extra
+  HP bar outside Lemurian teams.
+- **BiS:** A Sleepless Wish + Elevated Focus (any support or Aliemus Regen);
+  A Deathless Dream kept as ALT_SR; Gluttony/Whisper for Faded Legacy;
+  Lunawright, then Deus Ex Machina. Provisional flag cleared.
+- **Posses:** The Unfallen Throne, A Mouse's Wisdom, Festival of Tides,
+  Wayward Ship (with GMurphy). Goliath added as a key pairing and as the swap-in
+  on the curated Lemurian lineup.
+
+Same update, other units: Daffodil newbie DPS B+ (E2); Daffodil, Liz and
+Nymphaea endgame DPS B (AA). GMurphy is still absent from the newbie support
+list while her guide says A, so A is still held. Guide additions: Alva +
+Saya/Arachne and posses Aurita's Treasure / The Mountain's Resolve; Goliath
+posse Tiny Wish; GMurphy + Tawil/Faros/Corposant and The Lone Seed; Daffodil +
+Vivian/Horla/Lily/Winkle and Truth Behind Grey Mist; Vivian + Kathigu-Ra.
+The patch covenants now lead two builds: Mare Cogitans for Vivian and Doom
+Recurring for Arachne.
+
+Not applied: Vivian's guide stopping points are now Any/OE/AA against the
+annotation's E1/E3/OE. Your call.
+
+**roster-coverage lowered to 44 (Felix).** The Daffodil + Horla edge alone
+drops Winkle from the 8-press rotation. Felix kept the edge: Daffodil is good
+with Horla, and Winkle is a budget support option. The engine-side
+normalisation was offered and declined for now.
+
+## 2026-12-03 — Protoparadise added to the selector inventory
+
+Was missing from `annotations/acquisition.json`. It is a choose-one awakener
+selector restricted to the 20 Realms Research characters named on the in-game
+item (Felix's screenshot): Nautila, Nymphaea, Pandia, Alva, Karen; Goliath,
+Faros, Caecus, Sanga, Celeste; Helot, Agrippa, Uvhash, Leigh, Faint; Liz,
+Tinct, Winkle, Jenkin, Casiah. The free starters (Ramona, Doll, Lotan, Ogier)
+and the other standard units are not on that list. Items now take an optional
+`pool` of exact ids for named sets like this; it ranks with realm-and-arc packs
+when the advice engine picks a route.

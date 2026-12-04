@@ -3194,7 +3194,9 @@
         "awakener-0036",
         "awakener-0048",
         "awakener-0023",
-        "awakener-0045"
+        "awakener-0045",
+        "awakener-0057",
+        "awakener-0056"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E0",
@@ -3205,7 +3207,9 @@
       "keySkillSlots": [],
       "keyTalents": [],
       "recommendedPosses": [
-        "posse-0023"
+        "posse-0023",
+        "posse-0010",
+        "posse-0024"
       ],
       "isDivineRealm": false,
       "tier": "C",
@@ -9922,7 +9926,11 @@
         "awakener-0010",
         "awakener-0018",
         "awakener-0036",
-        "awakener-0057"
+        "awakener-0057",
+        "awakener-0062",
+        "awakener-0024",
+        "awakener-0029",
+        "awakener-0053"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E0",
@@ -9933,7 +9941,8 @@
       "keySkillSlots": [],
       "keyTalents": [],
       "recommendedPosses": [
-        "posse-0005"
+        "posse-0005",
+        "posse-0017"
       ],
       "isDivineRealm": false,
       "tier": "B",
@@ -17096,7 +17105,8 @@
       "keySkillSlots": [],
       "keyTalents": [],
       "recommendedPosses": [
-        "posse-0021"
+        "posse-0021",
+        "posse-0005"
       ],
       "isDivineRealm": false,
       "tier": "B",
@@ -28852,7 +28862,10 @@
         "awakener-0050",
         "awakener-0021",
         "awakener-0034",
-        "awakener-0063"
+        "awakener-0063",
+        "awakener-0047",
+        "awakener-0017",
+        "awakener-0011"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E0",
@@ -28867,7 +28880,8 @@
         "soulforge_aptitude"
       ],
       "recommendedPosses": [
-        "posse-0004"
+        "posse-0004",
+        "posse-0023"
       ],
       "isDivineRealm": true,
       "tier": "A",
@@ -51694,7 +51708,8 @@
         "awakener-0059",
         "awakener-0001",
         "awakener-0029",
-        "awakener-0025"
+        "awakener-0025",
+        "awakener-0027"
       ],
       "conflictsWith": [],
       "viabilityFloor": "E0",
@@ -52480,13 +52495,13 @@
     "annotation": {
       "id": "awakener-0063",
       "teamRoles": [
-        "main_dps",
+        "aliemus_battery",
         "weak_applier",
         "vuln_applier",
         "keyflare_support",
-        "aliemus_battery",
         "tentacle_enabler",
-        "shielder"
+        "shielder",
+        "main_dps"
       ],
       "synergyTags": [
         "divine_realm",
@@ -52520,12 +52535,15 @@
       ],
       "anchorPosse": "posse-0065",
       "recommendedPosses": [
-        "posse-0065"
+        "posse-0065",
+        "posse-0004",
+        "posse-0025",
+        "posse-0044"
       ],
       "isDivineRealm": true,
       "realmRewrite": "DIVINE_AEQUOR",
       "tier": "A",
-      "notes": "Aequor Lemurian who brings Benthos: Aequor and turns boss fights into a two-phase plan. Every one of his cards has a Resonance 3 bonus that fires when three cards from other Awakeners are played before it. Resonance on his Strike puts Vulnerable on all enemies, Resonance on his Defense puts Weakness on all enemies, Undying Epitaph doubles its Keyflare, and Great Old Decree commands every Tentacle to hit all enemies while feeding the team Aliemus. His Exalt adds Temporary Crit and hits the highest-HP enemy three times off the team's Tentacle DMG, with the third hit doubled.\n\nIn boss fights Dei Gratia stacks Erosion every turn, and each stack costs the team 10% of its Max HP at end of turn. After six turns, or when the team is about to fall, he spends everyone's Aliemus and becomes Tulu: Theophany. Theophany fights alone for up to six turns with a separate deck of Asterisms that deal ATK-scaling Fixed DMG. Etched Memory banked before the switch, cleared Erosion and permanent Relics all strengthen this phase. When it ends, Morimens hits every enemy for a large Fixed DMG nuke, the team returns fully healed and Tulu leaves the battle. A free Stars Surge then fires at the start of each later turn.\n\nE1 adds Aliemus on Resonance and raises Theophany's Fixed DMG, both scaling with Aliemus Regen on him, his Wheel and his Covenant. E2 stacks Great Old Decree's multiplier and cheapens Runes. E3 triples the Exalt's last hit, Prepares every card in hand, and makes Morimens triple damage that also inflicts Fainted. OE triples the Temporary Crit his Exalt grants. He wants teammates with cheap cards to reach Resonance, and Lemurian partners add Aliemus at battle start in Astral Reign.",
+      "notes": "Lemurian support who brings Benthos: Aequor and turns boss fights into a second life for the team. His Exalt grants Temporary Crit Rate and Crit DMG and hits the highest-HP enemy three times off the team's Tentacle DMG. Resonance on his Strike inflicts Vulnerable on all enemies, Resonance on his Defense inflicts Weakness, and Great Old Decree commands every Tentacle to hit all enemies while granting the team Aliemus.\n\nIn boss fights he gains Erosion every turn, and each stack costs the team 10% of its Max HP at end of turn. He gains 3 Etched Memory whenever an Awakener plays a Gnosis Rouse, and Etched Memory can also be built during the exploration by rousing him and using teammates' Exalts. When the team is about to be defeated, or after six turns, he becomes Tulu: Theophany and fights the boss alone. Theophany gains more Max HP the longer the team survived first, and grows stronger with more Etched Memory.\n\nTheophany draws Asterisms and Runes. Playing three Asterisms triggers Stars Surge: red Antares adds damage, blue Scutum inflicts STR down, and yellow Pleiades stacks Tentacle DMG. Matching ranks, runs, or colors add extra hits, and Runes spend Etched Memory to fix the hand. When Theophany falls or six turns pass, Morimens hits every enemy for a large Fixed DMG nuke, the team returns at full HP without his cards, and a free Stars Surge fires at the start of each later turn.\n\nE1 adds Aliemus on Resonance and raises Theophany's Fixed DMG, both scaling with Aliemus Regen. E3 makes Morimens triple damage and inflicts Fainted on the boss, which provides an extra turn. OE grants large Crit buffs plus a permanent Crit bonus for the whole fight. At low difficulty Theophany can clear bosses alone; in Hard Mode and high D-Effect Zone he is used to stack Tentacle DMG for the team. Outside Lemurian teams he still provides an extra HP bar in boss fights.",
       "keyPairings": [
         {
           "partnerId": "awakener-0035",
@@ -52538,12 +52556,16 @@
         {
           "partnerId": "awakener-0050",
           "reason": "Base Tulu's Exalt raises the Tentacle DMG and crit that World-Drowning Tide hits with, and he is a fourth Lemurian for the Soulforge Aliemus bonus"
+        },
+        {
+          "partnerId": "awakener-0021",
+          "reason": "Lemurian who turns the team's Tentacle DMG into Temporary STR for more burst; replaces Tulu when the team does not need his AOE"
         }
       ],
       "divineRealmNote": "Lightless Bottom turns Aequor into Benthos: Aequor, the same rewrite Murphy: Fauxborn and Vortice bring. Stances become stronger Benthos versions on a 3-turn cooldown and Realm Mastery counts as Benthos: Aequor Mastery.",
       "contentNotes": {
-        "arc2": "Soulforge adds Keyflare on his first Gnosis Rouse, raises Tentacle auto-attack damage, and lets each Resonance boost the next World-Drowning Tide. With 1/2/3 other Lemurians, every Awakener starts the battle with 6/15/30 Aliemus.",
-        "dtide": "The Theophany switch only happens in boss battles, so the full two-phase plan applies to boss waves. Erosion damage ramps each turn, so the team needs enough sustain to bank Etched Memory before the switch."
+        "arc2": "Soulforge grants every Awakener 6/15/30 Aliemus at battle start with 1/2/3 other Lemurians, raises Tentacle auto-attack damage, and strengthens Theophany in a Lemurian team.",
+        "dtide": "The Theophany switch only happens in boss battles. Stall as long as possible before it triggers, since Theophany's Max HP scales with how long the team survived. On high Alerts, use Theophany to stack Tentacle DMG for the team rather than to solo the boss."
       }
     },
     "annotationPending": false

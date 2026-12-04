@@ -45,10 +45,13 @@ describe('Tulu: Godking content drop is synced', () => {
     )
   })
 
-  it('stays off the published tier lists until the source ranks him', () => {
+  it('carries the published ranks: support first, boss-only DPS', () => {
     const entry = getTierLists()['awakener-0063']
-    expect(entry.unrankedSince).toBe('2026-11-30')
-    expect(entry.dpsRank ?? entry.supportRank ?? entry.endgameDpsRank).toBeUndefined()
+    expect(entry.unrankedSince).toBeUndefined()
+    expect([entry.dpsRank, entry.supportRank]).toEqual(['C', 'A'])
+    expect([entry.endgameSupportRank, entry.endgameSupportFloor]).toEqual(['A', 'E3'])
+    // A support first, so he never counts as a second carry beside GMurphy.
+    expect(awk['awakener-0063'].annotation?.teamRoles?.[0]).not.toBe('main_dps')
   })
 })
 

@@ -2947,6 +2947,10 @@
         ],
         "covenants": [
           {
+            "covenantId": "covenant-0023",
+            "covenantName": "Doom Recurring"
+          },
+          {
             "covenantId": "covenant-0001",
             "covenantName": "Deus Ex Machina"
           },
@@ -3385,6 +3389,10 @@
         ],
         "covenants": [
           {
+            "covenantId": "covenant-0024",
+            "covenantName": "Mare Cogitans"
+          },
+          {
             "covenantId": "covenant-0005",
             "covenantName": "Twisted Twins: Black"
           },
@@ -3406,7 +3414,7 @@
     "awakenerId": "awakener-0063",
     "variants": [
       {
-        "variant": "Standard",
+        "variant": "Support/DPS",
         "wheels": [
           {
             "tier": "BIS_SSR",
@@ -3415,24 +3423,40 @@
           },
           {
             "tier": "BIS_SR",
+            "wheelId": "wheel-0078",
+            "wheelName": "Elevated Focus"
+          },
+          {
+            "tier": "ALT_SR",
             "wheelId": "wheel-0186",
             "wheelName": "A Deathless Dream"
+          },
+          {
+            "tier": "GOOD",
+            "wheelId": "wheel-0061",
+            "wheelName": "Gluttony"
+          },
+          {
+            "tier": "GOOD",
+            "wheelId": "wheel-0066",
+            "wheelName": "Whisper"
           }
         ],
         "covenants": [
           {
             "covenantId": "covenant-0022",
             "covenantName": "Lunawright"
+          },
+          {
+            "covenantId": "covenant-0001",
+            "covenantName": "Deus Ex Machina"
           }
         ],
         "preferredStats": [
-          "Aliemus",
-          "Crit Rate"
+          "Aliemus"
         ],
-        "notes": "Both signature wheels roll Aliemus Regen, which feeds his E1 Aliemus gain and Theophany's Fixed DMG. A Sleepless Wish also raises Fixed DMG and Tentacle damage directly. Lunawright's set bonus pays out on Resonance."
+        "notes": "Any support wheel works in the second slot; Aliemus Regen is preferred at E1, where it raises his Aliemus gain and Theophany's damage. Gluttony and Whisper are the Faded Legacy picks."
       }
-    ],
-    "provisional": true,
-    "provisionalNote": "Release-day entry derived from the kit text on SKeyDB on 2026-11-30. No community build exists yet (no mythag.net page, no Compendium column). Lunawright is picked because its 3-piece gives Aliemus Regen Lv, which E1 scales on, and its 6-piece triggers on Resonance. Re-check once a guide publishes."
+    ]
   }
 }

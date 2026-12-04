@@ -28,6 +28,12 @@ export interface AcquisitionItem {
   realm?: string
   /** Can only duplicate something already in the collection. */
   ownedOnly?: boolean
+  /**
+   * An explicit list of the ids the item can grant, for items whose pool is a
+   * named set rather than an arc or realm (Protoparadise draws only from the
+   * twenty Realms Research characters). Absent = no list restriction.
+   */
+  pool?: string[]
   synthesis?: { from: string; count: number }
   note?: string
 }
@@ -80,6 +86,7 @@ export function itemsForAwakener(
 
   return catalog.items.filter((item) => {
     if (item.grants !== 'awakener') return false
+    if (item.pool && !item.pool.includes(awakener.id)) return false
     if (item.ownedOnly && !owned) return false
     if (item.arc && item.arc !== arc) return false
     if (!realmMatches(item, awakener.realm)) return false
@@ -107,6 +114,7 @@ export function itemsForWheel(
 
   return catalog.items.filter((item) => {
     if (item.grants !== 'wheel') return false
+    if (item.pool && !item.pool.includes(wheel.id)) return false
     if (item.ownedOnly && !owned) return false
     if (item.arc && item.arc !== arc) return false
     if (!realmMatches(item, realm)) return false
@@ -133,7 +141,7 @@ export function itemsForWheel(
  */
 function specificity(item: AcquisitionItem): number {
   if (item.ownedOnly) return 3
-  if (item.arc && item.realm) return 2
+  if (item.pool || (item.arc && item.realm)) return 2
   if (item.arc) return 1
   return 0
 }

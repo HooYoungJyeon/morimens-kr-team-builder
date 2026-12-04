@@ -171,10 +171,10 @@ describe('endgame tier lists', () => {
     const graded = Object.values(tiers).filter(
       (t) => t.endgameDpsRank || t.endgameSupportRank
     )
-    // 53 as of the 2026-11-30 re-transcription: Karen and Vivian joined.
+    // 54 as of 2026-12-01: Tulu: Godking joined. 53 on 2026-11-30, when Karen and Vivian joined.
     // Hameln, Salvador and Pontos picked up endgame DPS grades on top of
     // support grades they already had, so they do not move the count.
-    expect(graded.length).toBe(53)
+    expect(graded.length).toBe(54)
 
     const caecus = tiers[awakenerIdByName('Caecus')]
     expect(caecus.supportRank).toBe('B')
