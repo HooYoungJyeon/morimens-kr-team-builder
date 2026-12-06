@@ -200,7 +200,7 @@ function Ladder({
         return (
           <span
             key={slot}
-            title={slot === floor ? `${slot} — comfort floor` : isRec ? `${slot} — breakpoint` : slot}
+            title={slot === floor ? `${slot}: minimum to field` : isRec ? `${slot} — breakpoint` : slot}
             className={`rounded px-1 py-0.5 text-[10px] font-semibold leading-none ${
               isCurrent
                 ? belowFloor
@@ -259,7 +259,7 @@ export default function MetaPanel({
         else setAdvice(data as MetaAdvice);
       })
       .catch(() => {
-        if (!cancelled) setError("Network error — please try again.");
+        if (!cancelled) setError("Network error. Try again.");
       })
       .finally(() => {
         if (!cancelled) setLoading(false);
@@ -271,7 +271,7 @@ export default function MetaPanel({
 
   if (loading && !advice) {
     return (
-      <p className="py-10 text-center text-sm text-[var(--text-dim)]">Reading your collection…</p>
+      <p className="py-10 text-center text-sm text-[var(--text-dim)]">Loading…</p>
     );
   }
   if (error) return <p className="py-10 text-center text-sm text-[var(--realm-caro)]">{error}</p>;
@@ -284,10 +284,9 @@ export default function MetaPanel({
   return (
     <div className="space-y-5">
       <p className="text-xs leading-relaxed text-[var(--text-dim)]">
-        Ranked against your collection rather than in the abstract. Everything is scored
-        the same way — how much it improves the best team you could actually field — so
-        enlightening someone you already run competes directly with acquiring someone new,
-        which is the real choice, since both spend the same copies.
+        Ranked by how much each option improves the best team you can field with your
+        collection. Enlightening a character you own and pulling a new one are scored the
+        same way, since both cost copies.
       </p>
 
       {advice.roleGaps.length > 0 && (
@@ -296,7 +295,7 @@ export default function MetaPanel({
             Roster gaps
           </div>
           <p className="text-xs text-[var(--text-muted)]">
-            Nothing you own and have built covers: {advice.roleGaps.map((g) => g.label).join(", ")}.
+            No built character in your roster covers: {advice.roleGaps.map((g) => g.label).join(", ")}.
           </p>
         </div>
       )}
@@ -398,7 +397,7 @@ export default function MetaPanel({
           ))}
           {advice.pullTargets.length === 0 && (
             <p className="text-sm text-[var(--text-dim)]">
-              You own every annotated character — nothing left to chase.
+              You own every ranked character.
             </p>
           )}
         </div>
@@ -413,7 +412,7 @@ export default function MetaPanel({
               onChange={(e) => setShowOwnedOnly(e.target.checked)}
               className="accent-[var(--gold)]"
             />
-            Only characters I own
+            Owned only
           </label>
           {breakpoints.map((b) => {
             const style = STATUS_STYLE[b.status];
@@ -507,7 +506,7 @@ export default function MetaPanel({
           ))}
           {advice.wheelTargets.length === 0 && (
             <p className="text-sm text-[var(--text-dim)]">
-              Every best-in-slot wheel for the characters you field is already covered.
+              You own every best-in-slot wheel for your fielded characters.
             </p>
           )}
         </div>

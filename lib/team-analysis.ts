@@ -72,23 +72,23 @@ const ROLE_LABEL: Partial<Record<TeamRole, string>> = {
 const ROLE_PHRASE: Partial<Record<TeamRole, string>> = {
   main_dps: "the team's primary damage",
   sub_dps: "a second damage source",
-  vuln_applier: "keeps enemies Vulnerable so the team's hits land amplified",
-  weak_applier: "applies Weakness to soften enemy offense and enable the carry",
-  poison_stacker: "stacks Poison for the team to ramp on",
-  corrosion_applier: "applies Corrosion to enemies",
-  embryo_gen: "builds Embryo Fusion for the Caro payoff",
-  aliemus_battery: "feeds Aliemus so the carry's Exalt fires sooner",
-  keyflare_support: "generates Keyflare for extra card plays",
-  str_support: "feeds Temporary STR into the carry",
+  vuln_applier: "inflicts Vulnerable on enemies",
+  weak_applier: "inflicts Weakness on enemies",
+  poison_stacker: "stacks Poison",
+  corrosion_applier: "inflicts Corrosion on enemies",
+  embryo_gen: "generates Embryo Fusion",
+  aliemus_battery: "generates Aliemus",
+  keyflare_support: "generates Keyflare",
+  str_support: "stacks Temporary STR",
   shielder: "shields the team",
-  healer: "keeps the team healed",
-  death_resist: "provides Death Resistance to survive lethal hits",
-  card_cycler: "cycles cards to keep the engine flowing",
-  tentacle_enabler: "builds Tentacle Assembly for the carry to unleash",
+  healer: "provides team healing",
+  death_resist: "provides Death Resistance",
+  card_cycler: "provides card cycling",
+  tentacle_enabler: "stacks Tentacle Assembly",
   leap_support: "enables extra Leaps",
   annihilation_support: "supports Annihilation",
-  ultra_space_manager: "manages Ultra Space and turn economy",
-  sacrifice_engine: "drives the sacrifice loop",
+  ultra_space_manager: "manages Ultra Space",
+  sacrifice_engine: "stacks Sacrifice",
   birth_ritual_stacker: "stacks Birth Ritual",
   strike_enabler: "enables extra Strikes",
   relic_gen: "generates Relics",
@@ -177,13 +177,13 @@ export function analyzeTeam(
 
   // --- Identity archetypes (what the carry pays off on) ----------------------
   if (carryTags.has("counter_scaling")) {
-    push("Counter", `${carryName} scales with Counters, so the team keeps Counter generation flowing into ${carries.length > 1 ? "them" : "it"}.`);
+    push("Counter", `${carryName} scales with Counter, so the team stacks Counter.`);
   }
   const tentEnablers = namesInRole("tentacle_enabler");
   if (tentEnablers.length || carryTags.has("tentacle_scaling")) {
     const src = tentEnablers.length ? nameList(tentEnablers) : "the Aequor core";
     const v = tentEnablers.length >= 2 ? "build" : "builds";
-    push("Tentacle (Aequor)", `${src} ${v} Tentacle Assembly that ${carryName} unleashes for damage.`);
+    push("Tentacle (Aequor)", `${src} ${v} Tentacle Assembly for ${carryName}.`);
   }
   const embryoGens = namesInRole("embryo_gen");
   if (embryoGens.length || carryTags.has("embryo_consumer") || carryTags.has("infinite_devour")) {
@@ -196,7 +196,7 @@ export function analyzeTeam(
     const dot = carryTags.has("bleed_stacker") && !carryTags.has("poison_stacker") ? "Bleed" : "Poison";
     const src = poisonAppliers.length ? nameList(poisonAppliers) : "the team";
     const v = poisonAppliers.length >= 2 ? "stack" : "stacks";
-    push(`${dot} stacking`, `${src} ${v} ${dot} and the team's damage ramps as those stacks build.`);
+    push(`${dot} stacking`, `${src} ${v} ${dot}, and the team's damage grows as the stacks build.`);
   }
   // Corrosion is its own mechanic (a damage-taken multiplier), not Poison —
   // Saya applying Corrosion must never read as "stacks Poison".
@@ -205,17 +205,17 @@ export function analyzeTeam(
     const v = corrosionAppliers.length >= 2 ? "apply" : "applies";
     push(
       "Corrosion",
-      `${nameList(corrosionAppliers)} ${v} Corrosion, multiplying the damage enemies take from every source.`
+      `${nameList(corrosionAppliers)} ${v} Corrosion, which increases all damage enemies take.`
     );
   }
   if (namesInRole("sacrifice_engine").length || carryTags.has("sacrifice_synergy")) {
-    push("Sacrifice", `${nameList(namesInRole("sacrifice_engine")) || carryName} drives a sacrifice loop the team converts into payoff.`);
+    push("Sacrifice", `${nameList(namesInRole("sacrifice_engine")) || carryName} stacks Sacrifice for the team to convert into damage.`);
   }
   if (carryTags.has("low_hp_scaling")) {
-    push("Low-HP execution", `${carryName} hits hardest at low HP, so the team trades some sustain for damage and leans on Death Resistance to survive.`);
+    push("Low-HP execution", `${carryName} deals more damage at low HP, so the team relies on Death Resistance for sustain.`);
   }
   if (carryTags.has("kill_scaling")) {
-    push("Kill-scaling", `${carryName} snowballs off kills, getting stronger as the fight goes on.`);
+    push("Kill-scaling", `${carryName} gets stronger with each kill.`);
   }
 
   // --- Enabler archetypes (what feeds the carry) -----------------------------
@@ -229,24 +229,24 @@ export function analyzeTeam(
     const v = debuffers.length >= 2 ? "keep" : "keeps";
     push(
       "Vulnerable / Weakness",
-      `${nameList(debuffers)} ${v} enemies ${applied.join(" and ")}, so ${carryName}'s hits land amplified.`
+      `${nameList(debuffers)} ${v} enemies ${applied.join(" and ")}, which increases ${carryName}'s damage.`
     );
   }
   const batteries = namesInRole("aliemus_battery");
   if (batteries.length && (carryTags.has("aliemus_hungry") || carryTags.has("high_aliemus_cost"))) {
-    push("Aliemus battery", `${nameList(batteries)} feed${batteries.length === 1 ? "s" : ""} Aliemus so ${carryName}'s high-cost Exalt fires sooner and more often.`);
+    push("Aliemus battery", `${nameList(batteries)} feed${batteries.length === 1 ? "s" : ""} Aliemus for ${carryName}'s Exalt.`);
   } else if (batteries.length) {
     push("Aliemus battery");
   }
   const keyflare = namesInRole("keyflare_support");
   if (keyflare.length && carryTags.has("keyflare_hungry")) {
-    push("Keyflare engine", `${nameList(keyflare)} generate${keyflare.length === 1 ? "s" : ""} Keyflare so ${carryName} can play extra cards each turn.`);
+    push("Keyflare engine", `${nameList(keyflare)} generate${keyflare.length === 1 ? "s" : ""} Keyflare for the team.`);
   } else if (keyflare.length) {
     push("Keyflare support");
   }
   const strSup = namesInRole("str_support").filter((n) => !carryNames.includes(n));
   if (strSup.length) {
-    push("STR stacking", `${nameList(strSup)} feed${strSup.length === 1 ? "s" : ""} Temporary STR into ${carryName}.`);
+    push("STR stacking", `${nameList(strSup)} stack${strSup.length === 1 ? "s" : ""} Temporary STR for ${carryName}.`);
   }
   if (namesInRole("leap_support").length || carryTags.has("leap_user") || carryTags.has("quasar_user")) {
     push("Leap");
@@ -255,7 +255,7 @@ export function analyzeTeam(
   // --- Sustain (always last) -------------------------------------------------
   const sustain = [...new Set([...namesInRole("shielder"), ...namesInRole("healer"), ...namesInRole("death_resist")])];
   if (sustain.length) {
-    push("Sustain", `${nameList(sustain)} keep${sustain.length === 1 ? "s" : ""} the team alive while the engine runs.`);
+    push("Sustain", `${nameList(sustain)} provide${sustain.length === 1 ? "s" : ""} team sustain.`);
   }
 
   // --- Per-character contributions -------------------------------------------
@@ -270,7 +270,7 @@ export function analyzeTeam(
       const payoffs = [...tagsOf(a)]
         .map((t) => TAG_PAYOFF[t])
         .filter((x): x is string => Boolean(x));
-      if (payoffs.length) text += ` — scales off ${nameList(payoffs)}`;
+      if (payoffs.length) text += `, scales with ${nameList(payoffs)}`;
     }
     return {
       awakenerId: a.id,
@@ -285,8 +285,8 @@ export function analyzeTeam(
   const identity = archetypes[0];
   const article = identity && /^[aeiou]/i.test(identity) ? "an" : "a";
   const summary = carryNames.length
-    ? `${realm} team built around ${nameList(carryNames)}${identity ? ` — ${article} ${identity.toLowerCase()} composition` : ""}.`
-    : `${realm} support-oriented team.`;
+    ? `${realm} team built around ${nameList(carryNames)}${identity ? ` (${identity.toLowerCase()})` : ""}.`
+    : `${realm} support team.`;
 
   return { archetypes, summary, chain, contributions };
 }

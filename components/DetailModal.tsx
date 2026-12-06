@@ -337,7 +337,7 @@ function EnlightenTrack({
               key={m.slot}
               type="button"
               onClick={() => onChange(m.copies)}
-              title={rec ? `${m.full} — recommended breakpoint` : m.full}
+              title={rec ? `${m.full}: recommended breakpoint` : m.full}
               aria-label={rec ? `${m.full}, recommended breakpoint` : m.full}
               aria-pressed={isCurrent}
               className={`relative rounded-md border py-1 text-[12px] font-semibold transition ${
@@ -395,22 +395,22 @@ function EnlightenTrack({
         </span>
         <span className="flex items-center gap-1.5">
           <span className="h-2 w-2 rounded-full bg-[var(--realm-aequor)]" />
-          worth investing to
+          recommended
         </span>
       </div>
 
       {nextTarget ? (
         <p className="mt-1.5 text-[12px] text-[var(--realm-aequor)]">
-          Next breakpoint: {nextTarget.full} — {nextTarget.copies - total} more{" "}
+          Next breakpoint: {nextTarget.full}, {nextTarget.copies - total} more{" "}
           {nextTarget.copies - total === 1 ? "copy" : "copies"}.
         </p>
       ) : wanted.size > 0 ? (
         <p className="mt-1.5 text-[12px] text-[var(--text-dim)]">
-          Every recorded breakpoint is reached.
+          All breakpoints reached.
         </p>
       ) : (
         <p className="mt-1.5 text-[12px] text-[var(--text-dim)]">
-          No breakpoints recorded for this character.
+          No breakpoints listed for this character.
         </p>
       )}
 
@@ -455,7 +455,7 @@ function CopyFitList({
   if (!hasRecordedSubstats(totals)) {
     return (
       <p className="text-[12px] text-[var(--text-dim)]">
-        Record this set&apos;s substats to see which of your characters it fits best.
+        Add this set&apos;s substats to see which of your characters it fits best.
       </p>
     );
   }
@@ -540,7 +540,7 @@ function BisPanel({
   if (!variants.length) {
     return (
       <p className="rounded-lg border border-[var(--border)] bg-[var(--bg-2)] px-3 py-2 text-[13px] text-[var(--text-dim)]">
-        No wheel or covenant recommendations recorded for this character yet.
+        No wheel or covenant recommendations for this character yet.
       </p>
     );
   }
@@ -830,7 +830,7 @@ export default function DetailModal({
         <div className="space-y-5 p-4">
           {loading && (
             <p className="py-6 text-center text-sm text-[var(--text-dim)]">
-              Consulting the archives…
+              Loading…
             </p>
           )}
 
@@ -1126,7 +1126,7 @@ export default function DetailModal({
                             )}
                             {t && !active && (
                               <p className="px-1 text-[12.5px] italic text-[var(--text-dim)]">
-                                Not unlocked — raise to Lv 1 to activate.
+                                Locked. Raise to Lv 1 to unlock.
                               </p>
                             )}
                           </div>
@@ -1276,14 +1276,12 @@ export default function DetailModal({
                       onChange={(v) => setWheelStackLevel(target.id, v)}
                     />
                     <p className="text-[12.5px] text-[var(--text-dim)]">
-                      Two separate tracks: ★ is raised with duplicate wheels (sub-stats),
-                      +X is raised with Sediment (main stat). A wheel can be 3★ without
-                      being +12, or +12 without being 3★.
+                      Stars come from duplicate wheels and raise sub-properties. +X comes
+                      from Sediment and raises the main stat. The two are separate.
                     </p>
                     {stack >= 12 && (
                       <p className="text-[12.5px] text-[var(--realm-aequor)]">
-                        Stack +12 unlocks the dual-SSR exception — a second SSR/Mythic wheel may be
-                        equipped alongside this one.
+                        At +12, a second SSR or Mythic wheel can be equipped with this one.
                       </p>
                     )}
                   </Section>
@@ -1300,20 +1298,20 @@ export default function DetailModal({
                       </div>
                       {maxScalingIndex(d.descriptionArgs) > 0 && (
                         <p className="text-[12.5px] text-[var(--text-dim)]">
-                          Values shown at {star}★; raise the star level to scale sub-properties.
+                          Values shown at {star}★.
                         </p>
                       )}
                       {rarity === "R" && arc === "ASTRAL_REIGN" && (
                         <p className="text-[12.5px] text-[var(--realm-caro)]">
-                          Astral Reign: Common (R) secondary effects are disabled — only the main
-                          stat applies.
+                          R wheel effects are disabled in Astral Reign. Only the main stat
+                          applies.
                         </p>
                       )}
                     </Section>
                   ) : (
                     d && (
                       <p className="rounded-lg border border-[var(--border)] bg-[var(--bg-2)] px-3 py-2 text-[13px] text-[var(--text-dim)]">
-                        This wheel has no combat effect — it contributes its main stat only.
+                        No combat effect. This wheel only gives its main stat.
                       </p>
                     )
                   )}
@@ -1346,9 +1344,9 @@ export default function DetailModal({
                   {owned && (
                     <Section title={copies.length > 1 ? `Sets owned (${copies.length})` : "Set"}>
                       <p className="text-[12.5px] text-[var(--text-dim)]">
-                        Each duplicate rolls its own pieces and substats, so they are tracked
-                        separately. Binding a set to an Awakener makes it Prismatic — its main
-                        attribute gains 50% and no other Awakener can equip it.
+                        Each copy has its own pieces and substats. Binding a set to an
+                        Awakener makes it Prismatic: +50% main attribute, and no other
+                        Awakener can equip it.
                       </p>
 
                       {copies.map((copy, i) => (
@@ -1494,12 +1492,12 @@ export default function DetailModal({
                       {!canBind && (
                         <p className="text-[12.5px] text-[var(--text-dim)]">
                           Binding unlocks at Investigation Level {COVENANT_BINDING_LEVEL}. Set your
-                          Keeper level in Roster settings to enable it.
+                          Keeper level in Roster settings.
                         </p>
                       )}
                       <p className="text-[12.5px] text-[var(--text-dim)]">
-                        Well-rolled priority substats at lower completion can beat scattered
-                        substats at higher completion.
+                        Good priority substats at lower completion can beat random substats at
+                        higher completion.
                       </p>
                     </Section>
                   )}
@@ -1575,7 +1573,7 @@ export default function DetailModal({
                     <Section title="Details">
                       {d.hasCharacterBonus && (
                         <p className="rounded-lg border border-[var(--gold)]/30 bg-[var(--bg-2)] px-3 py-2 text-[13px] text-[var(--gold-bright)]">
-                          Grants a personal bonus to its affiliated awakener.
+                          Gives a bonus to its matching awakener.
                         </p>
                       )}
                       {d.acquisitionSource && (

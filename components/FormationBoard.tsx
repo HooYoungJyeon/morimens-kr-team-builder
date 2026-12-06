@@ -191,7 +191,7 @@ function ItemDrawer({
                 style={{ height: imgHeight }}
                 className="flex items-center justify-center rounded-lg border border-dashed border-[var(--border-bright)] text-sm text-[var(--text-dim)] hover:border-[var(--gold)]"
               >
-                — None —
+                None
               </button>
             )}
             {list.map((it) => (
@@ -502,8 +502,8 @@ function Slot({
               }}
               title={
                 pinned
-                  ? "Pinned — Generate will keep this character. Click to unpin."
-                  : "Pin this character so Generate builds around them"
+                  ? "Pinned. Click to unpin."
+                  : "Pin this character"
               }
               aria-pressed={!!pinned}
               className={`absolute left-1.5 top-1.5 z-20 flex h-6 w-6 items-center justify-center rounded-full border text-[11px] leading-none transition ${
@@ -774,7 +774,7 @@ export default function FormationBoard({
         setExportState({ loading: false, code: data.code });
       }
     } catch {
-      setExportState({ loading: false, error: "Network error — please try again." });
+      setExportState({ loading: false, error: "Network error. Try again." });
     }
   }
 
@@ -820,7 +820,7 @@ export default function FormationBoard({
       }
     } catch {
       setImportBox((b) =>
-        b ? { ...b, loading: false, error: "Network error — please try again." } : b
+        b ? { ...b, loading: false, error: "Network error. Try again." } : b
       );
     }
   }
@@ -967,9 +967,9 @@ export default function FormationBoard({
           )}
           {onImport && (
             <Hint label="What is an import code?">
-              Paste a <span className="font-mono">@@…@@</span> lineup code copied from the
-              game&apos;s Lineup screen, or shared by someone else, and this board fills in
-              — characters, wheels, covenants and posse together.
+              Paste a <span className="font-mono">@@…@@</span> lineup code from the
+              game&apos;s Lineup screen or from someone else. It loads the characters,
+              wheels, covenants and posse.
             </Hint>
           )}
           {slots.some(Boolean) && (
@@ -983,8 +983,7 @@ export default function FormationBoard({
           {slots.some(Boolean) && (
             <Hint label="What does exporting do?">
               Copies this team as a <span className="font-mono">@@…@@</span> code. Paste it
-              into the game&apos;s Lineup screen to set the whole team up at once, or send
-              it to someone else to share the build.
+              into the game&apos;s Lineup screen, or send it to someone.
             </Hint>
           )}
           {onClearAll && slots.some(Boolean) && (
@@ -1028,13 +1027,11 @@ export default function FormationBoard({
 
       {onTogglePin && (
         <p className="mb-2 flex items-center gap-1.5 text-[11px] text-[var(--text-dim)]">
-          Deploy someone by hand and they&apos;re pinned — Generate keeps pinned slots and
-          only fills the rest.
+          Characters you deploy yourself are pinned. Generate keeps them.
           <Hint label="How does pinning work?">
-            A pinned character stays put when you Generate, and the engine builds the rest
-            of the team around them. Use it to lock in a carry you want to play, or to keep
-            a result you like while rerolling the others. Click the pin badge on a slot to
-            toggle it.
+            Generate keeps pinned characters and fills the other slots around them. Pin a
+            DPS you want to play, or keep part of a result while generating again. Click
+            the pin badge on a slot to pin or unpin.
           </Hint>
         </p>
       )}
@@ -1076,7 +1073,7 @@ export default function FormationBoard({
         />
         {realmWarning && (
           <span className="ml-auto text-xs text-[var(--realm-caro)]">
-            Realm conflict — at most two non-Chaos realms per team.
+            Too many realms. A team can have at most two non-Chaos realms.
           </span>
         )}
       </div>
@@ -1102,8 +1099,8 @@ export default function FormationBoard({
             ) : (
               <>
                 <p className="mb-2 text-[12.5px] leading-snug text-[var(--text-muted)]">
-                  Paste this into Morimens&apos; lineup import. It carries the units,
-                  their wheels and covenants, and the posse — not investment levels.
+                  Paste this into the game&apos;s lineup import. It includes characters,
+                  wheels, covenants and posse, but not levels.
                 </p>
                 <textarea
                   readOnly
@@ -1167,8 +1164,8 @@ export default function FormationBoard({
             ) : (
               <>
                 <p className="mb-2 text-[12.5px] leading-snug text-[var(--text-muted)]">
-                  Paste a Morimens lineup code (the whole copied block is fine — the
-                  <span className="font-mono"> @@…@@ </span> part is read automatically).
+                  Paste a Morimens lineup code. The whole copied text is fine, only the
+                  <span className="font-mono"> @@…@@ </span> part is read.
                 </p>
                 <textarea
                   value={importBox.text}

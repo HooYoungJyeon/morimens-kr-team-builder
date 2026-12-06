@@ -18,36 +18,34 @@ const SEEN_KEY = "mtb.quickstart.seen.v1";
 
 const STEPS: { title: string; body: React.ReactNode }[] = [
   {
-    title: "Tell it what you own",
+    title: "Add your collection",
     body: (
       <>
-        This tool can&apos;t read your Morimens account — nothing can, there&apos;s no public
-        API — so the Inventory tab starts empty and you tick off what you have. It&apos;s the
-        one slow part, and you only do it once: everything saves in this browser
-        automatically. Use <strong>Export inventory</strong> to back it up or move it to
-        another device.
+        The site can&apos;t read your game account, so mark what you own on the Inventory
+        tab, or use <strong>Import from SKeyDB</strong> if you track your collection
+        there. It saves in this browser. Use <strong>Export inventory</strong> to back it
+        up or move it to another device.
       </>
     ),
   },
   {
-    title: "Pin the characters you want to keep",
+    title: "Pin characters",
     body: (
       <>
-        Place a character in a slot by hand and they become <strong>pinned</strong> — the
-        pin badge appears in the corner. Generate then builds the rest of the team around
-        them instead of replacing them. Click the badge to unpin, or use it to lock in a
-        result you like before regenerating.
+        Characters you place in a slot yourself are <strong>pinned</strong> (pin badge in
+        the corner). Generate keeps them and fills the other slots. Click the badge to
+        unpin.
       </>
     ),
   },
   {
-    title: "Move lineups in and out of the game",
+    title: "Import and export lineups",
     body: (
       <>
-        <strong>Export to Morimens</strong> turns the team on screen into a{" "}
-        <span className="font-mono">@@…@@</span> code you can paste into the game&apos;s
-        Lineup screen. <strong>Import code</strong> does the reverse — paste a code from
-        the game or from a friend and the board fills in, gear and posse included.
+        <strong>Export to Morimens</strong> copies the team as a{" "}
+        <span className="font-mono">@@…@@</span> code for the game&apos;s Lineup screen.{" "}
+        <strong>Import code</strong> loads a code from the game or a friend, including
+        wheels, covenants and posse.
       </>
     ),
   },

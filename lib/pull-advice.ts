@@ -188,18 +188,18 @@ export function buildBreakpointAdvice(
         }.`
         break
       case 'below_floor':
-        note = `At ${current}, below the ${floor} they need to pull their weight. Copies here are the highest-value ones you can spend.`
+        note = `At ${current}, below the ${floor} they need. Copies here are the best use of your pulls.`
         break
       case 'climbing':
         note = nextBreakpoint
-          ? `At ${current}. Next rung that changes anything is ${nextBreakpoint}.`
-          : `At ${current} and functional; no further breakpoint recorded.`
+          ? `At ${current}. Next breakpoint is ${nextBreakpoint}.`
+          : `At ${current}. No further breakpoints.`
         break
       case 'at_stopping_point':
-        note = `At ${current} — the stopping point. Further copies are a luxury; spend elsewhere.`
+        note = `At ${current}, the stopping point. Spend further copies elsewhere.`
         break
       default:
-        note = `At ${current}, past the ${stoppingPoint} stopping point. Nothing left to gain here.`
+        note = `At ${current}, past the ${stoppingPoint} stopping point.`
     }
 
     out.push({
@@ -528,13 +528,13 @@ export function buildPullTargets(
     if (kind === 'enlighten') {
       reasons.push(
         slotIndex(currentSlot!) < slotIndex(floor)
-          ? `At ${currentSlot}, below the ${floor} they need — the cheapest fix in your collection`
+          ? `At ${currentSlot}, below the ${floor} they need`
           : `One breakpoint away: ${currentSlot} to ${targetSlot}`
       )
     }
     if (teammates.length) {
       reasons.push(
-        `${kind === 'enlighten' ? 'Plays in' : 'Slots straight into'} a team with ${teammates
+        `${kind === 'enlighten' ? 'Plays in' : 'Fits into'} a team with ${teammates
           .map((id) => awakeners[id].name)
           .join(', ')}`
       )
@@ -542,7 +542,7 @@ export function buildPullTargets(
     const filled = (ann.teamRoles ?? []).filter((r) => gaps.has(r))
     if (filled.length && kind === 'acquire') {
       reasons.push(
-        `Covers ${filled.map((r) => gapLabels.get(r) ?? r).join(', ')}, which nothing you have built does`
+        `Covers ${filled.map((r) => gapLabels.get(r) ?? r).join(', ')}, which no built character in your roster covers`
       )
     }
     const best = bestRankFor(ann)
@@ -555,8 +555,8 @@ export function buildPullTargets(
     if (kind === 'acquire') {
       reasons.push(
         floor === 'E0'
-          ? 'Works straight from E0'
-          : `Needs ${floor} before they pull their weight`
+          ? 'Usable at E0'
+          : `Needs ${floor} to be usable`
       )
     }
 

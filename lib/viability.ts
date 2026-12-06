@@ -198,7 +198,7 @@ export function scoreViability(
   const floor = annotation?.viabilityFloor ?? 'E0'
   const belowFloor = !meetsFloor(entry.enlightenSlot, floor)
   if (belowFloor) {
-    flags.push(`Below comfort floor (wants ${floor}) — usable, but deprioritized`)
+    flags.push(`Below minimum investment (needs ${floor}). Usable, but ranked lower`)
   }
 
   // Character not owned
@@ -219,7 +219,7 @@ export function scoreViability(
 
   // Annotation pending
   if (!annotation) {
-    flags.push('Annotation pending — viability estimate only')
+    flags.push('Not ranked yet. Estimate only')
   }
 
   // Key skill check
@@ -260,7 +260,7 @@ export function scoreViability(
   if (arcMod !== 0) {
     const note = getArcViabilityNote(awakenerId, arcRuleset)
     flags.push(
-      `${arcMod > 0 ? '+' : ''}${arcMod.toFixed(2)} ${arcRuleset === 'ASTRAL_REIGN' ? 'Astral Reign' : 'Faded Legacy'} adjustment${note ? ` — ${note}` : ''}`
+      `${arcMod > 0 ? '+' : ''}${arcMod.toFixed(2)} ${arcRuleset === 'ASTRAL_REIGN' ? 'Astral Reign' : 'Faded Legacy'} adjustment${note ? `: ${note}` : ''}`
     )
   }
 

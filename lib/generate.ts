@@ -108,7 +108,7 @@ export function generateTeams(req: GenerateRequest): GenerateResult {
 
   if (summary.ownedAwakeners < 4) {
     warnings.push(
-      `Only ${summary.ownedAwakeners} awakeners owned — at least 4 are needed to form a team.`
+      `Only ${summary.ownedAwakeners} awakeners owned. A team needs at least 4.`
     )
   }
 
@@ -129,7 +129,7 @@ export function generateTeams(req: GenerateRequest): GenerateResult {
         if (!awakeners[id] || !getAwakenerEntry(req.roster, id).owned) continue
         if (pinnedAnywhere.has(id)) {
           warnings.push(
-            `${awakeners[id].name} is pinned to more than one D-Tide board — kept on the first.`
+            `${awakeners[id].name} is pinned to more than one D-Tide board, so only the first keeps them.`
           )
           continue
         }
@@ -172,7 +172,7 @@ export function generateTeams(req: GenerateRequest): GenerateResult {
       const best = candidates.find((c) => !seen.has(teamKey(c.awakenerIds)))
       if (!best) {
         warnings.push(
-          `Team ${bi + 1}: no valid team could be built around the pinned characters — board left for manual filling.`
+          `Team ${bi + 1}: no valid team fits the pinned characters. Fill this board by hand.`
         )
         continue
       }
@@ -191,11 +191,11 @@ export function generateTeams(req: GenerateRequest): GenerateResult {
       { opts: {} },
       {
         opts: { minViabilityTier: 1 },
-        note: 'Roster ran thin — later teams include underinvested units (stretch picks).',
+        note: 'Not enough built characters. Later teams include underleveled units.',
       },
       {
         opts: { minViabilityTier: 1, relaxCoverage: true },
-        note: 'Roster ran very thin — later teams may lack a dedicated DPS or sustain. Check each card\'s gaps.',
+        note: 'Not enough characters. Later teams may have no DPS or sustain. Check each team\'s gaps.',
       },
     ]
 
@@ -343,7 +343,7 @@ export function generateTeams(req: GenerateRequest): GenerateResult {
     ]
     if (stretchNames.length) {
       warnings.push(
-        `Below comfort floor — stretch picks: ${stretchNames.join(', ')}.`
+        `Below minimum investment: ${stretchNames.join(', ')}.`
       )
     }
     if (finalTeams.length) {
@@ -480,7 +480,7 @@ export function generateTeams(req: GenerateRequest): GenerateResult {
     if (!picked.length && excludeKeys.size) {
       picked = pickFrom(new Set())
       if (picked.length) {
-        warnings.push('Every distinct team has been shown — starting the rotation over.')
+        warnings.push('All teams shown. Starting from the first again.')
       }
     }
 
@@ -499,7 +499,7 @@ export function generateTeams(req: GenerateRequest): GenerateResult {
       )
     } else {
       warnings.push(
-        'No valid team could be formed. Try lowering the minimum viability tier, ' +
+        'No valid team could be formed. Try lowering the minimum tier, ' +
           'unpinning units, or widening the realm filter.'
       )
     }

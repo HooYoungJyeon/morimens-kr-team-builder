@@ -90,16 +90,15 @@ export default function TeamScore({
         </div>
 
         <p className="mb-2 text-[11px] leading-relaxed text-[var(--text-dim)]">
-          This is what the generator ranks by — the same number, not a recalculation. For
-          scale: a random four lands around 0.3–0.5, the curated meta comps score about
-          1.05 with everyone at E0 and about 1.3 fully invested. It is a relative signal
-          for comparing lineups, not a rating worth optimising.
+          The generator ranks teams by this number. A random four scores around 0.3–0.5.
+          Meta teams score about 1.05 at E0 and about 1.3 fully invested. Use it to compare
+          lineups, not as a target.
         </p>
 
         {partial && (
           <p className="mb-2 rounded border border-[var(--realm-caro)]/40 bg-[var(--realm-caro)]/5 p-1.5 text-[11px] text-[var(--realm-caro)]">
-            Only {memberCount} slot{memberCount === 1 ? "" : "s"} filled. Investment is an
-            average, so a partial team is not comparable with a full one.
+            Only {memberCount} slot{memberCount === 1 ? "" : "s"} filled. Investment is
+            averaged, so this can&apos;t be compared with a full team.
           </p>
         )}
 
@@ -133,9 +132,8 @@ export default function TeamScore({
         )}
 
         <p className="mt-2 border-t border-[var(--border)] pt-2 text-[10px] leading-relaxed text-[var(--text-dim)]">
-          Scoring only sees what the annotations record. If a team you know is strong
-          scores poorly, the likely cause is a missing pairing or role tag rather than the
-          team being wrong — that is worth reporting.
+          The score only knows the pairings and roles in the team data. If a strong team
+          scores low, a pairing or role is probably missing. Please report it.
         </p>
       </Popover>
     </span>

@@ -85,7 +85,7 @@ describe('Generate rotates instead of repeating', () => {
       options: { maxResults: 6, excludeTeamKeys: allKeys },
     })
     expect(wrapped.teams.length).toBeGreaterThan(0)
-    expect(wrapped.meta.warnings.some((w) => w.includes('rotation over'))).toBe(true)
+    expect(wrapped.meta.warnings.some((w) => w.includes('Starting from the first again'))).toBe(true)
   })
 })
 
@@ -168,7 +168,7 @@ describe('D-Tide relaxation for shallow rosters', () => {
     expect(res.teams.length).toBe(5)
     // The relaxation should announce itself rather than silently field E0 units.
     expect(
-      res.meta.warnings.some((w) => /stretch picks|ran very thin/.test(w))
+      res.meta.warnings.some((w) => /Below minimum investment|Not enough characters/.test(w))
     ).toBe(true)
   })
 })
@@ -296,7 +296,7 @@ describe('ranking — floors, tiers, meta gate', () => {
     const v = scoreViability(id, r.awakeners[id], awk[id], r)
     expect(v.tier).toBe(2)
     expect(v.score).toBeGreaterThan(0)
-    expect(v.flags.some((f) => f.includes('Below comfort floor'))).toBe(true)
+    expect(v.flags.some((f) => f.includes('Below minimum investment'))).toBe(true)
   })
 
   it('a heavily invested below-floor unit still caps at Underinvested', async () => {
@@ -416,7 +416,7 @@ describe('wheel identity and posse fallback — third screenshot round', () => {
     const team = ['Arachne', 'Castor', 'Jenkin', 'Doll: Inferno'].map(idByName)
     const recs = recommendPosses(team, awk, r, posses)
     expect(recs.length).toBeGreaterThan(0)
-    expect(recs[0].reason).toContain('not marked unlocked')
+    expect(recs[0].reason).toContain('not unlocked in your collection')
   })
 })
 
@@ -483,7 +483,7 @@ describe('MRMS corrections — Propagation comp, isolated carry, D-Tide tier fil
       ['Pollux', 'Salvador', 'Saya', 'Thais'].map(idByName), awk, r
     )
     expect(
-      strandedPollux.coverageGaps.some((g) => g.includes('same-realm support'))
+      strandedPollux.coverageGaps.some((g) => g.includes('no teammate supports their realm'))
     ).toBe(true)
   })
 

@@ -6,7 +6,7 @@ const geistMono = localFont({ src: "./fonts/GeistMonoVF.woff", variable: "--font
 export const metadata: Metadata = {
   title: "Morimens Team Builder",
   description:
-    "Build optimized, fully-geared Morimens teams from the characters you own. An unofficial fan tool with deterministic team generation plus wheel, covenant, and posse recommendations.",
+    "Build Morimens teams from the characters you own, with wheel, covenant and posse recommendations. Unofficial fan tool.",
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (<html lang="en"><body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>{children}</body></html>);

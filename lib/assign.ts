@@ -265,8 +265,8 @@ export function assignWheels(
         wheelId,
         tier: 'GOOD',
         arcNote: COSTCO_WHEEL_IDS.has(wheelId)
-          ? 'Faded Legacy: "Costco" R wheel — Black Sigils and Cursed Relic access outweigh raw stats on a support here.'
-          : 'Faded Legacy: R wheels keep their abilities in this arc and beat stat sticks on supports.',
+          ? 'Faded Legacy: "Costco" R wheel. Black Sigil and Cursed Relic access beats raw stats on a support.'
+          : 'Faded Legacy: R wheels keep their effects in this arc and beat stat wheels on supports.',
       })
       usedWheelIds.add(wheelId)
     }
@@ -468,7 +468,7 @@ export function recommendCovenant(
   }
   const fallbackNote = () =>
     blockedBy
-      ? `${covenantName(blockedBy.setId)} is Team Unique and already worn by ${blockedBy.holder}, so this is the next-best set.`
+      ? `${covenantName(blockedBy.setId)} is Team Unique and already worn by ${blockedBy.holder}, so this is the next set.`
       : undefined
   const claim = (covenantId: string) => {
     if (isTeamUniqueCovenant(covenantId)) teamUniqueHolders.set(covenantId, awakener.name)
@@ -498,7 +498,7 @@ export function recommendCovenant(
         completionPercent: copy.completionPercent,
         prioritySubstats,
         note: prismatic
-          ? 'Bound to this awakener — Prismatic, +50% main attribute.'
+          ? 'Bound to this awakener (Prismatic, +50% main attribute).'
           : undefined,
         teamUniqueFallback: fallbackNote(),
       }
@@ -517,13 +517,13 @@ export function recommendCovenant(
     claim(target)
     const entry = getCovenantEntry(roster, target)
     const held = covenantCopies(entry).length
-    let acquisitionNote = 'Not owned — recommended covenant to build toward.'
+    let acquisitionNote = 'Not owned. Recommended set to build.'
     if (held && allCopiesBound(roster, target, awakener.id)) {
       acquisitionNote =
         'Owned, but every copy is bound to another awakener. Unbind one or build a duplicate.'
     } else if (held) {
       acquisitionNote =
-        'Owned, but a teammate is wearing the only free copy. A duplicate would let both run it.'
+        'Owned, but a teammate is wearing the only free copy. A second copy would let both use it.'
     }
     return {
       covenantId: target,
@@ -538,7 +538,7 @@ export function recommendCovenant(
     covenantId: '',
     sixPieceAvailable: false,
     prioritySubstats,
-    note: 'No covenant recommendation in build data.',
+    note: 'No covenant recommendation for this character.',
   }
 }
 
@@ -577,7 +577,7 @@ export function recommendPosses(
         locked.push({
           posseId,
           priority: 'situational',
-          reason: `${reason} — not marked unlocked in your collection`,
+          reason: `${reason} (not unlocked in your collection)`,
           characterBonusActive,
         })
       }
@@ -710,7 +710,7 @@ function talentNoteFor(
     msgs.push(`Madness Omen ${entry.talentLevels.madnessOmen}/12 (more starting Aliemus)`)
   }
   if (kt.includes('soulforge_aptitude') && arc === 'ASTRAL_REIGN' && entry.talentLevels.soulforgeAptitude < 3) {
-    msgs.push(`Soulforge ${entry.talentLevels.soulforgeAptitude} — key in Astral Reign`)
+    msgs.push(`Soulforge ${entry.talentLevels.soulforgeAptitude} (important in Astral Reign)`)
   }
   return msgs.length ? msgs.join('; ') : undefined
 }

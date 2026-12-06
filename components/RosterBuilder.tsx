@@ -159,7 +159,7 @@ function DetailButton({ onClick }: { onClick: (e: React.MouseEvent) => void }) {
   return (
     <button
       onClick={onClick}
-      title="Customize / view details"
+      title="View details"
       className="flex h-5 w-5 items-center justify-center rounded-full bg-black/55 text-[12.5px] leading-none text-[var(--silver)] backdrop-blur-sm transition hover:bg-black/80 hover:text-white"
     >
       ⋯
@@ -272,9 +272,9 @@ function AwakenerCard({
                   onClick={() => onEnlighten(slot)}
                   title={
                     isFloor
-                      ? `${slot} — comfort floor, worth fielding from here`
+                      ? `${slot}: minimum to field`
                       : isRecommended
-                        ? `${slot} — recommended stopping point`
+                        ? `${slot}: recommended stopping point`
                         : slot
                   }
                   className={`rounded px-1 py-0.5 text-[10px] font-semibold leading-none transition ${
@@ -354,7 +354,7 @@ function GearTile({
               e.stopPropagation();
               onDetails();
             }}
-            title="Customize / view details"
+            title="View details"
             className="flex h-6 w-6 items-center justify-center rounded-full bg-black/45 text-sm text-white/80 backdrop-blur-sm hover:bg-black/70 hover:text-white"
           >
             ⋯
@@ -517,6 +517,15 @@ export default function RosterBuilder({ catalog }: { catalog: Catalog }) {
   function handleSkeydbFile(e: React.ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0];
     if (!file) return;
+    // SKeyDB's image export is a picture only (no IDs or dupe counts inside),
+    // so point people to the data file instead of failing silently.
+    if (file.type.startsWith("image/") || /\.(png|jpe?g|webp)$/i.test(file.name)) {
+      alert(
+        "That's SKeyDB's image export, which only contains a picture. On skeydb.com/collection, use Save to File instead and pick the .json file it downloads."
+      );
+      e.target.value = "";
+      return;
+    }
     const reader = new FileReader();
     reader.onload = () => {
       try {
@@ -583,14 +592,14 @@ export default function RosterBuilder({ catalog }: { catalog: Catalog }) {
         }
         if (
           !confirm(
-            "Import this inventory? It replaces everything currently saved in this browser."
+            "Import this inventory? It replaces what's saved in this browser."
           )
         )
           return;
         importRoster(parsed as UserRoster);
       } catch {
         alert(
-          "Couldn't read that file — make sure it's an inventory exported from this app."
+          "Couldn't read that file. Use an inventory file exported from this site."
         );
       } finally {
         e.target.value = ""; // let the same file be re-selected later
@@ -1094,7 +1103,7 @@ export default function RosterBuilder({ catalog }: { catalog: Catalog }) {
 
           <label
             className="flex cursor-pointer items-center gap-1.5 text-xs text-[var(--text-muted)]"
-            title="Skip the curated meta compositions — surfaces engine-built teams beyond the usual headliners."
+            title="Skip the meta teams and show other generated teams."
           >
             <input
               type="checkbox"
@@ -1165,20 +1174,20 @@ export default function RosterBuilder({ catalog }: { catalog: Catalog }) {
           />
           {pinned.some(Boolean) ? (
             <p className="mt-1.5 text-[12.5px] text-[var(--text-dim)]">
-              Pinned characters are kept when you generate — only the empty slots get filled.
+              Generate keeps pinned characters and fills the empty slots.
             </p>
           ) : (
             <p className="mt-1.5 text-[12.5px] text-[var(--text-dim)]">
-              Tip: place characters on the board to pin them to the lineup — Generate builds the
-              team around your picks and only fills the empty slots.
+              Place characters on the board to pin them. Generate keeps them and fills the
+              empty slots.
             </p>
           )}
         </section>
       ) : (
         <section className="mb-6 space-y-4">
           <p className="text-[12.5px] text-[var(--text-dim)]">
-            D-Tide fields five teams with no unit or wheel shared between them. Place characters on
-            any board to pin them to that team — Generate keeps your picks and fills the rest.
+            D-Tide uses five teams with no shared units or wheels. Place characters on a board
+            to pin them to that team. Generate keeps them and fills the rest.
           </p>
           {dtideSlots.map((s, i) => (
             <FormationBoard
@@ -1305,23 +1314,23 @@ export default function RosterBuilder({ catalog }: { catalog: Catalog }) {
           <input
             ref={skeydbInputRef}
             type="file"
-            accept="application/json,.json"
+            accept="application/json,.json,image/png,image/jpeg,image/webp"
             onChange={handleSkeydbFile}
             className="hidden"
           />
           <span className="flex items-center gap-1.5 text-[11px] text-[var(--text-dim)]">
-            Your inventory saves automatically in this browser. Export a file to
-            back it up or move it to another device.
+            Your inventory saves in this browser. Export a file to back it up or
+            move it to another device.
             <Hint label="Can I import from the game?">
-              Not from Morimens itself — the game has no public API, so no tool can read
-              your account. If you already track your collection on{" "}
+              Not from the game itself, since it has no public API. If you track your
+              collection on{" "}
               <a href="https://skeydb.com/collection" target="_blank" rel="noreferrer" className="underline">
                 SKeyDB
               </a>
-              , use <strong>Save to File</strong> there and pick that file with{" "}
-              <strong>Import from SKeyDB</strong> to fill in your owned awakeners, wheels,
-              posses and dupes at once. <strong>Import inventory</strong> reads a file that
-              this app exported, which is how you move your collection to another device.
+              , click <strong>Save to File</strong> there (not the image export), then pick
+              the .json file with <strong>Import from SKeyDB</strong>. It fills in your
+              owned awakeners, wheels, posses and dupes. <strong>Import inventory</strong>{" "}
+              only reads files exported from this site.
             </Hint>
           </span>
         </div>

@@ -1362,3 +1362,10 @@ damage dealer.
 - Detail modal header: "Handbook guide ↗" (awakeners only) and "View on SKeyDB ↗" (awakeners, wheels, posses, covenants).
 - SKeyDB URL = skeydb.com + the entity's own route.canonicalPath from db/*.json, so it's exact.
 - Handbook URL = mythag.net/handbook/awakeners/<slug>/, slug = lowercase name, variants "g"+base. HANDBOOK_GUIDE_SLUGS in lib/external-links.ts lists existing guides (all 63 today). New awakener with no guide → no button; tests/external-links.test.ts fails until the slug is added or removed, as a reminder.
+
+## 2026-12-06 — Site copy cleanup
+- Rewrote button labels, hints, tooltips, warnings, team explanations and pull-advice reasons to be short and plain. No em dashes in player-facing text; game wording for mechanics ("inflicts", "generates", "stacks", "provides team sustain").
+- Meta lineup names use " · " instead of " — " (e.g. "Pollux · Pure Ultra").
+- In-game code export error no longer shows dev instructions to players; the token-check note moved into a code comment.
+- Tests in pontos-and-generation updated to the new warning wording.
+- Not touched: ARC_RULES descriptions and status-glossary (not shown on the site), and the "consult the Silver Key" header tagline.

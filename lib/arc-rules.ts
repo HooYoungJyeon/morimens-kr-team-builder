@@ -256,20 +256,20 @@ export const ARC_UNIT_SHIFTS: Record<string, ArcUnitShift> = {
   // nerfed in Astral Reign (Chaos "24" remains fine, so no AR penalty).
   'awakener-0001': {
     fadedLegacy: 0.06,
-    reason: 'Ultra "24" is very strong in Faded Legacy; her Ultra build was nerfed in Astral Reign (Chaos build still fine).',
+    reason: 'Ultra "24" is very strong in Faded Legacy. Her Ultra build was nerfed in Astral Reign. Her Chaos build is unaffected.',
   },
   // Hameln — near-infinite combo enabler in Arc 1; the >10-card soft cap
   // (Arithmetica Harmony) blunts him in Arc 2.
   'awakener-0022': {
     fadedLegacy: 0.06,
     astralReign: -0.06,
-    reason: 'Sets up near-infinite combos in Faded Legacy; falls off in Astral Reign due to the per-turn card soft cap.',
+    reason: 'Enables near-infinite combos in Faded Legacy. Weaker in Astral Reign because of the per-turn card soft cap.',
   },
   // Pandia — caught in the Astral Reign Ultra-"24" counter nerf; unusable as a
   // DPS for most endgame Arc-2 content.
   'awakener-0039': {
     astralReign: -0.1,
-    reason: 'Counter DPS nerfed in Astral Reign (Ultra-"24" rule change); mainly a niche counter-removal support in Arc 2.',
+    reason: 'Counter DPS was nerfed in Astral Reign. Mainly a niche counter-removal support there.',
   },
   // Winkle — core of Ultra Retaliate teams in Arc 1.
   'awakener-0053': {

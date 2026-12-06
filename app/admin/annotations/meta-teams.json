@@ -2,7 +2,7 @@
   "_note": "Curated reference compositions. This list is hand-picked and deliberately short — it is the canonical set, not a survey. It feeds two things: the Meta Lineups section of the Meta tab, and the curated-comp bonus in lib/generate.ts, so adding a team here makes the generator prefer it. Validated: every team is 4 unique awakeners, spans at most 2 distinct realms (Chaos counts toward that cap),. All IDs verified against SKeyDB. A character and their variant (Tulu and Tulu: Godking, Helot and Helot: Catena) can be fielded together. Notes here are shown to players: write them as plain statements with no names, sources or attributions.",
   "teams": [
     {
-      "name": "Kathigu-Ra — Ultra (Chaos+Ultra)",
+      "name": "Kathigu-Ra · Ultra (Chaos+Ultra)",
       "awakenerIds": [
         "awakener-0027",
         "awakener-0010",
@@ -20,7 +20,7 @@
       "notes": "Kathigu-Ra is the main DPS. Horla inflicts Weakness and Vulnerable and grants team-wide Crit, Clementine inflicts Psychic Trauma or Phobic Fixation and stacks STR, and Tinct grants Temporary Crit Rate and reduces Arithmetica costs for Kathigu-Ra's Combust cycles. Swap-ins: Ryker, Karen, Castor."
     },
     {
-      "name": "Tawil — Pure Chaos (Monowil)",
+      "name": "Tawil · Pure Chaos (Monowil)",
       "awakenerIds": [
         "awakener-0047",
         "awakener-0043",
@@ -38,7 +38,7 @@
       "notes": "Tawil carries a pure Chaos team, which can use dual Posse every turn. Ryker draws cards and grants Crit, Hameln generates Arithmetica and copies cards, and Karen banks Arithmetica with her Exalt to fuel Tawil's Wing cards. Swap-ins: Ramona: Timeworn, Ogier, Ramona."
     },
     {
-      "name": "Liz — Chaos (Ultra+Chaos)",
+      "name": "Liz · Chaos (Ultra+Chaos)",
       "awakenerIds": [
         "awakener-0030",
         "awakener-0029",
@@ -74,7 +74,7 @@
       "notes": "Xu inflicts and triggers Poison and stacks Spellbound, Nymphaea's Exalt triggers Poison instantly, GDoll grants Aliemus and inflicts Weakness at E1, and Faint provides team sustain through Death Resistance, shields and heals."
     },
     {
-      "name": "Pollux — Pure Ultra",
+      "name": "Pollux · Pure Ultra",
       "awakenerIds": [
         "awakener-0008",
         "awakener-0041",
@@ -92,7 +92,7 @@
       "notes": "Pollux is the main DPS, strengthening Atonement by Pain after every fight in the exploration. Castor provides team shields and inflicts Corrosion, Horla inflicts Weakness and Vulnerable, and Clementine stacks STR. Swap-ins: Tinct, Winkle, Hameln."
     },
     {
-      "name": "Arachne — Singularity Ultra",
+      "name": "Arachne · Singularity Ultra",
       "awakenerIds": [
         "awakener-0056",
         "awakener-0008",
@@ -111,7 +111,7 @@
       "tier": "S"
     },
     {
-      "name": "Doresain — Caro core",
+      "name": "Doresain · Caro core",
       "awakenerIds": [
         "awakener-0014",
         "awakener-0040",
@@ -129,7 +129,7 @@
       "notes": "Doresain executes the lowest-HP enemy with STR-scaling hits. Pickman stacks Temporary STR and raises Exalt Final DMG, Thais generates embryos and copies cards, and Saya inflicts Corrosion and grants Aliemus. Without Saya, use Aigis, then Faint."
     },
     {
-      "name": "Sorel — Caro core",
+      "name": "Sorel · Caro core",
       "awakenerIds": [
         "awakener-0046",
         "awakener-0048",
@@ -147,7 +147,7 @@
       "notes": "Sorel deals high damage through Infinite Devour, which wants many embryos consumed at Exalt. Thais generates embryos and Aliemus, Pickman stacks Temporary STR and generates embryos, and Faint provides team sustain through Death Resistance, shields and heals."
     },
     {
-      "name": "Mouchette — Strike (Chaos+Caro)",
+      "name": "Mouchette · Strike (Chaos+Caro)",
       "awakenerIds": [
         "awakener-0033",
         "awakener-0023",
@@ -165,7 +165,7 @@
       "notes": "Mouchette is the main DPS, built around Strikes. Helot's Exalt raises Strike Final DMG for the turn and draws Strikes on Devour, Aigis's Petrify provides a free turn and her Exalt inflicts Vulnerable, and Thais generates embryos, Aliemus and Keyflare."
     },
     {
-      "name": "Pontos — Discard (Aequor+Caro)",
+      "name": "Pontos · Discard (Aequor+Caro)",
       "awakenerIds": [
         "awakener-0011",
         "awakener-0005",
@@ -183,7 +183,7 @@
       "notes": "Pontos anchors a discard team. Corposant discards and redraws to trigger Aftershock and stack STR and Tentacle DMG, Aurita's multihits trigger Tentacle attacks, and Saya inflicts Corrosion. Pontos provides team shields and temporarily reduces all enemies' STR."
     },
     {
-      "name": "Vortice — Divine Aequor",
+      "name": "Vortice · Divine Aequor",
       "awakenerIds": [
         "awakener-0055",
         "awakener-0034",
@@ -202,7 +202,7 @@
       "tier": "A"
     },
     {
-      "name": "Murphy: Fauxborn — Lemurian (Astral Reign only)",
+      "name": "Murphy: Fauxborn · Lemurian (Astral Reign only)",
       "awakenerIds": [
         "awakener-0035",
         "awakener-0032",
@@ -221,7 +221,7 @@
       "arcContext": "arc2"
     },
     {
-      "name": "Tulu: Godking — Lemurian (Astral Reign only)",
+      "name": "Tulu: Godking · Lemurian (Astral Reign only)",
       "awakenerIds": [
         "awakener-0063",
         "awakener-0035",

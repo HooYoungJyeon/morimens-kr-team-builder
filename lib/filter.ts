@@ -119,7 +119,7 @@ export function getMixingPenalty(
   if (hasUltra && (hasAequor || hasCaro)) {
     return {
       hasPenalty: true,
-      note: 'Ultra mixed with Aequor/Caro — Ultra Turn effects reduced by 25% (damage, healing, shields, Aliemus gains, Poison/Counter/Bleed). Annihilation unaffected.',
+      note: 'Ultra mixed with Aequor/Caro: Ultra Turn effects reduced by 25% (damage, healing, shields, Aliemus gains, Poison/Counter/Bleed). Annihilation is unaffected.',
     }
   }
 
@@ -157,12 +157,12 @@ export function getRealmBonuses(
   if (hasChaos) {
     bonuses.push('+100% Death Resistance from Chaos member (and the team is still treated as "pure" for realm-mechanic purposes)')
     bonuses.push('Chaos provides extra Keyflare and Aliemus generation for the team')
-    bonuses.push('Chaos Memory active — a second posse can release in a turn, drawn from the full unlocked collection')
+    bonuses.push('Chaos Memory active: a second posse can release each turn, from all unlocked posses')
   }
 
   const isMonoNonChaos = nonChaosRealms.length === 1
   if (hasChaos && isMonoNonChaos && nonChaosRealms[0] === 'CARO') {
-    bonuses.push('Pure Caro+Chaos — Blood Furnace fills at 6% Max HP per turn (doubled from 3%)')
+    bonuses.push('Pure Caro+Chaos: Blood Furnace fills at 6% Max HP per turn (up from 3%)')
   }
 
   // GMurphy Lemurian scaling note
@@ -175,7 +175,7 @@ export function getRealmBonuses(
     ).length
     const scaling = ['0%', '6%', '15%', '30%'][Math.min(otherLemurians, 3)]
     bonuses.push(
-      `GMurphy Lemurian scaling: ${otherLemurians}/3 other Lemurians — Max HP +${scaling}`
+      `GMurphy Lemurian scaling: ${otherLemurians}/3 other Lemurians, Max HP +${scaling}`
     )
   }
 
@@ -244,7 +244,7 @@ export function checkRoleCoverage(
       return awakeners[id]?.annotation?.leapPriority === 'high'
     }).length
     if (highLeapCount > 2) {
-      gaps.push(`${highLeapCount} characters competing for Leap priority — consider Tinct or Wanda for second Leap`)
+      gaps.push(`${highLeapCount} characters competing for Leap. Tinct or Wanda can cover a second Leap`)
     }
   }
 
@@ -260,7 +260,7 @@ export function checkRoleCoverage(
   // Divine Realm without Aliemus support
   const hasDivineRealm = awakenerIds.some(id => awakeners[id]?.annotation?.isDivineRealm)
   if (hasDivineRealm && !roles.includes('aliemus_battery')) {
-    softGaps.push('Divine Realm character present but no dedicated Aliemus battery')
+    softGaps.push('Divine Realm character with no Aliemus battery')
   }
 
   // Realm-rewrite notes.
@@ -287,13 +287,13 @@ export function checkRoleCoverage(
         softGaps.push(
           `${self.name} with non-${self.realm} teammates (${offRealm
             .map((x) => awakeners[x].name)
-            .join(', ')}) — ${rule.mixedNote}`
+            .join(', ')}): ${rule.mixedNote}`
         )
       }
     }
 
     if (rule.needsSustain && !roles.includes('shielder') && !roles.includes('healer') && !roles.includes('death_resist')) {
-      softGaps.push(`${self.name} present with no shielder, healer, or death-resist — ${rule.sustainNote}`)
+      softGaps.push(`${self.name} with no shielder, healer, or Death Resistance: ${rule.sustainNote}`)
     }
   }
 
@@ -396,7 +396,7 @@ function checkRequiresConditions(
         const present = otherLemurians.map(tid => awakeners[tid].name)
         const missing = 3 - otherLemurians.length
         warnings.push(
-          `${awakeners[id].name} wants 3 other Lemurian teammates for full Soulforge scaling ` +
+          `${awakeners[id].name} needs 3 other Lemurian teammates for full Soulforge scaling ` +
           `(+30% Max HP, 250% DEF shield per Lemurian Exalt). ` +
           `Currently ${otherLemurians.length}/3 present${present.length ? ` (${present.join(', ')})` : ''}. ` +
           `Missing ${missing}. Lemurian options: ${lemurianOptions(awakenerIds, awakeners)}.`
@@ -421,18 +421,18 @@ interface RealmRewriteRule {
 const REALM_REWRITE_NOTES: Record<RealmRewrite, RealmRewriteRule> = {
   PROPAGATION_CARO: {
     note:
-      'Propagation: Caro active. First-Devour shield/STR is replaced by Propagation Fiesta stacks, and the Embryo Fusion threshold rises — make sure the team survives without standard Devour sustain, and note that embryo-count scalers (Sorel) get less out of it.',
+      'Propagation: Caro active. The first-Devour shield and STR are replaced by Propagation Fiesta stacks, and the Embryo Fusion threshold rises. The team loses standard Devour sustain, and Embryo-count scalers (Sorel) gain less.',
   },
   DIVINE_AEQUOR: {
     note:
-      'Benthos: Aequor (Divine Aequor) active — stances become stronger Benthos versions on a 3-turn cooldown, and Realm Mastery counts as Benthos: Aequor Mastery.',
+      'Benthos: Aequor (Divine Aequor) active. Stances become stronger Benthos versions on a 3-turn cooldown, and Realm Mastery counts as Benthos: Aequor Mastery.',
   },
   SINGULARITY_ULTRA: {
-    note: 'Singularity: Ultra active — the realm\'s baseline rules are replaced for the whole team.',
+    note: 'Singularity: Ultra active. The realm\'s base rules are replaced for the whole team.',
   },
   PRIMORDIA_CHAOS: {
     note:
-      'Primordia: Chaos active. The team opens on 2000 Keyflare and every Awakener\'s Keyflare Regen is flattened to the team average, so raising the whole team beats spiking one unit.',
+      'Primordia: Chaos active. The team starts with 2000 Keyflare, and every Awakener\'s Keyflare Regen is set to the team average, so raise the whole team\'s Keyflare Regen instead of one unit\'s.',
     wantsPureRealm: true,
     mixedNote:
       'Primordia: Chaos halves both the team DMG Amplification bonus and the Primordia: Chaos Mastery scaling off an all-Chaos lineup, and Indivisible Realm disables their realm\'s Pure Realm / Double Realm Mastery / Double DMG Amplification effects.',
@@ -529,7 +529,7 @@ export function buildCandidateTeam(
     if (sameRealmAllies === 0) {
       isolatedCarryPenalty += 0.1
       isolationNotes.push(
-        `${a.name} is the only ${a.realm} member — no same-realm support feeds their realm mechanics`
+        `${a.name} is the only ${a.realm} member, so no teammate supports their realm mechanics`
       )
     }
   }
@@ -563,7 +563,7 @@ export function buildCandidateTeam(
         label: 'Investment',
         value: viabilityAverage,
         detail:
-          'Average viability of the four members — Enlighten level, character level, skill and talent levels, and gear. This is the largest term by far, so a team of well-built characters will outscore a theoretically better one you have not levelled.',
+          'Average investment of the four members: Enlighten level, character level, skill and talent levels, and gear. This is the largest part of the score, so a well-built team can outscore a stronger team you haven\'t leveled.',
       },
       {
         label: 'Synergy',
@@ -575,7 +575,7 @@ export function buildCandidateTeam(
         label: 'Chaos splash',
         value: chaosSplashBonus,
         detail:
-          'Flat credit for one Chaos member alongside another realm. Chaos brings team-wide Keyflare and Aliemus generation, Death Resistance and double-posse effects that the synergy graph — mostly intra-realm edges — never counts, which was skewing rankings against mixed comps.',
+          'Flat bonus for one Chaos member alongside another realm. Chaos provides team-wide Keyflare and Aliemus generation, Death Resistance and double-posse effects that the pairing score doesn\'t count.',
       },
       {
         label: 'Realm mixing',
@@ -587,13 +587,13 @@ export function buildCandidateTeam(
         label: 'Unmet conditions',
         value: -conditionPenalty,
         detail:
-          'Penalty for a member whose kit needs a team it does not have — currently the Lemurian requirement, which scales off three other Lemurians and loses 0.2 per missing one.',
+          'Penalty for a member whose kit needs teammates it doesn\'t have. Currently only Lemurians, who scale off three other Lemurians: -0.2 per missing one.',
       },
       {
         label: 'Isolated carry',
         value: -isolatedCarryPenalty,
         detail:
-          'Penalty when a main DPS is the only member of their realm, so their realm machinery feeds nobody. Chaos carries are exempt, since Chaos is designed to operate inside other realms.',
+          'Penalty when a main DPS is the only member of their realm, so no teammate supports their realm mechanics. Chaos DPS are exempt, since Chaos is built to work with other realms.',
       },
     ],
   }

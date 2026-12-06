@@ -58,7 +58,7 @@ export default function CurrencyInventory({ items }: { items: AcquisitionItem[] 
           onClick={() => setOpen((v) => !v)}
           className="rounded-md border border-[var(--border)] px-3 py-1.5 text-xs font-semibold text-[var(--text-muted)] transition hover:border-[var(--gold)] hover:text-[var(--gold-bright)]"
         >
-          {open ? "Hide" : "Edit"} what I&apos;m holding
+          {open ? "Hide" : "Edit"} selectors
         </button>
         {total > 0 && (
           <span className="text-[11px] text-[var(--gold-bright)]">
@@ -66,13 +66,11 @@ export default function CurrencyInventory({ items }: { items: AcquisitionItem[] 
           </span>
         )}
         <span className="flex items-center gap-1.5 text-[11px] text-[var(--text-dim)]">
-          Optional — tell the Meta tab what you can spend and it will say which
-          recommendations you can act on today.
+          Optional. The Meta tab uses these to show which picks you can get now.
           <Hint label="What are selectors?">
-            Prototype Horizons and Timeloop Copies duplicate something you already own;
-            the realm packs and Rewind Cores pull from a limited pool. Recording them lets
-            the Meta tab route each recommendation to an item that can actually grant it,
-            instead of just naming a character.
+            Prototype Horizons and Timeloop Copies give a copy of something you already
+            own. Realm packs and Rewind Cores give one pick from a set pool. The Meta tab
+            matches each recommendation to the selector that can get it.
           </Hint>
         </span>
       </div>
