@@ -842,8 +842,8 @@ export default function FormationBoard({
     .map((id) => byId[id as string]?.realm)
     .filter(Boolean) as Realm[];
   const distinctRealms = Array.from(new Set(realms));
-  const nonChaos = distinctRealms.filter((r) => r !== "CHAOS");
-  const realmWarning = nonChaos.length > 2;
+  // Same cap the generator uses (isValidRealmComposition): two realms, Chaos included.
+  const realmWarning = distinctRealms.length > 2;
 
   const posse = posseId ? posseMeta?.[posseId] : undefined;
 
@@ -1073,7 +1073,7 @@ export default function FormationBoard({
         />
         {realmWarning && (
           <span className="ml-auto text-xs text-[var(--realm-caro)]">
-            Too many realms. A team can have at most two non-Chaos realms.
+            Too many realms. A team can't have more than 2 different realms.
           </span>
         )}
       </div>

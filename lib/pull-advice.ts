@@ -196,7 +196,7 @@ export function buildBreakpointAdvice(
           : `At ${current}. No further breakpoints.`
         break
       case 'at_stopping_point':
-        note = `At ${current}, the stopping point. Spend further copies elsewhere.`
+        note = `Stopping point: ${current}. Spend further copies elsewhere.`
         break
       default:
         note = `At ${current}, past the ${stoppingPoint} stopping point.`

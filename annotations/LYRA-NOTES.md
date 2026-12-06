@@ -1369,3 +1369,5 @@ damage dealer.
 - In-game code export error no longer shows dev instructions to players; the token-check note moved into a code comment.
 - Tests in pontos-and-generation updated to the new warning wording.
 - Not touched: ARC_RULES descriptions and status-glossary (not shown on the site), and the "consult the Silver Key" header tagline.
+- Follow-up: lineup board realm warning now counts all realms including Chaos (was ignoring Chaos, so Chaos+Ultra+Caro showed no warning). Matches isValidRealmComposition. Text: "Too many realms. A team can't have more than 2 different realms."
+- Stopping-point reason now reads "Stopping point: E3. Spend further copies elsewhere."
