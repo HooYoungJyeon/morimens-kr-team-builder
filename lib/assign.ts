@@ -814,7 +814,7 @@ export function buildTeamRecommendation(
   const reserved =
     reservedWheels ?? reserveBisWheels([candidate], roster, awakeners)
 
-  // Covenants are claimed in their own order. Carries still go first, but among
+  // Covenants are claimed in their own order. Damage dealers go first, and among
   // the rest the stronger support wins a contested set: when Aigis and Thais both
   // lead with Life Drain, which is Team Unique, Thais (S support) keeps it and
   // Aigis (A) falls back to her second set. Wheels keep the gear order above.
@@ -824,8 +824,29 @@ export function buildTeamRecommendation(
     const i = SUPPORT_RANK.indexOf(tiers[id]?.supportRank ?? '')
     return i === -1 ? SUPPORT_RANK.length : i
   }
+  // Damage dealers claim before anyone else, so a DPS set like April Tribute
+  // always lands on a DPS when one on the team wants it: main DPS, then sub DPS,
+  // then any unit whose roles include a DPS role further down, then supports.
+  const dpsRank = (id: string): number => {
+    const roles = awakeners[id]?.annotation?.teamRoles ?? []
+    if (roles[0] === 'main_dps') return 0
+    if (roles[0] === 'sub_dps') return 1
+    if (roles.includes('main_dps') || roles.includes('sub_dps')) return 2
+    return 3
+  }
+  // A unit that claims one of the sets a teammate also wants goes ahead of that
+  // teammate (Thais claims Life Drain over Aigis, who ranks the same).
+  const wants = (id: string) => new Set(recommendedCovenantsFor(awakeners[id], awakeners[id]?.annotation?.teamRoles?.[0]))
+  const claimRank = (id: string, other: string): number => {
+    const claims = awakeners[id]?.annotation?.covenantClaims ?? []
+    const otherWants = wants(other)
+    return claims.some((c) => otherWants.has(c)) ? 0 : 1
+  }
   const covenantOrder = [...gearOrder].sort(
-    (a, b) => gearRank(a) - gearRank(b) || supportRank(a) - supportRank(b)
+    (a, b) =>
+      dpsRank(a) - dpsRank(b) ||
+      claimRank(a, b) - claimRank(b, a) ||
+      supportRank(a) - supportRank(b)
   )
   const covenantById: Record<string, CovenantRecommendation> = {}
   for (const id of covenantOrder) {

@@ -179,6 +179,12 @@ export interface AwakenerAnnotation {
 
   // Posse guidance
   anchorPosse?: string
+  /**
+   * Covenant sets this unit keeps over other non-DPS teammates when both want
+   * the same set (a Team Unique set like Life Drain, or a set with too few
+   * copies). Damage dealers still claim first.
+   */
+  covenantClaims?: string[]
   recommendedPosses: string[]
 
   // Known strong pairings with explanation

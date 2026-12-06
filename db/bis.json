@@ -1220,6 +1220,10 @@
         ],
         "covenants": [
           {
+            "covenantId": "covenant-0017",
+            "covenantName": "Dream of Medicine"
+          },
+          {
             "covenantId": "covenant-0006",
             "covenantName": "Burial Ground's Sighs"
           },
@@ -1273,6 +1277,10 @@
             "covenantName": "Burial Ground's Sighs"
           },
           {
+            "covenantId": "covenant-0011",
+            "covenantName": "Returnal Line"
+          },
+          {
             "covenantId": "covenant-0001",
             "covenantName": "Deus Ex Machina"
           },
@@ -1323,12 +1331,12 @@
         ],
         "covenants": [
           {
-            "covenantId": "covenant-0006",
-            "covenantName": "Burial Ground's Sighs"
-          },
-          {
             "covenantId": "covenant-0003",
             "covenantName": "Scarlet Embrace"
+          },
+          {
+            "covenantId": "covenant-0006",
+            "covenantName": "Burial Ground's Sighs"
           },
           {
             "covenantId": "covenant-0002",
@@ -1370,6 +1378,10 @@
           {
             "covenantId": "covenant-0006",
             "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0011",
+            "covenantName": "Returnal Line"
           },
           {
             "covenantId": "covenant-0001",
@@ -1607,6 +1619,10 @@
           {
             "covenantId": "covenant-0006",
             "covenantName": "Burial Ground's Sighs"
+          },
+          {
+            "covenantId": "covenant-0011",
+            "covenantName": "Returnal Line"
           },
           {
             "covenantId": "covenant-0001",
@@ -2824,6 +2840,10 @@
           }
         ],
         "covenants": [
+          {
+            "covenantId": "covenant-0020",
+            "covenantName": "Steppenwolf"
+          },
           {
             "covenantId": "covenant-0014",
             "covenantName": "April Tribute"

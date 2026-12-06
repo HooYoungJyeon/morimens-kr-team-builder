@@ -15,7 +15,8 @@
       "awakener-0018",
       "awakener-0029",
       "awakener-0032",
-      "awakener-0012"
+      "awakener-0012",
+      "awakener-0013"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -26,7 +27,10 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0005"
+      "posse-0005",
+      "posse-0022",
+      "posse-0062",
+      "posse-0030"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -64,7 +68,9 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0004"
+      "posse-0004",
+      "posse-0030",
+      "posse-0015"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -163,7 +169,10 @@
       "awakener-0011",
       "awakener-0050",
       "awakener-0017",
-      "awakener-0034"
+      "awakener-0034",
+      "awakener-0035",
+      "awakener-0010",
+      "awakener-0058"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E1",
@@ -174,7 +183,8 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0010"
+      "posse-0010",
+      "posse-0001"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -200,7 +210,9 @@
     "synergizesWith": [
       "awakener-0047",
       "awakener-0040",
-      "awakener-0056"
+      "awakener-0056",
+      "awakener-0058",
+      "awakener-0052"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -229,7 +241,9 @@
       "awakener-0033",
       "awakener-0011",
       "awakener-0012",
-      "awakener-0047"
+      "awakener-0047",
+      "awakener-0059",
+      "awakener-0058"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -334,7 +348,8 @@
       "awakener-0014",
       "awakener-0027",
       "awakener-0030",
-      "awakener-0057"
+      "awakener-0057",
+      "awakener-0011"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -368,7 +383,10 @@
       "awakener-0005",
       "awakener-0007",
       "awakener-0055",
-      "awakener-0057"
+      "awakener-0057",
+      "awakener-0058",
+      "awakener-0034",
+      "awakener-0035"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E2",
@@ -455,7 +473,9 @@
     "synergizesWith": [
       "awakener-0047",
       "awakener-0027",
-      "awakener-0042"
+      "awakener-0042",
+      "awakener-0001",
+      "awakener-0031"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E1",
@@ -487,7 +507,8 @@
       "awakener-0040",
       "awakener-0010",
       "awakener-0048",
-      "awakener-0055"
+      "awakener-0055",
+      "awakener-0062"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -495,7 +516,8 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0021"
+      "posse-0021",
+      "posse-0005"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -559,7 +581,8 @@
     "synergizesWith": [
       "awakener-0018",
       "awakener-0033",
-      "awakener-0051"
+      "awakener-0051",
+      "awakener-0031"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -616,7 +639,8 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0025"
+      "posse-0025",
+      "posse-0030"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -639,7 +663,10 @@
       "awakener-0054",
       "awakener-0037",
       "awakener-0001",
-      "awakener-0056"
+      "awakener-0056",
+      "awakener-0060",
+      "awakener-0016",
+      "awakener-0012"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E1",
@@ -652,7 +679,8 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0030"
+      "posse-0030",
+      "posse-0005"
     ],
     "isDivineRealm": false,
     "tier": "A",
@@ -731,7 +759,9 @@
       "awakener-0027",
       "awakener-0047",
       "awakener-0022",
-      "awakener-0056"
+      "awakener-0056",
+      "awakener-0059",
+      "awakener-0048"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E2",
@@ -743,7 +773,8 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0006"
+      "posse-0006",
+      "posse-0029"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -765,7 +796,8 @@
       "awakener-0032",
       "awakener-0005",
       "awakener-0057",
-      "awakener-0063"
+      "awakener-0063",
+      "awakener-0062"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -800,16 +832,21 @@
       "awakener-0011",
       "awakener-0027",
       "awakener-0043",
-      "awakener-0050"
+      "awakener-0050",
+      "awakener-0059",
+      "awakener-0061"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
     "enlightenBreakpoints": [
-      "E2"
+      "E2",
+      "OE"
     ],
     "keySkillSlots": [],
     "keyTalents": [],
-    "recommendedPosses": [],
+    "recommendedPosses": [
+      "posse-0028"
+    ],
     "isDivineRealm": false,
     "tier": "B",
     "notes": "Arithmetica printer and card copyist \u2014 draws cards, copies card effects, and banks +2 Arithmetica per turn on Rouse. Enables near-infinite combo turns; wants teammates that play many cards.",
@@ -832,7 +869,8 @@
       "awakener-0033",
       "awakener-0019",
       "awakener-0056",
-      "awakener-0003"
+      "awakener-0003",
+      "awakener-0057"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -844,7 +882,9 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0023"
+      "posse-0023",
+      "posse-0024",
+      "posse-0048"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -910,7 +950,9 @@
       "awakener-0008",
       "awakener-0057",
       "awakener-0053",
-      "awakener-0056"
+      "awakener-0056",
+      "awakener-0062",
+      "awakener-0024"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -922,7 +964,9 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0021"
+      "posse-0021",
+      "posse-0005",
+      "posse-0004"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -943,7 +987,10 @@
       "awakener-0047",
       "awakener-0043",
       "awakener-0020",
-      "awakener-0057"
+      "awakener-0057",
+      "awakener-0059",
+      "awakener-0054",
+      "awakener-0018"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -970,7 +1017,10 @@
       "awakener-0010",
       "awakener-0024",
       "awakener-0049",
-      "awakener-0026"
+      "awakener-0026",
+      "awakener-0062",
+      "awakener-0056",
+      "awakener-0043"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E3",
@@ -1061,7 +1111,8 @@
     ],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0030"
+      "posse-0030",
+      "posse-0005"
     ],
     "isDivineRealm": false,
     "tier": "A",
@@ -1120,7 +1171,11 @@
       "awakener-0048",
       "awakener-0022",
       "awakener-0023",
-      "awakener-0040"
+      "awakener-0040",
+      "awakener-0062",
+      "awakener-0047",
+      "awakener-0016",
+      "awakener-0018"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E3",
@@ -1136,7 +1191,8 @@
       "soulforge_aptitude"
     ],
     "recommendedPosses": [
-      "posse-0005"
+      "posse-0005",
+      "posse-0022"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -1198,7 +1254,10 @@
       "awakener-0020",
       "awakener-0057",
       "awakener-0031",
-      "awakener-0022"
+      "awakener-0022",
+      "awakener-0062",
+      "awakener-0042",
+      "awakener-0007"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E2",
@@ -1339,7 +1398,8 @@
       "awakener-0045",
       "awakener-0004",
       "awakener-0012",
-      "awakener-0006"
+      "awakener-0006",
+      "awakener-0047"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1381,7 +1441,8 @@
       "awakener-0018",
       "awakener-0054",
       "awakener-0029",
-      "awakener-0030"
+      "awakener-0030",
+      "awakener-0060"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1392,7 +1453,8 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0030"
+      "posse-0030",
+      "posse-0005"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -1411,7 +1473,11 @@
       "awakener-0012",
       "awakener-0025",
       "awakener-0030",
-      "awakener-0047"
+      "awakener-0047",
+      "awakener-0001",
+      "awakener-0031",
+      "awakener-0013",
+      "awakener-0042"
     ],
     "conflictsWith": [],
     "viabilityFloor": "OE",
@@ -1439,7 +1505,10 @@
       "awakener-0012",
       "awakener-0056",
       "awakener-0052",
-      "awakener-0053"
+      "awakener-0053",
+      "awakener-0062",
+      "awakener-0040",
+      "awakener-0047"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1451,7 +1520,9 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0013"
+      "posse-0013",
+      "posse-0005",
+      "posse-0040"
     ],
     "isDivineRealm": false,
     "tier": "C",
@@ -1477,7 +1548,9 @@
       "awakener-0014",
       "awakener-0048",
       "awakener-0055",
-      "awakener-0006"
+      "awakener-0006",
+      "awakener-0039",
+      "awakener-0061"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E2",
@@ -1557,7 +1630,8 @@
       "awakener-0033",
       "awakener-0047",
       "awakener-0022",
-      "awakener-0056"
+      "awakener-0056",
+      "awakener-0059"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1586,7 +1660,8 @@
       "awakener-0047",
       "awakener-0027",
       "awakener-0033",
-      "awakener-0026"
+      "awakener-0026",
+      "awakener-0059"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1650,7 +1725,10 @@
       "awakener-0032",
       "awakener-0036",
       "awakener-0053",
-      "awakener-0055"
+      "awakener-0055",
+      "awakener-0063",
+      "awakener-0060",
+      "awakener-0008"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1662,7 +1740,9 @@
     "keySkillSlots": [],
     "keyTalents": [],
     "recommendedPosses": [
-      "posse-0005"
+      "posse-0005",
+      "posse-0014",
+      "posse-0012"
     ],
     "isDivineRealm": false,
     "tier": "B",
@@ -1695,7 +1775,8 @@
       "awakener-0048",
       "awakener-0028",
       "awakener-0009",
-      "awakener-0035"
+      "awakener-0035",
+      "awakener-0063"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -1766,7 +1847,8 @@
     "recommendedPosses": [
       "posse-0004",
       "posse-0025",
-      "posse-0022"
+      "posse-0022",
+      "posse-0029"
     ],
     "isDivineRealm": false,
     "tier": "A",
@@ -1813,7 +1895,10 @@
     ],
     "contentNotes": {
       "dtide": "Premium non-repeatable support \u2014 assign deliberately across waves"
-    }
+    },
+    "covenantClaims": [
+      "covenant-0013"
+    ]
   },
   "awakener-0049": {
     "id": "awakener-0049",
@@ -1938,7 +2023,8 @@
       "awakener-0053",
       "awakener-0057",
       "awakener-0006",
-      "awakener-0039"
+      "awakener-0039",
+      "awakener-0058"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -2067,7 +2153,9 @@
       "awakener-0006",
       "awakener-0032",
       "awakener-0018",
-      "awakener-0035"
+      "awakener-0035",
+      "awakener-0060",
+      "awakener-0057"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -2180,7 +2268,9 @@
       "awakener-0033",
       "awakener-0044",
       "awakener-0058",
-      "awakener-0005"
+      "awakener-0005",
+      "awakener-0055",
+      "awakener-0059"
     ],
     "conflictsWith": [
       "awakener-0019",
@@ -2195,7 +2285,8 @@
       "madness_omen"
     ],
     "recommendedPosses": [
-      "posse-0001"
+      "posse-0001",
+      "posse-0016"
     ],
     "isDivineRealm": true,
     "tier": "S",
@@ -2238,7 +2329,10 @@
       "awakener-0009",
       "awakener-0055",
       "awakener-0032",
-      "awakener-0022"
+      "awakener-0022",
+      "awakener-0007",
+      "awakener-0052",
+      "awakener-0006"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -2255,7 +2349,8 @@
       "madness_omen"
     ],
     "recommendedPosses": [
-      "posse-0052"
+      "posse-0052",
+      "posse-0001"
     ],
     "isDivineRealm": false,
     "tier": "A",
@@ -2292,7 +2387,10 @@
       "awakener-0016",
       "awakener-0058",
       "awakener-0020",
-      "awakener-0001"
+      "awakener-0001",
+      "awakener-0057",
+      "awakener-0042",
+      "awakener-0007"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",
@@ -2390,7 +2488,8 @@
       "awakener-0027",
       "awakener-0054",
       "awakener-0058",
-      "awakener-0061"
+      "awakener-0061",
+      "awakener-0029"
     ],
     "conflictsWith": [],
     "viabilityFloor": "E0",

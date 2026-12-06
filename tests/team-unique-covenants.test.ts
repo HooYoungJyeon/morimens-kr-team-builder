@@ -61,6 +61,9 @@ describe('Team Unique covenants', () => {
   })
 
   it('gives a contested Life Drain to Thais over Aigis on a built team', () => {
+    // Both are A supports since the 2026-12-04 re-tier, so this rests on
+    // Thais's explicit Life Drain claim, not on rank.
+    expect(awk[idByName('Thais')].annotation?.covenantClaims).toContain(LIFE_DRAIN)
     const roster = withTwoCopies(fullRoster(), LIFE_DRAIN)
     const ids = ['Mouchette', 'Helot', 'Aigis', 'Thais'].map(idByName)
     const team = buildTeamRecommendation(buildCandidateTeam(ids, awk, roster), 1, roster, awk)
@@ -69,6 +72,19 @@ describe('Team Unique covenants', () => {
     expect(covOf('Thais').covenantId).toBe(LIFE_DRAIN)
     expect(covOf('Aigis').covenantId).not.toBe(LIFE_DRAIN)
     expect(covOf('Aigis').teamUniqueFallback).toMatch(/already worn by Thais/)
+  })
+
+  it('always gives April Tribute to a DPS before anyone else who lists it', () => {
+    const APRIL = 'covenant-0014'
+    expect(awk[idByName('Mouchette')]).toBeDefined()
+    const roster = withTwoCopies(fullRoster(), APRIL)
+    // Mouchette is the main DPS, GLotan's carry build also leads with April Tribute.
+    const ids = ['Lotan: Cetarchon', 'Mouchette', 'Aigis', 'Thais'].map(idByName)
+    const team = buildTeamRecommendation(buildCandidateTeam(ids, awk, roster), 1, roster, awk)
+    const wearers = team.composition
+      .filter((c) => c.covenantRecommendation.covenantId === APRIL)
+      .map((c) => awk[c.awakenerId].name)
+    expect(wearers).toEqual(['Mouchette'])
   })
 
   it('never puts the same Team Unique set on two members of a built team', () => {

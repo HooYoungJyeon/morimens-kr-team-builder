@@ -1311,9 +1311,43 @@ or the next set in their list if no copy of it is free.
 
 ### Same day — who keeps a contested Team Unique set
 
-Felix: Thais's best set is Life Drain. Covenants are now claimed in their own
-order: carries first (main_dps, then sub_dps), then the remaining teammates
-by newbie support rank (S > A > B+ > B > C+ > C), with the old gear order as
-the final tie-break. On Mouchette / Helot / Aigis / Thais, Thais (S) keeps Life
+Felix: Thais's best set is Life Drain, and April Tribute should always go to a
+DPS before any other unit that lists it. Covenants are now claimed in their own
+order: primary main_dps, then primary sub_dps, then any unit with a DPS role
+further down its list, then everyone else by newbie support rank
+(S > A > B+ > B > C+ > C), with the old gear order as the final tie-break. On Mouchette / Helot / Aigis / Thais, Thais (S) keeps Life
 Drain and Aigis (A) falls back to Deus Ex Machina, or her next free set.
 Wheel gearing order is unchanged.
+
+## 2026-12-06 — Handbook Dec 4 update (re-tier, Thais/Ryker/Clementine/Corposant)
+
+Read from mythaglibrary/website @ c3a5b4b.
+
+**Newbie tier list reworked.** DPS tiers are now S / A / B / C (no B+); the
+support list keeps S / A / B / C+ / C. 33 rank changes applied, including:
+Castor, Daffodil, Doresain, Tawil, GMurphy, Xu, Arachne, Pontos, Caraboo, Lily,
+Salvador and "24" up to A DPS; Gtulu S DPS; Goliath, Pandia and Sanga up to B;
+Agrippa and Miryam down to C; Corposant down to B. Support: Vivian and Gtulu up
+to S, Thais and Horla down to A, Wanda up to B. Endgame: Clementine DPS A → B,
+Mouchette DPS up to A, Jenkin up to B, Pandia added at C (AA), Vivian support
+S (E3), Gtulu support S (OE) and DPS B (OE), GHelot DPS floor E3 → OE.
+GMurphy is still missing from the newbie support list while her guide says A;
+A held.
+
+**Thais keeps Life Drain by explicit claim.** The re-tier made Thais and Aigis
+both A supports, which would have returned Life Drain to whoever is geared first.
+Felix's call that Thais's best set is Life Drain is now stored as
+`covenantClaims: ["covenant-0013"]` on Thais. A claim puts a unit ahead of a
+non-DPS teammate who wants the same set; damage dealers still claim first.
+
+**Guide additions.** 187 teammate and posse additions across 45 guides (both
+copies), including the 4 Dec teammate pass. The guides' "anyone" placeholder was
+skipped, and their `the-gated-answer` slug maps to posse-0029 for Tawil and
+GRamona. Hameln gains OE as a breakpoint. The handbook covenant-pair pass was
+re-run: 6 variants changed, Corposant's support build now leads with Dream of
+Medicine, and Returnal Line enters Faros, Miryam and Tulu support lists.
+
+**Not applied:** Corposant's stopping points are now E3/OE/AA (the annotation
+also has E2 and an E2 floor). Ryker's guide roles no longer include DPS while
+his annotation still leads with sub_dps, which makes him claim covenants as a
+damage dealer.

@@ -77,7 +77,7 @@ describe('tier list data', () => {
 
     // Castor — the case that prompted the split.
     const castor = tiers[awakenerIdByName('Castor')]
-    expect(castor.dpsRank).toBe('B+')
+    expect(castor.dpsRank).toBe('A')
     expect(castor.supportRank).toBe('A')
   })
 
@@ -104,7 +104,7 @@ describe('tier list data', () => {
 describe('rank integration', () => {
   it('merges both grades onto the annotation', () => {
     const castor = awakeners[awakenerIdByName('Castor')]
-    expect(castor.annotation?.dpsRank).toBe('B+')
+    expect(castor.annotation?.dpsRank).toBe('A')
     expect(castor.annotation?.supportRank).toBe('A')
   })
 
@@ -171,10 +171,10 @@ describe('endgame tier lists', () => {
     const graded = Object.values(tiers).filter(
       (t) => t.endgameDpsRank || t.endgameSupportRank
     )
-    // 54 as of 2026-12-01: Tulu: Godking joined. 53 on 2026-11-30, when Karen and Vivian joined.
+    // 55 as of 2026-12-06: Pandia joined. 54 on 2026-12-01 (Tulu: Godking), 53 on 2026-11-30 (Karen, Vivian).
     // Hameln, Salvador and Pontos picked up endgame DPS grades on top of
     // support grades they already had, so they do not move the count.
-    expect(graded.length).toBe(54)
+    expect(graded.length).toBe(55)
 
     const caecus = tiers[awakenerIdByName('Caecus')]
     expect(caecus.supportRank).toBe('B')
@@ -183,10 +183,11 @@ describe('endgame tier lists', () => {
   })
 
   it('disagrees with the newbie lists rather than mirroring them', () => {
-    // Clementine is a newbie's worst carry and an endgame Madness carry.
+    // Clementine is a newbie's worst carry but still a B endgame carry (lowered
+    // from A on 2026-12-04).
     const clem = tiers[awakenerIdByName('Clementine')]
     expect(clem.dpsRank).toBe('C')
-    expect(clem.endgameDpsRank).toBe('A')
+    expect(clem.endgameDpsRank).toBe('B')
 
     // Helot: Catena runs the other way: a newbie A carry, and at endgame a
     // C-tier niche support.
