@@ -54,7 +54,15 @@ export default function Home() {
       <footer className="mx-auto max-w-[1400px] px-6 pb-10 pt-4 text-center text-xs leading-relaxed text-[var(--text-dim)]">
         <div className="gold-rule mx-auto mb-4 h-px w-40" />
         Unofficial fan project, not affiliated with Qookka Games. Character art and
-        in-game assets are © Qookka Games. Game data via SKeyDB.
+        in-game assets are © Qookka Games.
+        <div className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-1">
+          <a href="https://skeydb.com" target="_blank" rel="noreferrer" className="underline hover:text-[var(--gold-bright)]">
+            SKeyDB
+          </a>
+          <a href="https://mythag.net/handbook/" target="_blank" rel="noreferrer" className="underline hover:text-[var(--gold-bright)]">
+            New Player Handbook
+          </a>
+        </div>
       </footer>
     </>
   );

@@ -1351,3 +1351,9 @@ Medicine, and Returnal Line enters Faros, Miryam and Tulu support lists.
 also has E2 and an E2 floor). Ryker's guide roles no longer include DPS while
 his annotation still leads with sub_dps, which makes him claim covenants as a
 damage dealer.
+
+## 2026-12-06 — SKeyDB collection import + site links
+- Roster tab → Backup: "Import from SKeyDB" reads the JSON from skeydb.com/collection → Save to File (envelope version 2). PNG export not used: it carries no IDs or dupe counts, so it would need image recognition.
+- Mapping: present key = owned; dupes 0–15 → total copies dupes+1 (E0..AA..+12). Wheels: star = min(d,3), stack = d−3. Posses: unlocked. awakenerLevels → characterLevel.
+- File is authoritative for ownership (unlisted items become unowned, starters stay owned). Skill/talent levels, covenants, keeper level untouched. IDs we don't know yet are skipped and counted in the confirm dialog.
+- Footer links to SKeyDB and the New Player Handbook (user request; the no-sources rule covers meta/pull text, not the footer).

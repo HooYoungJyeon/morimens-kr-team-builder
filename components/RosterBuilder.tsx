@@ -27,6 +27,7 @@ import Hint from "./Hint";
 import CurrencyInventory from "./CurrencyInventory";
 import type { AcquisitionItem } from "@/lib/acquisition";
 import QuickStart from "./QuickStart";
+import { parseSkeydbCollection, applySkeydbCollection } from "@/lib/skeydb-import";
 
 const ROLE_LABEL: Record<string, string> = {
   main_dps: "Main DPS",
@@ -508,6 +509,47 @@ export default function RosterBuilder({ catalog }: { catalog: Catalog }) {
 
   // --- Inventory backup (export / import) -----------------------------------
   const fileInputRef = useRef<HTMLInputElement>(null);
+  const skeydbInputRef = useRef<HTMLInputElement>(null);
+
+  // SKeyDB's Collection page ("Save to File") downloads owned awakeners, wheels
+  // and posses with their dupe levels. Reading it fills ownership in one go;
+  // skill/talent levels, covenants and keeper level are left untouched.
+  function handleSkeydbFile(e: React.ChangeEvent<HTMLInputElement>) {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed = parseSkeydbCollection(String(reader.result));
+        if (!parsed.ok) {
+          alert(
+            parsed.error === "unsupported_version"
+              ? "That SKeyDB file is from an older version. Open your Collection on SKeyDB and use Save to File again."
+              : "That doesn't look like a SKeyDB collection file. On skeydb.com/collection, use Save to File and pick that file here."
+          );
+          return;
+        }
+        const { roster: next, summary } = applySkeydbCollection(roster, parsed.collection, {
+          awakenerIds: catalog.awakeners.map((a) => a.id),
+          wheelIds: catalog.wheels.map((w) => w.id),
+          posseIds: catalog.posses.map((p) => p.id),
+        });
+        const skipped = summary.unknownIds.length
+          ? `\n\n${summary.unknownIds.length} item(s) aren't in this app yet and will be skipped.`
+          : "";
+        if (
+          !confirm(
+            `Import from SKeyDB?\n\nOwned: ${summary.awakeners} awakeners, ${summary.wheels} wheels, ${summary.posses} posses.\n\nOwnership, dupes and character levels will match the file. Skill and talent levels, covenants and keeper level stay as they are.${skipped}`
+          )
+        )
+          return;
+        importRoster(next);
+      } finally {
+        e.target.value = "";
+      }
+    };
+    reader.readAsText(file);
+  }
 
   function exportRoster() {
     const blob = new Blob([JSON.stringify(roster, null, 2)], {
@@ -1254,13 +1296,31 @@ export default function RosterBuilder({ catalog }: { catalog: Catalog }) {
             onChange={handleImportFile}
             className="hidden"
           />
+          <button
+            onClick={() => skeydbInputRef.current?.click()}
+            className="rounded-md border border-[var(--border)] px-3 py-1.5 text-xs font-semibold text-[var(--text-muted)] transition hover:border-[var(--gold)] hover:text-[var(--gold-bright)]"
+          >
+            Import from SKeyDB
+          </button>
+          <input
+            ref={skeydbInputRef}
+            type="file"
+            accept="application/json,.json"
+            onChange={handleSkeydbFile}
+            className="hidden"
+          />
           <span className="flex items-center gap-1.5 text-[11px] text-[var(--text-dim)]">
             Your inventory saves automatically in this browser. Export a file to
             back it up or move it to another device.
             <Hint label="Can I import from the game?">
               Not from Morimens itself — the game has no public API, so no tool can read
-              your account. You tick off what you own on this tab once, and it stays saved
-              in this browser. <strong>Import inventory</strong> only reads a file that
+              your account. If you already track your collection on{" "}
+              <a href="https://skeydb.com/collection" target="_blank" rel="noreferrer" className="underline">
+                SKeyDB
+              </a>
+              , use <strong>Save to File</strong> there and pick that file with{" "}
+              <strong>Import from SKeyDB</strong> to fill in your owned awakeners, wheels,
+              posses and dupes at once. <strong>Import inventory</strong> reads a file that
               this app exported, which is how you move your collection to another device.
             </Hint>
           </span>

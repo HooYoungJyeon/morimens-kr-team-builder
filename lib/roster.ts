@@ -28,7 +28,7 @@ const DEFAULT_SKILL_LEVELS: Record<SkillSlot, number> = {
   OverExalt: 1,
 }
 
-const DEFAULT_AWAKENER_ENTRY: AwakenerEntry = {
+export const DEFAULT_AWAKENER_ENTRY: AwakenerEntry = {
   owned: false,
   enlightenSlot: 'E0',
   enlightenCopies: 0,
