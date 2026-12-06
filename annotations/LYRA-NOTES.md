@@ -1357,3 +1357,8 @@ damage dealer.
 - Mapping: present key = owned; dupes 0–15 → total copies dupes+1 (E0..AA..+12). Wheels: star = min(d,3), stack = d−3. Posses: unlocked. awakenerLevels → characterLevel.
 - File is authoritative for ownership (unlisted items become unowned, starters stay owned). Skill/talent levels, covenants, keeper level untouched. IDs we don't know yet are skipped and counted in the confirm dialog.
 - Footer links to SKeyDB and the New Player Handbook (user request; the no-sources rule covers meta/pull text, not the footer).
+
+## 2026-12-06 — Handbook and SKeyDB links in the detail modal
+- Detail modal header: "Handbook guide ↗" (awakeners only) and "View on SKeyDB ↗" (awakeners, wheels, posses, covenants).
+- SKeyDB URL = skeydb.com + the entity's own route.canonicalPath from db/*.json, so it's exact.
+- Handbook URL = mythag.net/handbook/awakeners/<slug>/, slug = lowercase name, variants "g"+base. HANDBOOK_GUIDE_SLUGS in lib/external-links.ts lists existing guides (all 63 today). New awakener with no guide → no button; tests/external-links.test.ts fails until the slug is added or removed, as a reminder.

@@ -1,5 +1,6 @@
 "use client";
 
+import type { ExternalLinks } from "@/lib/external-links";
 import { useEffect, useState, type ChangeEvent, type MouseEvent, type ReactNode } from "react";
 import { useRosterStore } from "@/lib/store";
 import { covenantCopies, canBindCovenants, COVENANT_BINDING_LEVEL, rankCopiesFor } from "@/lib/roster";
@@ -153,7 +154,7 @@ interface PosseDetail {
   descriptionTemplate: string;
   descriptionArgs: Record<string, DescriptionArg>;
 }
-type Detail = AwakenerDetail | WheelDetail | CovenantDetail | PosseDetail;
+type Detail = (AwakenerDetail | WheelDetail | CovenantDetail | PosseDetail) & { links?: ExternalLinks };
 
 /* ---- UI atoms ------------------------------------------------------------ */
 
@@ -791,6 +792,30 @@ export default function DetailModal({
                   </span>
                 ))}
             </div>
+            {(detail?.links?.handbook || detail?.links?.skeydb) && (
+              <div className="mt-2 flex flex-wrap gap-1.5">
+                {detail.links.handbook && (
+                  <a
+                    href={detail.links.handbook}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="rounded-md border border-[var(--gold)]/50 px-2 py-0.5 text-[12px] font-semibold text-[var(--gold-bright)] transition hover:bg-[var(--gold)]/10"
+                  >
+                    Handbook guide ↗
+                  </a>
+                )}
+                {detail.links.skeydb && (
+                  <a
+                    href={detail.links.skeydb}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="rounded-md border border-[var(--border)] px-2 py-0.5 text-[12px] font-semibold text-[var(--text-muted)] transition hover:border-[var(--gold)] hover:text-[var(--gold-bright)]"
+                  >
+                    View on SKeyDB ↗
+                  </a>
+                )}
+              </div>
+            )}
           </div>
           <button
             onClick={onClose}

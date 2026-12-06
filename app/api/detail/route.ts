@@ -16,6 +16,7 @@ import {
 } from "@/lib/db";
 import { bisTierRank } from "@/lib/bis-client";
 import { publicNote } from "@/lib/public-text";
+import { externalLinks } from "@/lib/external-links";
 import { resolveSubstatPriority } from "@/lib/substats";
 import type { EnrichedAwakener } from "@/lib/types";
 import { RECORD_SLOT_TO_ROSTER } from "@/lib/enlighten";
@@ -165,6 +166,7 @@ export async function GET(req: Request) {
         kind,
         id: a.id,
         name: a.name,
+        links: externalLinks("awakener", a),
         realm: a.realm,
         type: a.type,
         faction: a.faction,
@@ -214,6 +216,7 @@ export async function GET(req: Request) {
         kind,
         id: w.id,
         name: w.name,
+        links: externalLinks("wheel", w),
         rarity: w.rarity,
         realm: w.realm,
         mainstatKey: w.mainstatKey,
@@ -239,6 +242,7 @@ export async function GET(req: Request) {
         kind,
         id: c.id,
         name: c.name,
+        links: externalLinks("covenant", c),
         acquisitionSource: c.acquisitionSource ?? null,
         lore: c.lore ?? null,
         setEffects: (c.setEffects ?? []).map((e) => ({
@@ -263,6 +267,7 @@ export async function GET(req: Request) {
         kind,
         id: p.id,
         name: p.name,
+        links: externalLinks("posse", p),
         realm: p.realm,
         acquisitionSource: p.acquisitionSource ?? null,
         lore: p.lore ?? null,
