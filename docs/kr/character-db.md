@@ -17,7 +17,12 @@
 - 기존 ID(`awakener-0001` 등)는 그대로 유지해요. 저장된 보유 기록과 주석이 그대로 붙어 있어요.
 - Info.kr에 새로 생긴 캐릭터·명륜·계약은 `ikr-` ID로 자동 추가되고, 이미지는 Info.kr 이미지를 받아요.
 - 새 캐릭터는 Info.kr 추천 세팅을 바로 빌드로 써요. 기존 캐릭터는 아직 SKeyDB 빌드를 쓰고, Info.kr 세팅으로 바꾸는 건 추천 결과를 비교한 뒤 따로 진행해요.
+- 아무도 역할 주석을 달지 않은 새 캐릭터는 클래스와 Info.kr 태그(`party_builder_rules`)로 역할을 자동 추정해요(`annotation.estimated: true`). 기존 63명으로 시험하면 추정한 역할의 78%가 실제 주석에 들어 있고, 첫 번째 역할은 63명 중 31명이 일치해요. `annotations/awakeners.json`에 직접 쓴 주석이 생기면 그걸 써요.
 - `db/build-report.json`에 새 항목과, Info.kr과 기존 값이 다른 곳(현재 6건)이 기록돼요.
+
+## 자동 갱신
+
+`.github/workflows/sync-character-db.yml`이 매일 05:00(KST)에 DB를 다시 만들어요. 바뀐 게 있으면 전체 테스트를 돌리고, 통과할 때만 커밋해요. 커밋되면 Vercel이 다시 배포해요. 실패하면 GitHub가 저장소 주인에게 메일을 보내고 아무것도 바뀌지 않아요.
 
 ## 명령
 

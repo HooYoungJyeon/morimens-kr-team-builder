@@ -244,6 +244,8 @@ export interface AwakenerAnnotation {
    */
   realmRewrite?: RealmRewrite
   notes: string
+  /** Guessed by scripts/build-db.mjs from Info.kr tags; not reviewed yet. */
+  estimated?: boolean
   contentNotes?: {
     arc1?: string
     arc2?: string

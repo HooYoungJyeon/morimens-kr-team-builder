@@ -53,6 +53,22 @@ const COMMAND_SLOTS = ['Strike', 'Defense', 'Skill1', 'Skill2']
 const SPECIAL_SLOTS = { '영지 각성': 'Rouse', '광기 폭발': 'Exalt' }
 const ENLIGHTEN_SLOTS = ['E1', 'E2', 'E3', 'OverExalt', 'AbsoluteAxiom']
 const TALENT_FAMILY = { '광기의 징조': 'madness_omen', '영혼 단련': 'soulforge_aptitude', '영혼 적성': 'soulforge_aptitude' }
+// Info.kr party-builder tags → engine team roles, for characters nobody has
+// annotated yet. Class gives the first role.
+const TAG_ROLES = {
+  '허약/약화': 'weak_applier',
+  취약: 'vuln_applier',
+  광기부여: 'aliemus_battery',
+  드로우: 'card_cycler',
+  힐: 'healer',
+  '영구 힘 추가': 'str_support',
+  '배아 추가': 'embryo_gen',
+  '죽음 저항 추가': 'death_resist',
+  중독: 'poison_stacker',
+  부식: 'corrosion_applier',
+  희생: 'sacrifice_engine',
+}
+const CLASS_ROLE = { ASSAULT: 'main_dps', WARDEN: 'shielder' }
 // Level stats follow stat(level) = ceil((20 + level) * growth); see lib/stats.ts.
 const PRIMARY_SCALING_BASE = 20
 const SUBSTAT_KEYS = {
@@ -88,16 +104,17 @@ const readJson = (file, fallback) => {
 export async function loadInputs() {
   // Only the main wheel list: Info.kr's extra "legacy" wheels exist to decode
   // old clear records and are not equipment a player can pick.
-  const [manifest, effects, growth, wheelList, covenantList, settings] = await Promise.all([
+  const [manifest, effects, growth, wheelList, covenantList, settings, rules] = await Promise.all([
     infoKr('data/character_manifest.json'),
     infoKr('data/character_effects.json'),
     infoKr('data/character_growth.json'),
     infoKr('data/wheel_list.json'),
     infoKr('data/covenant_list.json'),
     infoKr('data/character_settings.json'),
+    infoKr('data/party_builder_rules.json'),
   ])
   return {
-    infoKr: { manifest, effects, growth: growth.characters ?? growth, wheels: wheelList, covenants: covenantList, settings },
+    infoKr: { manifest, effects, growth: growth.characters ?? growth, wheels: wheelList, covenants: covenantList, settings, rules },
     legacy: {
       awakeners: readJson(path.join(DB, 'legacy', 'awakeners.json')),
       wheels: readJson(path.join(DB, 'legacy', 'wheels.json')),
@@ -218,7 +235,39 @@ export function buildFromSettings(awakenerId, settingsList, wheelId, covenantId)
   return { awakenerId, primaryBuildId: builds[0].id, builds }
 }
 
+/**
+ * A first-guess annotation from Info.kr's tags and the character's class, so
+ * a new character takes part in team generation before anyone reviews it.
+ * Marked `estimated`; a real entry in annotations/awakeners.json replaces it.
+ */
+export function estimateAnnotation(id, type, tags) {
+  const roles = [CLASS_ROLE[type], ...tags.map((t) => TAG_ROLES[t])].filter(Boolean)
+  const teamRoles = [...new Set(roles)]
+  return {
+    id,
+    teamRoles: teamRoles.length ? teamRoles : ['sub_dps'],
+    synergyTags: [],
+    requires: [],
+    synergizesWith: [],
+    conflictsWith: [],
+    viabilityFloor: 'E0',
+    enlightenBreakpoints: [],
+    keySkillSlots: [],
+    keyTalents: ['madness_omen'],
+    recommendedPosses: [],
+    isDivineRealm: false,
+    tier: 'B',
+    notes: 'Info.kr 태그와 클래스로 자동 추정한 역할이에요. 아직 검토 전이에요.',
+    estimated: true,
+  }
+}
+
 export function buildDb({ infoKr: src, legacy, idMap, annotations }) {
+  // Info.kr tag → character IDs, inverted to character → tags.
+  const tagsOf = {}
+  for (const [tag, ids] of Object.entries(src.rules?.character_tags ?? {})) {
+    for (const cid of ids) (tagsOf[cid] ??= []).push(tag)
+  }
   const report = { newAwakeners: [], newWheels: [], newCovenants: [], diffs: [], infoKrGaps: [], pendingAnnotation: [] }
   const diff = (kind, id, field, legacyValue, infoKrValue) => {
     if (JSON.stringify(legacyValue) !== JSON.stringify(infoKrValue)) report.diffs.push({ kind, id, field, legacy: legacyValue, infoKr: infoKrValue })
@@ -301,7 +350,10 @@ export function buildDb({ infoKr: src, legacy, idMap, annotations }) {
     // (upstream edits it in place); annotations/awakeners.json covers new ones.
     rec.annotation = old?.annotation ?? annotations[id] ?? null
     rec.annotationPending = !rec.annotation
-    if (!rec.annotation) report.pendingAnnotation.push({ id, name: c.name })
+    if (!rec.annotation) {
+      report.pendingAnnotation.push({ id, name: c.name })
+      rec.annotation = estimateAnnotation(id, type, tagsOf[c.id] ?? [])
+    }
     awakeners[id] = rec
   }
 

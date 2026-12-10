@@ -56,6 +56,7 @@ function input() {
         { english_name: 'wheel_free_ssr', korean_name: '누구나 명륜', grade: 'SSR', main_stat: '피해 증폭 12%', description: '효과', owner_character_ids: [] },
       ],
       covenants: [{ english_name: someCov.infoKrId, korean_name: '기존 계약', set_effect_3: '3세트', set_effect_6: '6세트', tags: [] }],
+      rules: { character_tags: { 힐: ['newbie'], '영구 힘 추가': ['newbie'] } },
       settings: {
         newbie: [
           {
@@ -107,6 +108,9 @@ describe('Info.kr character DB builder', () => {
     expect(n.statScaling).toEqual({ CON: 1.65, ATK: 2.1, DEF: 0.95 })
     expect(n.baseStatsLv1).toEqual({ CON: 35, ATK: 45, DEF: 20 })
     expect(n.annotationPending).toBe(true)
+    // Nobody annotated it yet: roles are guessed from Info.kr tags, and marked so.
+    expect(n.annotation.estimated).toBe(true)
+    expect(n.annotation.teamRoles).toEqual(['healer', 'str_support'])
     expect(report.newAwakeners).toEqual([{ id: 'ikr-newbie', name: '새내기' }])
     expect(report.pendingAnnotation.map((p: { id: string }) => p.id)).toContain('ikr-newbie')
 
