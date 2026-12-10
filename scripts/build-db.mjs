@@ -1,10 +1,17 @@
 #!/usr/bin/env node
 /**
- * Build the team builder's character DB from Morimens.Info.kr.
+ * Convert Morimens.Info.kr's public data into the team builder's DB format.
  *
  *   db/awakeners.json   db/wheels.json   db/covenants.json   db/build-report.json
  *
- * Info.kr (Korean, CC BY-NC-SA 4.0) is the source of truth for which
+ * Contains Morimens community data and content written by Morimens.Info.kr
+ * contributors: https://github.com/Morimenz-kr/Morimens.Info.kr
+ * That data is CC BY-NC-SA 4.0, so the files this script writes are shared
+ * under the same license (see DATA-LICENSE.md). Non-commercial use only; not
+ * endorsed by Morimens.Info.kr. This script reads the data; it contains no
+ * Info.kr code.
+ *
+ * Info.kr is the source of truth for which
  * characters, wheels and covenants exist and for their core facts: realm,
  * class, rarity, level stats, wheel owner and main stat, Korean names and
  * effect text. A character Info.kr adds shows up here with no code change.

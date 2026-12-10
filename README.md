@@ -1,6 +1,8 @@
 # Morimens Team Builder
 
-> **한국어판 (fork)** — 이 저장소는 [flinlabs/morimens-team-builder](https://github.com/flinlabs/morimens-team-builder)(MIT)를 기반으로 한 비상업 한국어판입니다. 한국어 이름은 [Morimens.Info.kr](https://github.com/Morimenz-kr/Morimens.Info.kr)의 데이터(CC BY-NC-SA 4.0)에서 가져옵니다.
+> **한국어판 (fork)** — 이 저장소는 [flinlabs/morimens-team-builder](https://github.com/flinlabs/morimens-team-builder)(MIT)를 기반으로 한 비공식·비영리 한국어판입니다.
+>
+> **Morimens.Info.kr 기여자가 작성한 《망각전야》 커뮤니티 데이터·콘텐츠를 포함합니다: https://github.com/Morimenz-kr/Morimens.Info.kr** 한국어 이름과 효과 문구, 스탯, 추천 세팅, 융재금구 클리어 기록은 Morimens.Info.kr의 공개 데이터(CC BY-NC-SA 4.0)를 출처를 밝혀 사용하며, 이 자료를 담은 파일은 같은 CC BY-NC-SA 4.0으로 공유합니다. 이 프로젝트는 Morimens.Info.kr의 보증이나 후원을 받지 않았습니다. 자세한 출처와 라이선스: [`DATA-LICENSE.md`](DATA-LICENSE.md)
 >
 > - 한국어 이름 표 만들기: `npm run sync:kr` (`db/kr-names.json` 생성, 누락 확인은 `npm run sync:kr:check`)
 > - 실전 클리어 통계 갱신: `npm run sync:usage` (`db/usage-stats.json` 생성, Info.kr 융재금구 클리어 요약 사용)
@@ -127,6 +129,7 @@ annotations/             # hand-curated per-awakener roles, tiers, pairings, not
 
 ## Credits & data sources
 
+- **Korean data:** [Morimens.Info.kr](https://github.com/Morimenz-kr/Morimens.Info.kr) contributors (CC BY-NC-SA 4.0) for Korean names and effect text, level stats, wheel owners and main stats, recommended settings, and D-Tide clear records. Files built from it are shared under the same license; see [`DATA-LICENSE.md`](DATA-LICENSE.md). Not endorsed by Morimens.Info.kr.
 - **Game data:** [SKeyDB](https://github.com/dansa/SKeyDB) by dansa for Awakener, Wheel, Covenant, Posse records and the gameplay-math metadata.
 - **Best-in-slot tables & guides:** the **Mythag University / Mythag Compendium** community resources.
 - **Art:** © Qookka Games. Portraits and icons are fetched at build time for personal, non-commercial fan use; they are gitignored and not redistributed with this project.

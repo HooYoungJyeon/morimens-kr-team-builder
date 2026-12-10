@@ -1,6 +1,9 @@
 # 캐릭터 DB (Info.kr 기반)
 
-덱 추천이 쓰는 `db/awakeners.json`, `db/wheels.json`, `db/covenants.json`은 `scripts/build-db.mjs`가 Morimens.Info.kr 자료로 만들어요 (`npm run sync:db`).
+덱 추천이 쓰는 `db/awakeners.json`, `db/wheels.json`, `db/covenants.json`은 `scripts/build-db.mjs`가 Morimens.Info.kr의 공개 데이터를 이 앱의 형식으로 변환해 만들어요 (`npm run sync:db`).
+
+> **출처:** Morimens.Info.kr 기여자가 작성한 《망각전야》 커뮤니티 데이터·콘텐츠를 포함합니다: https://github.com/Morimenz-kr/Morimens.Info.kr
+> 원본 라이선스는 CC BY-NC-SA 4.0이고, 변환한 파일도 같은 라이선스로 공유해요. 비상업으로만 쓰고, Morimens.Info.kr의 보증을 받은 프로젝트가 아니에요. 자세한 내용은 [`DATA-LICENSE.md`](../../DATA-LICENSE.md).
 
 ## 어디서 무엇을 가져오나
 
