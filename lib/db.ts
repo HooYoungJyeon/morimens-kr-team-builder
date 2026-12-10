@@ -25,6 +25,35 @@ function readDB<T>(filename: string): T {
 }
 
 // ---------------------------------------------------------------------------
+// Korean display names. APP_LOCALE=ko swaps `name` for the Korean name from
+// db/kr-names.json (built by scripts/build-kr-names.mjs from Morimens.Info.kr,
+// CC BY-NC-SA 4.0) and keeps the English one in `nameEn`. Default stays English
+// so ids, tests and English-keyed annotations are unaffected.
+// ---------------------------------------------------------------------------
+
+type KrGroup = 'awakeners' | 'wheels' | 'covenants'
+type KrNames = Record<KrGroup, Record<string, { ko: string }>>
+
+export function isKoreanLocale(): boolean {
+  return (process.env.APP_LOCALE ?? 'en').toLowerCase().startsWith('ko')
+}
+
+function localizeNames<T extends { name: string; nameEn?: string }>(
+  records: Record<string, T>,
+  group: KrGroup
+): Record<string, T> {
+  if (!isKoreanLocale()) return records
+  const kr = readDB<KrNames>('kr-names.json')[group]
+  for (const [id, rec] of Object.entries(records)) {
+    const ko = kr[id]?.ko
+    if (!ko) continue
+    rec.nameEn = rec.name
+    rec.name = ko
+  }
+  return records
+}
+
+// ---------------------------------------------------------------------------
 // Getters — called server-side only (API routes, server components)
 // ---------------------------------------------------------------------------
 
@@ -47,15 +76,22 @@ export function getAwakeners(): Record<string, EnrichedAwakener> {
     awakener.annotation.endgameDpsFloor = t.endgameDpsFloor as never
     awakener.annotation.endgameSupportFloor = t.endgameSupportFloor as never
   }
-  return all
+  return localizeNames(all, 'awakeners')
 }
 
 export function getWheels(): Record<string, EnrichedWheel> {
-  return readDB<Record<string, EnrichedWheel>>('wheels.json')
+  const all = localizeNames(readDB<Record<string, EnrichedWheel>>('wheels.json'), 'wheels')
+  if (isKoreanLocale()) {
+    const kr = readDB<KrNames>('kr-names.json').awakeners
+    for (const w of Object.values(all)) {
+      if (w.ownerAwakenerId && kr[w.ownerAwakenerId]) w.ownerAwakenerName = kr[w.ownerAwakenerId].ko
+    }
+  }
+  return all
 }
 
 export function getCovenants(): Record<string, EnrichedCovenant> {
-  return readDB<Record<string, EnrichedCovenant>>('covenants.json')
+  return localizeNames(readDB<Record<string, EnrichedCovenant>>('covenants.json'), 'covenants')
 }
 
 /**

@@ -1,5 +1,12 @@
 # Morimens Team Builder
 
+> **한국어판 (fork)** — 이 저장소는 [flinlabs/morimens-team-builder](https://github.com/flinlabs/morimens-team-builder)(MIT)를 기반으로 한 비상업 한국어판입니다. 한국어 이름은 [Morimens.Info.kr](https://github.com/Morimenz-kr/Morimens.Info.kr)의 데이터(CC BY-NC-SA 4.0)에서 가져옵니다.
+>
+> - 한국어 이름 표 만들기: `npm run sync:kr` (`db/kr-names.json` 생성, 누락 확인은 `npm run sync:kr:check`)
+> - 한국어로 실행: `APP_LOCALE=ko npm run dev`
+> - 점수 로직 정리: [`docs/kr/scoring-notes.md`](docs/kr/scoring-notes.md)
+
+
 An unofficial, fan-made team builder for [**Morimens**](https://morimens.qookkagames.com/), the gacha deck-building RPG. You record what you own (Awakeners, Wheels of Destiny, Covenants, Posses, your Keeper level) and the app builds optimized, fully-geared teams from your roster, then lets you fine-tune them on an in-game-style lineup board.
 
 It is not affiliated with or endorsed by Qookka Games. Game data and art belong to their respective owners (see [Credits](#credits--data-sources)).

@@ -258,6 +258,8 @@ export interface AwakenerAnnotation {
 export interface EnrichedAwakener {
   id: string
   name: string
+  /** Original English name, kept when APP_LOCALE=ko swaps `name` to Korean. */
+  nameEn?: string
   realm: Realm
   type: AwakenerType
   faction: string
@@ -301,6 +303,8 @@ export interface EnrichedAwakener {
 export interface EnrichedWheel {
   id: string
   name: string
+  /** Original English name, kept when APP_LOCALE=ko swaps `name` to Korean. */
+  nameEn?: string
   rarity: Rarity
   realm: string
   mainstatKey: string
@@ -331,6 +335,8 @@ export interface CovenantSetEffect {
 export interface EnrichedCovenant {
   id: string
   name: string
+  /** Original English name, kept when APP_LOCALE=ko swaps `name` to Korean. */
+  nameEn?: string
   setEffects: CovenantSetEffect[]
   setBonuses?: number[]
   acquisitionSource?: string
