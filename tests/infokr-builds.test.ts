@@ -46,12 +46,13 @@ describe('Info.kr-first wheel picks', () => {
     expect(out[0].wheelId).toBe('wheel-0012')
   })
 
-  it("ranks another character's signature wheel after the BiS list", () => {
-    // Miriam's guide names Murphy's 어둠 속의 안식; her clears wear her own
-    // 신앙의 힘 (36%), which is also BiS.
+  it("leaves another character's signature wheel out of the Info.kr picks", () => {
+    // Miriam's guide names Murphy's 어둠 속의 안식 and Winkle's 끝나지 않는 계산;
+    // her clears wear her own 신앙의 힘 (36%), which is also BiS.
     const miriam = byKo('미리암')
     const out = assignWheels(miriam, fullRoster(), new Set(), 'aliemus_battery')
     expect(out[0].wheelId).toBe('wheel-0056')
+    expect(out.map((w) => w.wheelId)).not.toContain('wheel-0131')
   })
 
   it('picks the Info.kr setting that fits the role', () => {
