@@ -439,10 +439,16 @@ function allCopiesBound(
  * Whether a covenant's 6-piece bonus is Team Unique. A second copy of such a
  * set on the same team does nothing, so it may only be worn once per team.
  * Read from the set text rather than a hand list so new covenants are covered.
+ * The Korean text (Info.kr) says "파티 유일" or "팀 유일"; the English text
+ * sometimes wraps the keyword in braces ("{Team Unique}.").
  */
 export function isTeamUniqueCovenant(covenantId: string): boolean {
   const cov = getCovenants()[covenantId]
-  return !!cov?.setEffects?.some((e) => /^Team Unique\b/i.test(e.descriptionTemplate ?? ''))
+  if (!cov) return false
+  if (cov.setEffectsKo?.length) {
+    return cov.setEffectsKo.some((e) => /^\s*(팀|파티)\s*(유일|고유)/.test(e.text ?? ''))
+  }
+  return !!cov.setEffects?.some((e) => /^\{?Team Unique\b/i.test(e.descriptionTemplate ?? ''))
 }
 
 export function recommendCovenant(
