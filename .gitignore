@@ -50,3 +50,5 @@ next-env.d.ts
 
 # Downloaded fan-use art (recreated by `npm run assets`); not committed.
 /public/assets
+# D-Tide raw snapshots (fetched by scripts/dtide/fetch.mjs)
+/.cache/
