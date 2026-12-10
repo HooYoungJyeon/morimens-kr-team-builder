@@ -247,15 +247,35 @@ export function Panel({ title, action, children }: { title: string; action?: Rea
 
 export function DataNotice({ summary }: { summary: DtideSummary }) {
   return (
-    <p className="mt-6 text-center text-xs leading-relaxed text-[var(--text-dim)]">
-      클리어 기록은{" "}
-      <a href="https://morimens.info.kr" target="_blank" rel="noreferrer" className="underline hover:text-[var(--gold-bright)]">
-        Morimens.Info.kr
-      </a>
-      이 수집해 공개한 자료를 하루 한 번 받아 집계했어요 (CC BY-NC-SA 4.0). 전체 플레이어가 아닌{" "}
-      {summary.coverage === "complete" ? "수집된 전체 기록" : "수집된 표본"} 기준이고, 승률이 아니라 클리어 횟수예요.
-      돌파·명륜·계약 정보는 각성체별 표본에서 나온 값이에요.
-    </p>
+    <div className="mt-6 text-center text-xs leading-relaxed text-[var(--text-dim)]">
+      <p>
+        Morimens.Info.kr 기여자가 작성한 《망각전야》 커뮤니티 데이터·콘텐츠를 포함합니다:{" "}
+        <a
+          href="https://github.com/Morimenz-kr/Morimens.Info.kr"
+          target="_blank"
+          rel="noreferrer"
+          className="underline hover:text-[var(--gold-bright)]"
+        >
+          https://github.com/Morimenz-kr/Morimens.Info.kr
+        </a>
+      </p>
+      <p className="mt-1">
+        Morimens.Info.kr이 수집해 공개한 클리어 기록을 하루 한 번 받아 집계했어요. 원본과 이 집계는{" "}
+        <a
+          href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
+          target="_blank"
+          rel="noreferrer"
+          className="underline hover:text-[var(--gold-bright)]"
+        >
+          CC BY-NC-SA 4.0
+        </a>
+        이고, 비상업으로만 써요. Morimens.Info.kr의 보증을 받은 페이지가 아니에요.
+      </p>
+      <p className="mt-1">
+        전체 플레이어가 아닌 {summary.coverage === "complete" ? "수집된 전체 기록" : "수집된 표본"} 기준이고, 승률이
+        아니라 클리어 횟수예요. 돌파·명륜·계약 정보는 각성체별 표본에서 나온 값이에요.
+      </p>
+    </div>
   );
 }
 

@@ -12,6 +12,12 @@
  * Output depends only on the input data, so an unchanged day writes identical
  * files and CI makes no commit.
  *
+ * Morimens.Info.kr 기여자가 작성한 《망각전야》 커뮤니티 데이터·콘텐츠를 포함합니다: https://github.com/Morimenz-kr/Morimens.Info.kr
+ * The output is built from Morimens.Info.kr's CC BY-NC-SA 4.0 data and is
+ * shared under the same license (summary.json carries the attribution).
+ * Wheel names Info.kr keeps in a JS module are read as text for two data
+ * fields; the module is not executed or copied.
+ *
  * Usage:
  *   node scripts/dtide/build.mjs [--period 75] [--cache <dir>] [--out <dir>] [--from <Info.kr clone>]
  */
@@ -386,6 +392,8 @@ async function main() {
     collectedAt,
     coverage: clears?.coverage ?? 'sample',
     source: 'Morimens.Info.kr',
+    attribution: 'Morimens.Info.kr 기여자가 작성한 《망각전야》 커뮤니티 데이터·콘텐츠를 포함합니다: https://github.com/Morimenz-kr/Morimens.Info.kr',
+    license: 'CC BY-NC-SA 4.0',
     exactCounts: Boolean(clears?.teams?.length),
     snapshots: snapshots.length,
     ...summary,

@@ -10,8 +10,11 @@
  *     changed since the last run (the cache is kept between CI runs);
  *   - meant to run once a day from CI, never per page view.
  *
- * Data: Morimens.Info.kr, CC BY-NC-SA 4.0 (non-commercial, attribution,
- * share-alike). See docs/kr/dtide-stats.md.
+ * Morimens.Info.kr 기여자가 작성한 《망각전야》 커뮤니티 데이터·콘텐츠를 포함합니다: https://github.com/Morimenz-kr/Morimens.Info.kr
+ * The records are Morimens.Info.kr's data under CC BY-NC-SA 4.0: used
+ * non-commercially, with attribution, and the aggregates built from them are
+ * shared under the same license. Not endorsed by Morimens.Info.kr.
+ * See docs/kr/dtide-stats.md.
  *
  * Usage:
  *   node scripts/dtide/fetch.mjs                 # current period

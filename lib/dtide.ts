@@ -22,6 +22,9 @@ export interface DtideSummary {
   collectedAt: number
   coverage: 'sample' | 'complete'
   source: string
+  /** Info.kr's recommended attribution line, shown with the data. */
+  attribution?: string
+  license?: string
   exactCounts: boolean
   snapshots: number
   chars: string[]

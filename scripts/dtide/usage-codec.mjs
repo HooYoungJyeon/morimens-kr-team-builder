@@ -2,9 +2,16 @@
  * Helpers shared by the D-Tide build script and its tests.
  *
  * decodeUsage() expands Info.kr's dictionary-encoded per-character snapshot
- * (schemaVersion 2) into plain rows. It follows Info.kr's own
- * js/character-usage-model.mjs decodeCompactUsage, without the validation the
- * receiving server already did.
+ * (schemaVersion 2) into plain rows. It is adapted from decodeCompactUsage in
+ * Morimens.Info.kr's js/character-usage-model.mjs
+ * (https://github.com/Morimenz-kr/Morimens.Info.kr), without the validation
+ * the receiving server already did.
+ *
+ * Because of that, this file is distributed under Morimens.Info.kr's code
+ * license, the PolyForm Noncommercial License 1.0.0, not this repository's
+ * MIT license: https://polyformproject.org/licenses/noncommercial/1.0.0
+ *
+ * Required Notice: Copyright 2026 Morimenz-kr and Morimens.Info.kr contributors.
  */
 
 export function decodeUsage(input) {

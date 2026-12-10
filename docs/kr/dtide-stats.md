@@ -35,6 +35,13 @@ node scripts/dtide/fixture.mjs --from <Info.kr 클론> --out .cache/dtide
 node scripts/dtide/build.mjs --from <Info.kr 클론> --out /tmp/dtide-preview
 ```
 
-## 라이선스
+## 출처와 라이선스
 
-클리어 기록은 Morimens.Info.kr 자료이고 CC BY-NC-SA 4.0이에요. 이 사이트는 비상업으로만 운영하고, 페이지 하단에 출처를 표시해요.
+> Morimens.Info.kr 기여자가 작성한 《망각전야》 커뮤니티 데이터·콘텐츠를 포함합니다: https://github.com/Morimenz-kr/Morimens.Info.kr
+
+- 클리어 기록은 Morimens.Info.kr 기여자분들이 수집해 공개한 자료이고, 라이선스는 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)이에요.
+- 이 자료로 만든 `public/dtide/` 집계 파일도 같은 CC BY-NC-SA 4.0으로 공유해요 (저장소의 MIT가 적용되지 않아요). `summary.json`에 출처 문구와 라이선스를 함께 넣어요.
+- 비상업으로만 운영하고, 통계 페이지 하단에 출처를 표시해요. Morimens.Info.kr의 보증을 받은 사이트가 아니에요.
+- `scripts/dtide/usage-codec.mjs`의 `decodeUsage()`는 Info.kr 코드(`js/character-usage-model.mjs`)를 옮겨 온 것이라, 그 파일은 Info.kr 코드 라이선스(PolyForm Noncommercial 1.0.0)와 원저작자 고지를 따라요.
+- Info.kr API 비용을 아끼려고 하루 한 번, 바뀐 표본만 받아요.
+- 원작자가 수정이나 삭제를 원하면 저장소 이슈로 알려 주세요. 바로 반영할게요.
