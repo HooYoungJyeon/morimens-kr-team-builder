@@ -10,6 +10,7 @@ import type {
 } from './types'
 import { getViableAwakenerIds, scoreViability } from './viability'
 import { getAwakenerEntry } from './roster'
+import { usageEvidence, describeParty } from './usage'
 
 const REALM_ORDER: Realm[] = ['CHAOS', 'CARO', 'AEQUOR', 'ULTRA']
 
@@ -536,9 +537,18 @@ export function buildCandidateTeam(
 
   const viabilityAverage = viabilitySum / awakenerIds.length
 
+  // Real clear statistics: credit for this four (and its pairs) having been
+  // used to clear high D-Tide grades. Off when the player turns it off.
+  const evidence =
+    roster.settings.useUsageStats === false
+      ? { value: 0, pairsSeen: 0, party: undefined }
+      : usageEvidence(awakenerIds)
+  const usageBonus = evidence.value
+
   const score =
     viabilityAverage +
     synergyBonus +
+    usageBonus +
     chaosSplashBonus -
     penaltyDeduction -
     conditionPenalty -
@@ -558,6 +568,14 @@ export function buildCandidateTeam(
     roleCoverage: covered,
     coverageGaps: allGaps,
     score: Math.round(score * 100) / 100,
+    usage: evidence.party
+      ? {
+          weighted: evidence.party.weighted,
+          high: evidence.party.high,
+          total: evidence.party.total,
+          summary: describeParty(evidence.party),
+        }
+      : undefined,
     scoreBreakdown: [
       {
         label: 'Investment',
@@ -570,6 +588,12 @@ export function buildCandidateTeam(
         value: synergyBonus,
         detail:
           'Credit for known pairings between members: shared realm mechanics, named key pairings, and complementary roles. A pairing that is not listed may still work in the game.',
+      },
+      {
+        label: '실전 근거',
+        value: usageBonus,
+        detail:
+          '융재금구 실전 클리어 기록에서 이 네 명이 그대로 쓰였는지(최대 +0.5)와, 둘씩 함께 쓰인 기록(최대 +0.2)을 반영한 점수예요. 6~7급 클리어일수록 크게 쳐요. 클리어 횟수일 뿐 승률은 아니고, 기록이 없다고 약한 조합이라는 뜻도 아니에요.',
       },
       {
         label: 'Chaos splash',

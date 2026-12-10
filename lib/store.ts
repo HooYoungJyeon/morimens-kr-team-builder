@@ -25,6 +25,7 @@ import {
   bindCovenantCopy,
   setPosseUnlocked,
   setArcRuleset,
+  setUseUsageStats,
   setKeeperLevel,
   setCurrency,
   migrateRoster,
@@ -88,6 +89,7 @@ interface RosterStore {
 
   // Settings actions
   setArcRuleset: (ruleset: ArcRuleset) => void
+  setUseUsageStats: (on: boolean) => void
   setKeeperLevel: (level: number) => void
   setCurrency: (slug: string, count: number) => void
   setPreferredRealm: (realm: Realm | undefined) => void
@@ -246,6 +248,9 @@ export const useRosterStore = create<RosterStore>((set, get) => ({
 
   setArcRuleset: (ruleset) =>
     updateAndSave(set, (r) => setArcRuleset(r, ruleset)),
+
+  setUseUsageStats: (on) =>
+    updateAndSave(set, (r) => setUseUsageStats(r, on)),
 
   setKeeperLevel: (level) =>
     updateAndSave(set, (r) => setKeeperLevel(r, level)),

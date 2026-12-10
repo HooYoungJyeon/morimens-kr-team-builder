@@ -39,6 +39,7 @@ describe('score breakdown', () => {
     expect(labels).toEqual([
       'Investment',
       'Synergy',
+      '실전 근거',
       'Chaos splash',
       'Realm mixing',
       'Unmet conditions',
@@ -94,6 +95,6 @@ describe('score reaches the UI', () => {
     const partial = [awakenerIdByName('Thais'), awakenerIdByName('Clementine')]
     const candidate = buildCandidateTeam(partial, awakeners, roster)
     expect(candidate.score).toBeGreaterThan(0)
-    expect(candidate.scoreBreakdown?.length).toBe(6)
+    expect(candidate.scoreBreakdown?.length).toBe(7)
   })
 })

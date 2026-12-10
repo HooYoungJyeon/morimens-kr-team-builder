@@ -473,6 +473,7 @@ export default function RosterBuilder({ catalog }: { catalog: Catalog }) {
   const setCovenantOwned = useRosterStore((s) => s.setCovenantOwned);
   const setPosseUnlocked = useRosterStore((s) => s.setPosseUnlocked);
   const setArcRuleset = useRosterStore((s) => s.setArcRuleset);
+  const setUseUsageStats = useRosterStore((s) => s.setUseUsageStats);
   const setKeeperLevel = useRosterStore((s) => s.setKeeperLevel);
   const setAllAwakenersOwned = useRosterStore((s) => s.setAllAwakenersOwned);
   const setAllWheelsOwned = useRosterStore((s) => s.setAllWheelsOwned);
@@ -1112,6 +1113,19 @@ export default function RosterBuilder({ catalog }: { catalog: Catalog }) {
               className="accent-[var(--gold)]"
             />
             <span className="uppercase tracking-wider text-[var(--text-dim)]">Off-meta</span>
+          </label>
+
+          <label
+            className="flex cursor-pointer items-center gap-1.5 text-xs text-[var(--text-muted)]"
+            title="융재금구 실전 클리어 기록을 점수에 반영하고, 많이 클리어된 조합(국민콤보)을 후보로 올려요. 클리어 횟수일 뿐 승률은 아니에요."
+          >
+            <input
+              type="checkbox"
+              checked={roster.settings.useUsageStats !== false}
+              onChange={(e) => setUseUsageStats(e.target.checked)}
+              className="accent-[var(--gold)]"
+            />
+            <span className="tracking-wider text-[var(--text-dim)]">실전 통계 반영</span>
           </label>
 
           <div className="ml-auto flex items-center gap-4">

@@ -463,6 +463,8 @@ export interface PosseEntry {
 export interface AppSettings {
   arcRuleset: ArcRuleset
   preferredRealm?: Realm
+  /** Add real D-Tide clear statistics to team scores. Undefined means on. */
+  useUsageStats?: boolean
 }
 
 export interface UserRoster {
@@ -532,6 +534,8 @@ export interface CandidateTeam {
   // Set when this team comes from the curated meta library rather than search.
   metaName?: string
   metaSource?: string
+  /** Real clear statistics for this exact four, when they exist. */
+  usage?: { weighted: number; high: number; total: number; summary: string }
 }
 
 // ---------------------------------------------------------------------------
@@ -597,6 +601,8 @@ export interface TeamRecommendation {
   /** The engine's own ranking score, surfaced so players can sanity-check it. */
   score?: number
   scoreBreakdown?: ScoreComponent[]
+  /** Real clear statistics for this exact four, when they exist. */
+  usage?: CandidateTeam['usage']
 }
 
 export interface AITeamResponse {

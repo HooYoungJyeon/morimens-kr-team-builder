@@ -49,6 +49,7 @@ export async function POST(req: Request) {
     return NextResponse.json({
       score: candidate.score,
       scoreBreakdown: candidate.scoreBreakdown ?? [],
+      usage: candidate.usage ?? null,
       coverageGaps: candidate.coverageGaps,
       realmComposition: candidate.realmComposition,
       mixingNote: candidate.mixingNote,

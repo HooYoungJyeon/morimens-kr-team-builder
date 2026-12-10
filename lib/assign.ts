@@ -917,6 +917,7 @@ export function buildTeamRecommendation(
     analysis: analyzeTeam(candidate.awakenerIds, awakeners),
     score: candidate.score,
     scoreBreakdown: candidate.scoreBreakdown,
+    usage: candidate.usage,
   }
 }
 

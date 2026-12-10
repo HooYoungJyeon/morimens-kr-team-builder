@@ -9,6 +9,7 @@ import { RealmSigil, REALM_COLOR, REALM_RANK } from "./realm";
 import { toTotal, plusCount, ENLIGHTEN_MILESTONES } from "@/lib/enlighten";
 import { wheelTooltip, covenantTooltip, posseEffectText } from "@/lib/catalog-client";
 import { KeywordText } from "@/lib/template";
+import UsageBadge, { type UsageInfo } from "./UsageBadge";
 
 /* ---------------------------------------------------------------------------
    Formation board — the in-game Lineup screen, but editable.
@@ -702,6 +703,7 @@ export default function FormationBoard({
     scoreBreakdown?: ScoreComponent[];
     coverageGaps?: string[];
     memberCount: number;
+    usage?: UsageInfo | null;
   } | null>(null);
   const [scoring, setScoring] = useState(false);
 
@@ -1017,6 +1019,7 @@ export default function FormationBoard({
               memberCount={scored.memberCount}
             />
           )}
+          {scored?.usage && <UsageBadge usage={scored.usage} compact />}
           {scored?.coverageGaps?.length ? (
             <span className="text-[11px] text-[var(--text-dim)]">
               {scored.coverageGaps[0]}

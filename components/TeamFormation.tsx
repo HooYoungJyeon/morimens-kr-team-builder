@@ -15,6 +15,7 @@ import FormationBoard, {
 } from "./FormationBoard";
 import { KeywordText } from "@/lib/template";
 import TeamScore from "./TeamScore";
+import UsageBadge from "./UsageBadge";
 
 export default function TeamFormation({
   team,
@@ -65,6 +66,7 @@ export default function TeamFormation({
       <p className="font-display mb-2 text-[15px] leading-snug text-[var(--text)]">
         {team.compositionNote}
       </p>
+      {team.usage && <UsageBadge usage={team.usage} />}
 
       {team.analysis && team.analysis.archetypes.length > 0 && (
         <div className="mb-2 flex flex-wrap gap-1.5">

@@ -19,6 +19,10 @@ import {
 import { buildTeamRecommendation, buildDtideRecommendation } from './assign'
 import { getRosterSummary, getAwakenerEntry } from './roster'
 import { scoreViability, meetsFloor } from './viability'
+import { getUsageStats } from './usage'
+
+/** How many of the most-cleared real parties are offered as known-good comps. */
+const USAGE_META_LIMIT = 60
 
 export type GenerateMode = 'single' | 'dtide'
 
@@ -60,8 +64,25 @@ function metaCandidates(
 ): CandidateTeam[] {
   const pins = options.pinnedIds ?? []
   const out: CandidateTeam[] = []
-  for (const t of getMetaTeams().teams) {
-    const ids = t.awakenerIds ?? []
+  // Curated comps first, then the most-cleared real parties (국민콤보) when the
+  // player has clear statistics on. Same readiness gates apply to both.
+  const sources: { name: string; ids: string[]; source?: string }[] = getMetaTeams().teams.map((t) => ({
+    name: t.name,
+    ids: t.awakenerIds ?? [],
+  }))
+  if (roster.settings.useUsageStats !== false) {
+    const stats = getUsageStats()
+    const curated = new Set(sources.map((s) => teamKey(s.ids)))
+    stats?.parties
+      .filter((p) => p.high > 0)
+      .slice(0, USAGE_META_LIMIT)
+      .forEach((p, i) => {
+        if (curated.has(p.key)) return
+        sources.push({ name: `실전 상위 조합 #${i + 1}`, ids: p.ids, source: 'usage' })
+      })
+  }
+  for (const t of sources) {
+    const ids = t.ids
     if (ids.length !== 4) continue
     if (!ids.every((id) => awakeners[id] && getAwakenerEntry(roster, id).owned)) continue
     // A curated comp only counts as "known good" when the player has actually
@@ -83,6 +104,7 @@ function metaCandidates(
     }
     const cand = buildCandidateTeam(ids, awakeners, roster)
     cand.metaName = t.name
+    if (t.source) cand.metaSource = t.source
     // A curated comp is known-good, but that edge should track how built the
     // team actually is. We scale the bonus by the team's average viability, so a
     // fully-invested meta comp still leads while an owned-but-unleveled one (a

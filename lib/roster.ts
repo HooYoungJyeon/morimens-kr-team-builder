@@ -518,6 +518,16 @@ export function setArcRuleset(
   }
 }
 
+export function setUseUsageStats(
+  roster: UserRoster,
+  useUsageStats: boolean
+): UserRoster {
+  return {
+    ...roster,
+    settings: { ...roster.settings, useUsageStats },
+  }
+}
+
 export function setKeeperLevel(
   roster: UserRoster,
   keeperLevel: number
