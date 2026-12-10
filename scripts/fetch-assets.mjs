@@ -29,6 +29,7 @@ const ASSETS_DIR = path.join(ROOT, 'public', 'assets')
 
 const REPO_BASE = 'https://raw.githubusercontent.com/dansa/SKeyDB/main'
 const MANIFEST_URL = `${REPO_BASE}/src/data/public-v3/indexes/assets.json`
+const INFOKR_BASE = 'https://raw.githubusercontent.com/Morimenz-kr/Morimens.Info.kr/main'
 
 // entity-id prefix → { slot to pull, output subfolder }
 const CATEGORIES = {
@@ -110,6 +111,16 @@ async function main() {
         url: `${REPO_BASE}/${availability.path}`,
         dest: path.join(outDir, `${entityId}.webp`),
       })
+    }
+
+    // Records added from Morimens.Info.kr (ID prefix ikr-) have no SKeyDB art:
+    // take Info.kr's own image for them. db/*.json records the path.
+    const dbFile = path.join(ROOT, 'db', `${name}.json`)
+    if (fs.existsSync(dbFile)) {
+      for (const rec of Object.values(JSON.parse(fs.readFileSync(dbFile, 'utf8')))) {
+        if (!rec.id?.startsWith('ikr-') || !rec.infoKrImage?.endsWith('.webp')) continue
+        tasks.push({ url: `${INFOKR_BASE}/${rec.infoKrImage}`, dest: path.join(outDir, `${rec.id}.webp`) })
+      }
     }
 
     const outcomes = await inBatches(tasks, t => download(t.url, t.dest))

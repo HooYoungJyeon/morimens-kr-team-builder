@@ -55,6 +55,27 @@ export default function Home() {
         <div className="gold-rule mx-auto mb-4 h-px w-40" />
         Unofficial fan project, not affiliated with Qookka Games. Character art and
         in-game assets are © Qookka Games.
+        <div className="mt-2">
+          Morimens.Info.kr 기여자가 작성한 《망각전야》 커뮤니티 데이터·콘텐츠를 포함합니다:{" "}
+          <a
+            href="https://github.com/Morimenz-kr/Morimens.Info.kr"
+            target="_blank"
+            rel="noreferrer"
+            className="underline hover:text-[var(--gold-bright)]"
+          >
+            Morimens.Info.kr
+          </a>{" "}
+          (
+          <a
+            href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
+            target="_blank"
+            rel="noreferrer"
+            className="underline hover:text-[var(--gold-bright)]"
+          >
+            CC BY-NC-SA 4.0
+          </a>
+          ). 형식 변환과 집계를 거쳤으며, Morimens.Info.kr의 보증을 받은 사이트가 아닙니다.
+        </div>
         <div className="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-1">
           <a href="https://skeydb.com" target="_blank" rel="noreferrer" className="underline hover:text-[var(--gold-bright)]">
             SKeyDB

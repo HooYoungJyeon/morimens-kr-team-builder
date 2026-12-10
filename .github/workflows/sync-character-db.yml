@@ -1,0 +1,49 @@
+# Rebuild the team builder's character DB from Morimens.Info.kr once a day.
+#
+# Runs scripts/build-db.mjs; when db/*.json changes (a new character, wheel or
+# covenant, or corrected data), runs the test suite and commits only if it
+# passes. A failing run sends GitHub's usual failure e-mail and changes nothing.
+name: Sync character DB
+
+on:
+  schedule:
+    - cron: "0 20 * * *" # 05:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-character-db
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Build DB from Info.kr
+        run: node scripts/build-db.mjs
+      - name: Check for changes
+        id: diff
+        run: |
+          if git diff --quiet -- db; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+          git diff --stat -- db
+      - name: Test with the new data
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          npm ci
+          npx vitest run
+      - name: Commit
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add db
+          git commit -m "Update character DB from Info.kr"
+          git push

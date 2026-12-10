@@ -38,14 +38,16 @@ export function isKoreanLocale(): boolean {
   return (process.env.APP_LOCALE ?? 'en').toLowerCase().startsWith('ko')
 }
 
-function localizeNames<T extends { name: string; nameEn?: string }>(
+function localizeNames<T extends { name: string; nameEn?: string; nameKo?: string }>(
   records: Record<string, T>,
   group: KrGroup
 ): Record<string, T> {
   if (!isKoreanLocale()) return records
+  // db/*.json carries nameKo from Info.kr (scripts/build-db.mjs); kr-names.json
+  // is the older ID map and only a fallback.
   const kr = readDB<KrNames>('kr-names.json')[group]
   for (const [id, rec] of Object.entries(records)) {
-    const ko = kr[id]?.ko
+    const ko = rec.nameKo ?? kr[id]?.ko
     if (!ko) continue
     rec.nameEn = rec.name
     rec.name = ko

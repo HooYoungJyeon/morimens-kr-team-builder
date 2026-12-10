@@ -382,9 +382,11 @@ async function main() {
 
   // Write DB files
   console.log('\n💾 Writing DB files...')
-  write('awakeners.json', enrichedAwakeners)
-  write('wheels.json', enrichedWheels)
-  write('covenants.json', enrichedCovenants)
+  // SKeyDB is now only the legacy overlay; db/{awakeners,wheels,covenants}.json
+  // are built from Morimens.Info.kr by scripts/build-db.mjs.
+  write('legacy/awakeners.json', enrichedAwakeners)
+  write('legacy/wheels.json', enrichedWheels)
+  write('legacy/covenants.json', enrichedCovenants)
   write('posses.json', enrichedPosses)
   write('dzones.json', enrichedDzones)
 

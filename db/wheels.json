@@ -57,7 +57,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "자비로운 양육",
+    "descriptionKo": "팀 유일: 손패 상한이 2 증가하고, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 턴 종료 시, 장비자의 은열쇠 충전의 150/200/250/300%에 해당하는 은열쇠 에너지를 획득한다. 은열쇠를 발동할 때마다 모든 각성체가 3/4/5/6 광기를 획득한다. 현재 영역이 \"혈육\"일 경우, 은열쇠를 발동할 때마다 배아 융합이 13/17/21/25% 증가한다.",
+    "infoKrId": "wheel_merciful_upbringing",
+    "infoKrImage": "images/client_art/wheel/wheel_merciful_upbringing-05997267f3.webp"
   },
   "wheel-0002": {
     "schemaVersion": 3,
@@ -139,7 +143,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "신언의 석판",
+    "descriptionKo": "팀 유일: 장비자가 생성하는 방어막과 HP 회복이 9/11/13/15% 증가한다. 홀수 턴 종료 시 장비자의 크리티컬 확률이 3/4/5/6% 증가하고, 5/6/7/8 광기를 획득한다. 짝수 턴 종료 시 장비자의 크리티컬 피해가 3/4/5/6% 증가하고, 60/80/100/120 은열쇠 에너지를 획득한다. 현재 영역이 \"혈육\"일 경우, 핏빛 용광로의 축적 상한이 22/28/34/40% 증가한다.",
+    "infoKrId": "wheel_stone_tablet_god_word",
+    "infoKrImage": "images/client_art/wheel/wheel_stone_tablet_god_word-a1dda623cd.webp"
   },
   "wheel-0003": {
     "schemaVersion": 3,
@@ -189,7 +197,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "겨울밤의 추억",
+    "descriptionKo": "팀 유일: 전투 시작 시 맨 앞의 적에게 2턴 취약을 부여한다. 턴 시작 시 취약 상태인 적은 장비자의 공격력 6/8/10/12%만큼 임시 힘을 잃는다. 현재 영역이 \"혈육\"일 경우, 장비자가 광기 폭발을 사용한 후 배아 융합이 9/11/13/15% 증가한다.",
+    "infoKrId": "wheel_memories_of_winter_night",
+    "infoKrImage": "images/client_art/wheel/wheel_memories_of_winter_night-fab7370e8f.webp"
   },
   "wheel-0004": {
     "schemaVersion": 3,
@@ -248,7 +260,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "장미의 이름으로",
+    "descriptionKo": "팀 유일: 장비자가 1회 피해를 입힐 때마다 40/60/80/100% 확률로 장비자에게 2%의 임시 크리티컬 피해를 부여한다. 장비자가 광기 폭발을 사용한 후, 무작위 적에게 장비자의 공격력 15/20/25/30%의 능동 피해를 3회 입힌다. 현재 영역이 \"혈육\"일 경우, 장비자가 '배아' 1장을 포식할 때마다 배아 융합이 16/19/22/25% 증가한다.",
+    "infoKrId": "wheel_name_of_a_rose",
+    "infoKrImage": "images/client_art/wheel/wheel_name_of_a_rose-574a998046.webp"
   },
   "wheel-0005": {
     "schemaVersion": 3,
@@ -308,7 +324,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "족쇄를 벗어던진 날",
+    "descriptionKo": "팀 유일: 장비자의 카드가 입히는 기본 피해가 22/28/34/40% 증가한다. 턴 시작 시, 15/20/25/30% 확률로 장비자의 무작위 카드를 생성해 손패에 추가하고, 소모를 부여한다. 현재 영역이 \"혈육\"일 경우, 장비자에게 '배아' 1장을 손패에 추가한다. '배아'를 사용할 때, 장비자가 이번 턴 다음에 사용하는 '타격' 카드의 크리티컬 확률이 20/25/30/35% 증가한다.",
+    "infoKrId": "wheel_the_day_threw_off_shackles",
+    "infoKrImage": "images/client_art/wheel/wheel_the_day_threw_off_shackles-2009f8426d.webp"
   },
   "wheel-0006": {
     "schemaVersion": 3,
@@ -349,7 +369,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "진홍빛으로 가라앉다",
+    "descriptionKo": "팀 유일: 장비자의 기본 피해가 22/28/34/40% 증가한다. 장비자가 광기 폭발을 사용하기 전, 임시 손패 상한이 1 증가하고, 장비자의 명령 카드 1장을 뽑는다. 현재 영역이 \"혈육\"일 경우, 장비자가 포식을 발동할 때 임시 크리티컬 피해가 22/28/34/40% 증가하며, 매 턴 최대 1회 발동된다.",
+    "infoKrId": "wheel_sink_to_crimson",
+    "infoKrImage": "images/client_art/wheel/wheel_sink_to_crimson-aec21f5b6f.webp"
   },
   "wheel-0007": {
     "schemaVersion": 3,
@@ -410,7 +434,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "창백한 후예",
+    "descriptionKo": "팀 유일: 장비자가 생성하는 방어막이 4/6/8/10% 증가한다. 장비자의 '방어'는 HP가 가장 높은 적에게 장비자 방어력 12/16/20/24%만큼의 중독을 부여한다. 현재 영역이 \"혈육\"일 경우, 중독을 부여할 때 배아 융합이 6/8/10/12% 증가한다. 이 효과는 턴당 최대 3회 발동된다.",
+    "infoKrId": "wheel_pale_descencdant",
+    "infoKrImage": "images/client_art/wheel/wheel_pale_descencdant-af7816a6f2.webp"
   },
   "wheel-0008": {
     "schemaVersion": 3,
@@ -461,7 +489,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "혈육의 광연",
+    "descriptionKo": "팀 유일: 장비자의 광기 폭발 크리티컬 확률과 크리티컬 피해가 9/11/13/15% 증가한다. 장비자가 광기 폭발을 사용한 후, 장비자 체력 3/4/5/6%만큼의 힘을 획득한다. 이번 광기 폭발이 포식 효과를 발동했다면, 추가로 1회 힘을 획득한다.",
+    "infoKrId": "wheel_caro_party",
+    "infoKrImage": "images/client_art/wheel/wheel_caro_party-50b06e7e19.webp"
   },
   "wheel-0009": {
     "schemaVersion": 3,
@@ -512,7 +544,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "탐식의 이야기",
+    "descriptionKo": "팀 유일: 장비자의 HP 회복이 9/11/13/15% 증가한다. 턴 시작 시, 지난 턴 동안 잃은 HP의 9/11/13/15%만큼 임시 힘과 방어막을 획득한다.",
+    "infoKrId": "wheel_tale_of_gluttony",
+    "infoKrImage": "images/client_art/wheel/wheel_tale_of_gluttony-12c7e973aa.webp"
   },
   "wheel-0010": {
     "schemaVersion": 3,
@@ -574,7 +610,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "삼켜진 자장가",
+    "descriptionKo": "팀 유일: 전투 시작 후, 장비자의 방어력 26/34/42/50%만큼의 반격을 획득한다. 죽음 저항이 발동된 후, '요람'을 2스택 획득한다: 모든 아군의 방어막과 HP 회복이 15/20/25/30% 증가하며, 턴 종료 시 1스택이 제거된다. 현재 영역이 \"혈육\"일 경우, 죽음 저항 발동 후 배아 융합이 13/17/21/25% 증가한다.",
+    "infoKrId": "wheel_swallowed_lullaby",
+    "infoKrImage": "images/client_art/wheel/wheel_swallowed_lullaby-4c9b04362d.webp"
   },
   "wheel-0011": {
     "schemaVersion": 3,
@@ -642,7 +682,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "안식의 입맞춤",
+    "descriptionKo": "팀 유일: 장비자가 입히는 기본 피해가 10/15/20/25% 증가한다. 장비자가 적을 처치할 때마다 이번 탐색에서 크리티컬 확률이 2% 증가하고, 광기 폭발의 기본 피해가 2/3/4/5% 증가한다. 최대 10회 중첩된다. 현재 영역이 \"혈육\"일 경우, 장비자에게 '배아'를 직접 사용할 때 추가로 15/20/25/30 광기를 획득한다. 이 효과는 3턴의 쿨타임이 존재한다.",
+    "infoKrId": "wheel_kiss_of_rest",
+    "infoKrImage": "images/client_art/wheel/wheel_kiss_of_rest-89105dd4f7.webp"
   },
   "wheel-0012": {
     "schemaVersion": 3,
@@ -702,7 +746,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "사실주의 역설",
+    "descriptionKo": "팀 유일: 장비자가 생성하는 광기와 힘이 6/8/10/12% 증가한다. 광기 폭발을 발동한 뒤, 이번 턴에 다른 각성체의 광기 폭발로 인한 최종 피해, 방어막, HP 회복이 9/11/13/15% 증가한다. 이번 광기 폭발이 포식을 발동했다면, 장비자는 9/11/13/15 광기를 획득한다.",
+    "infoKrId": "wheel_paradox_of_factualism",
+    "infoKrImage": "images/client_art/wheel/wheel_paradox_of_factualism-439a06af6e.webp"
   },
   "wheel-0013": {
     "schemaVersion": 3,
@@ -762,7 +810,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "부질없는 찡그림",
+    "descriptionKo": "팀 유일 : 장비자가 주는 고정 중독과 발동 중독 효과가 15/20/25/30% 증가하며, 혈육 영역에서 자동 회복되는 배아 융합이 15/20/25/30% 증가합니다. 장비자가 매 턴 처음으로 공명이 발동될 때 다른 각성체가 4/6/8/10점의 광기를 획득합니다.",
+    "infoKrId": "wheel_wasted_frown",
+    "infoKrImage": "images/wheel_wasted_frown.png"
   },
   "wheel-0014": {
     "schemaVersion": 3,
@@ -779,8 +831,8 @@
     "rarity": "SSR",
     "realm": "CHAOS",
     "mainstatKey": "KEYFLARE_REGEN",
-    "ownerAwakenerId": "awakener-0042",
-    "ownerAwakenerName": "Ramona",
+    "ownerAwakenerId": "awakener-0020",
+    "ownerAwakenerName": "Ramona: Timeworn",
     "lineupToken": "Z",
     "descriptionTemplate": "{Team Unique}: Whenever one of the wielder's cards is played, there is a [StateArg1]% chance to return it to hand from the Discard Pile. This effect triggers only once each turn.",
     "descriptionArgs": {
@@ -798,7 +850,11 @@
     "lore": "The great sword was long and heavy, capable of slicing a person in half with enough force.\n\nThe dagger was light and nimble, easy to hide, perfect for a surprise attack.\n\nThe curved sword was beautifully arched, the blade sharp, easily embedding itself into flesh and opening a deep gash.\n\nThe firearm was quick and domineering, the crossbow silent and swift, various metal parts glinting coldly under the light. Ten-year-old Ramona stood in front of the wall full of weapons, her face showing an unexpected maturity and seriousness for her age.\n\n\"Which one do you want?\" The voice of her caretaker - no, the father who raised her - came from behind, \"Once you choose, I will help you find a teacher.\"\n\nWhich one? The weight of the great sword was both an advantage and a disadvantage; the dagger couldn't handle longer weapons; the curved sword, although long, always inflicted a lot of unnecessary damage; firearms were too loud, and crossbows could easily run out of ammo.\n\nAfter observing the training ground of Mythag for so many days, she knew she could spot the weaknesses of both combatants at a glance and nearly instinctively plan the attack routes. Those things that required abundant experience to know could be deduced in just a second for her. No, what she needed was something more precise, a weapon that could inflict the greatest damage with the least force.\n\nThe girl pondered for a moment, moved a stool from the side, stood on it, and reached for the rapier hanging high above.\n\nLong, elegant, agile, and lightweight, it could accurately inflict harm - yes, that's it, it met all her requirements",
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "거꾸로 가는 시계",
+    "descriptionKo": "팀 유일: 장비자의 명령 카드를 사용한 후, 30/40/50/60%의 확률로 버림 패에서 손패로 다시 가져온다. 이 효과는 한 턴에 1회만 발동된다.",
+    "infoKrId": "wheel_backward_clock",
+    "infoKrImage": "images/client_art/wheel/wheel_backward_clock-1cb8ef1bf3.webp"
   },
   "wheel-0015": {
     "schemaVersion": 3,
@@ -847,7 +903,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "죽음을 넘어",
+    "descriptionKo": "팀 유일: 장비자의 명령 카드 회복량이 13/17/21/25% 증가한다. 장비자가 광기 폭발을 발동하기 전, 다른 각성체가 5/6/7/8 광기를 획득한다. 아군이 취약 상태일 경우, 이 효과는 2배가 된다.",
+    "infoKrId": "wheel_over_the_death",
+    "infoKrImage": "images/client_art/wheel/wheel_over_the_death-10bd86687f.webp"
   },
   "wheel-0016": {
     "schemaVersion": 3,
@@ -898,7 +958,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "허무로 추락하는 인형",
+    "descriptionKo": "팀 유일: 장비자가 생성하는 광기, 중독, HP 회복이 4/6/8/10% 증가한다. 장비자가 광기 폭발을 사용한 후, 이번 광기 소모량의 11/14/17/20%와 동일한 양의 광기를 획득한다.",
+    "infoKrId": "wheel_doll_falls_void",
+    "infoKrImage": "images/client_art/wheel/wheel_doll_falls_void-fe245b30ad.webp"
   },
   "wheel-0017": {
     "schemaVersion": 3,
@@ -948,7 +1012,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "기사의 맹세",
+    "descriptionKo": "팀 유일: 장비자의 광기 폭발이 생성하는 방어막이 13/17/21/25% 증가한다. 장비자가 광기 폭발을 사용한 후, 장비자의 방어력 13/17/21/25%에 해당하는 임시 힘을 획득한다. 아군이 손상 상태일 경우, 이 효과는 2배가 된다.",
+    "infoKrId": "wheel_auth_of_knight",
+    "infoKrImage": "images/client_art/wheel/wheel_auth_of_knight-669e0ba83c.webp"
   },
   "wheel-0018": {
     "schemaVersion": 3,
@@ -989,7 +1057,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "별하늘의 짐승",
+    "descriptionKo": "팀 유일: 장비자의 '타격'과 광기 폭발의 기본 피해가 26/34/42/50% 증가한다. 장비자가 '타격'을 사용한 뒤 장비자의 임시 크리티컬 확률이 5% 증가하며, 매 턴 최대 3회까지 중첩된다. 3회 중첩 후에는 추가로 임시 크리티컬 피해가 15% 증가한다.",
+    "infoKrId": "wheel_star_beast",
+    "infoKrImage": "images/client_art/wheel/wheel_star_beast-762dc8adc8.webp"
   },
   "wheel-0019": {
     "schemaVersion": 3,
@@ -1034,7 +1106,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "행운의 시간",
+    "descriptionKo": "팀 유일: 전투 시작 시, 보유한 유물 1개마다 장비자의 명령 카드 크리티컬 확률이 3% 증가한다. 장비자가 광기 폭발을 사용한 후, 4면 주사위를 한 번 던진다. 장비자는 주사위 눈*3/4/5/6만큼의 광기와 임시 크리티컬 피해를 획득하며, 주사위 눈이 4 이상이면 다른 각성체도 그 절반을 획득한다.",
+    "infoKrId": "wheel_time_of_luck",
+    "infoKrImage": "images/client_art/wheel/wheel_time_of_luck-0004d2c43c.webp"
   },
   "wheel-0020": {
     "schemaVersion": 3,
@@ -1089,7 +1165,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "이형체의 포식",
+    "descriptionKo": "팀 유일: 장비자가 광기 폭발 기본 피해가 60% 증가한다. 탐색 시작 시, 장비자가 학자 인격으로 진입한다. 장비자가 광기 폭발을 사용한 뒤, 학자 인격과 광대 인격 사이에서 전환된다. 학자 인격: 턴 종료 시, 장비자가 11/14/17/20 광기를 획득한다. 광대 인격: 턴 종료 시, 장비자의 크리티컬 확률과 크리티컬 피해가 4/5/6/7% 증가한다.",
+    "infoKrId": "wheel_heteromorph_mark",
+    "infoKrImage": "images/client_art/wheel/wheel_heteromorph_mark-43701c37e4.webp"
   },
   "wheel-0021": {
     "schemaVersion": 3,
@@ -1148,7 +1228,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "기억의 나선",
+    "descriptionKo": "팀 유일: 장비자가 생성하는 방어막이 11/14/17/20% 증가한다. 턴 시작 시 남은 방어막의 35/40/45/50%를 유지하며, 유지할 수 있는 방어막의 최대치는 최대 HP의 11/14/17/20%이다.",
+    "infoKrId": "wheel_voltex_of_memory",
+    "infoKrImage": "images/client_art/wheel/wheel_voltex_of_memory-6e420ba725.webp"
   },
   "wheel-0022": {
     "schemaVersion": 3,
@@ -1207,7 +1291,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "부패의 선물",
+    "descriptionKo": "팀 유일: 장비자가 부여하는 중독이 13/17/21/25% 증가한다. 장비자가 광기 폭발을 사용하기 전, 모든 적에게 장비자 공격력 15/20/25/30%만큼의 중독을 부여한다. 은열쇠 사용 후, 장비자는 5/6/7/8 광기를 획득한다.",
+    "infoKrId": "wheel_gift_of_corruption",
+    "infoKrImage": "images/client_art/wheel/wheel_gift_of_corruption-996fb2b907.webp"
   },
   "wheel-0023": {
     "schemaVersion": 3,
@@ -1267,7 +1355,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "떠도는 욕망",
+    "descriptionKo": "팀 유일: 장비자가 생성하는 반격이 13/17/21/25% 증가한다. 공격을 1회 받을 때마다 장비자의 공격력 5/6/7/8%만큼 임시 힘을 획득한다. 장비자가 광기 폭발을 사용한 후, 장비자의 공격력 9/11/13/15%만큼 반격을 획득한다.",
+    "infoKrId": "wheel_wandering_desire",
+    "infoKrImage": "images/client_art/wheel/wheel_wandering_desire-c37b046bb4.webp"
   },
   "wheel-0024": {
     "schemaVersion": 3,
@@ -1330,7 +1422,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "고통을 넘어",
+    "descriptionKo": "팀 유일: 장비자가 입히는 중독과 방어막이 9/11/13/15% 증가한다. 장비자의 '타격' 크리티컬 확률과 크리티컬 피해가 20/25/30/35% 증가하고, 최대 HP의 4/5/6/7%에 해당하는 방어막을 획득한다. 방어막 효과는 1턴에 1번만 적용된다.",
+    "infoKrId": "wheel_over_the_pain",
+    "infoKrImage": "images/client_art/wheel/wheel_over_the_pain-f7e39320d2.webp"
   },
   "wheel-0025": {
     "schemaVersion": 3,
@@ -1382,7 +1478,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "견고한 의지",
+    "descriptionKo": "팀 유일: 장비자가 입히는 기본 피해와 방어막이 9/11/13/15% 증가한다. 탐색 시작 시, 장비자의 '타격'과 '방어'를 덱에 추가한다. 장비자가 '방어'를 사용한 후, 장비자의 다음 '타격'의 크리티컬 확률과 크리티컬 피해가 15% 증가한다. 장비자가 '타격'을 사용한 후, 장비자의 다음 '방어'의 방어막이 15% 증가한다. 최대 3회 중첩 가능.",
+    "infoKrId": "wheel_solid_will",
+    "infoKrImage": "images/client_art/wheel/wheel_solid_will-886f111ec9.webp"
   },
   "wheel-0026": {
     "schemaVersion": 3,
@@ -1442,7 +1542,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "소리 없는 잔치",
+    "descriptionKo": "팀 유일: 장비자가 부여하는 중독이 9/11/13/15% 증가한다. 장비자가 광기 폭발을 사용한 후, 장비자의 체력 11/14/17/20%만큼 HP를 회복하며, 남아 있는 산출력 1점마다 장비자의 체력 2/3/4/5%만큼 추가로 HP를 회복한다.",
+    "infoKrId": "wheel_silent_party",
+    "infoKrImage": "images/client_art/wheel/wheel_silent_party-8a46a629b6.webp"
   },
   "wheel-0027": {
     "schemaVersion": 3,
@@ -1494,7 +1598,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "감춰진 수레바퀴",
+    "descriptionKo": "팀 유일: 은열쇠 충전 한도가 100% 증가한다. 손패 상한이 2 증가하고, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 장비자의 은열쇠 충전이 13/17/21/25% 증가한다. 장비자가 카드를 사용하면, 해당 턴 동안 장비자 명령 카드의 크리티컬 확률, 크리티컬 피해, 생성되는 방어막, 광기 및 힘이 3/4/5/6% 증가하며, 최대 5회까지 중첩된다.",
+    "infoKrId": "wheel_wheel_of_seclusion",
+    "infoKrImage": "images/client_art/wheel/wheel_wheel_of_seclusion-107242a203.webp"
   },
   "wheel-0028": {
     "schemaVersion": 3,
@@ -1553,7 +1661,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "호박색 죽음",
+    "descriptionKo": "팀 유일: 장비자가 입히는 기본 피해가 20/25/30/35%, 부여하는 힘이 6/8/10/12% 증가한다. 장비자의 명령 카드를 사용한 후 장비자 공격력 11/14/17/20%의 임시 힘을 얻으며, 매 턴 최대 5회 발동된다.",
+    "infoKrId": "wheel_amber_death",
+    "infoKrImage": "images/client_art/wheel/wheel_amber_death-c50f6b9be8.webp"
   },
   "wheel-0029": {
     "schemaVersion": 3,
@@ -1603,7 +1715,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "광란의 세계 끝에서",
+    "descriptionKo": "팀 유일: 장비자의 「광기 폭발」과 「추격」이 주는 기본 피해가 30/40/50/60% 증가한다. 이번 턴에 임의의 각성체가 「타격」을 사용한 후, 장비자의 「타격」이 주는 피해가 장비자 공격력의 13/17/21/25%만큼 임시로 증가하며, 매 턴 최대 8회 발동한다.",
+    "infoKrId": "wheel_doomsday_rampage",
+    "infoKrImage": "images/client_art/wheel/wheel_doomsday_rampage-4e51ee3635.webp"
   },
   "wheel-0030": {
     "schemaVersion": 3,
@@ -1663,7 +1779,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "돌고 도는 춤사위",
+    "descriptionKo": "팀 유일: 장비자의 능동 피해가 장비자 공격력 11/14/17/20%만큼 증가한다. 장비자가 명령 카드를 1장 사용하거나 버릴 때마다, 무작위 적에게 장비자 공격력 7.5/9/10.5/12%만큼 중독을 부여한다. 초차원 턴 종료 후, 55/70/85/100% 확률로 모든 적의 중독을 발동시킨다.",
+    "infoKrId": "wheel_turn_and_turn",
+    "infoKrImage": "images/client_art/wheel/wheel_turn_and_turn-9fc15417d0.webp"
   },
   "wheel-0031": {
     "schemaVersion": 3,
@@ -1726,7 +1846,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "가장 소중한 수집품",
+    "descriptionKo": "팀 유일: 적을 처치할 때마다 검은 인장 2개를 획득한다. 장비자가 적을 처치한 후, 현재 탐색에서 장비자의 크리티컬 피해가 영구적으로 4/6/8/10% 증가하며, 최대 5회 중첩된다. 장비자가 워프 효과를 발동할 때마다, 해당 턴 동안 장비자가 입히는 최종 피해가 2/3/4/5% 증가하며, 최대 3회 중첩된다.",
+    "infoKrId": "wheel_favorite_collection",
+    "infoKrImage": "images/client_art/wheel/wheel_favorite_collection-b095c73f8f.webp"
   },
   "wheel-0032": {
     "schemaVersion": 3,
@@ -1776,7 +1900,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "속박된 노래",
+    "descriptionKo": "팀 유일: 탐색 시작 시 '영감' 1장과 장비자의 '타격'을 덱에 추가한다. 장비자의 '타격' 기본 피해가 15/20/25/30% 증가하며, 사용 후 55/70/85/100% 확률로 카드 1장을 뽑는다. 이 효과는 턴당 최대 1회 발동한다. 현재 영역이 \"초차원\"이고 현재 턴이 초차원 턴일 경우, '타격'은 '영감' 1장을 손패에 추가한다. 해당 턴에 최대 1회 발동한다.",
+    "infoKrId": "wheel_bound_song",
+    "infoKrImage": "images/client_art/wheel/wheel_bound_song-4a265f3b6b.webp"
   },
   "wheel-0033": {
     "schemaVersion": 3,
@@ -1846,7 +1974,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "여왕의 계율",
+    "descriptionKo": "팀 유일: 장비자가 얻는 반격이 13/17/21/25% 증가한다. 장비자가 카드를 사용하면 장비자의 방어력 5/6/7/8%만큼 반격을 획득하며, 매 턴 최대 2회 적용된다. 장비자의 카드가 초차원 공간에 들어가면, 장비자는 6/8/10/12 광기를 획득한다. 광기 폭발을 사용한 후, 모든 적이 장비자의 방어력 9/11/13/15%에 해당하는 임시 힘을 잃는다.",
+    "infoKrId": "wheel_queens_precepts",
+    "infoKrImage": "images/client_art/wheel/wheel_queens_precepts-1434f76034.webp"
   },
   "wheel-0034": {
     "schemaVersion": 3,
@@ -1895,7 +2027,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "끝나지 않는 계산",
+    "descriptionKo": "팀 유일: 장비자가 생성하는 광기가 9/11/13/15% 증가한다. 장비자가 광기 폭발을 사용한 후, 140/160/180/200 은열쇠 에너지를 획득한다.",
+    "infoKrId": "wheel_never_ending_calculation",
+    "infoKrImage": "images/client_art/wheel/wheel_never_ending_calculation-3d53543fa3.webp"
   },
   "wheel-0035": {
     "schemaVersion": 3,
@@ -1948,7 +2084,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "시첩의 끝구절",
+    "descriptionKo": "팀 유일: 장비자 명령 카드의 크리티컬 확률, 크리티컬 피해, 방어막, HP 회복, 광기, 힘이 11/14/17/20% 증가한다. 현재 영역이 \"초차원\"일 경우, 소멸 발동 시 110/140/170/200 은열쇠 에너지를 획득한다. 초차원 턴 진입 후, 이 턴 동안 은열쇠 효과가 2회 발동한다.",
+    "infoKrId": "wheel_last_poem",
+    "infoKrImage": "images/client_art/wheel/wheel_last_poem-769651da04.webp"
   },
   "wheel-0036": {
     "schemaVersion": 3,
@@ -1988,7 +2128,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "길 없는 길",
+    "descriptionKo": "팀 유일: 장비자가 능동 피해를 입힌 후, 15/20/25/30% 확률로 장비자의 명령 카드 1장을 뽑고 그 카드의 산출력 소모를 1 감소시킨다. 이 효과는 1턴에 1번만 적용된다.",
+    "infoKrId": "wheel_pathless_path",
+    "infoKrImage": "images/client_art/wheel/wheel_pathless_path-7e1ff6d821.webp"
   },
   "wheel-0037": {
     "schemaVersion": 3,
@@ -2040,7 +2184,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "노심융해",
+    "descriptionKo": "팀 유일: 장비자의 '타격'의 기본 피해가 25% 증가하고, '방어'의 기본 방어막이 25% 증가한다. 장비자의 '타격' 사용 시 장비자 공격력 6/9/12/15%의 임시 힘을 획득하며, 장비자의 '방어' 사용 시 장비자 방어력 2/3/4/5%의 임시 경계를 획득한다. 현재 영역이 \"초차원\"일 경우, 초차원 턴 진입 시 임시 힘과 임시 경계를 추가로 1회 획득한다.",
+    "infoKrId": "wheel_core_meltdown",
+    "infoKrImage": "images/client_art/wheel/wheel_core_meltdown-93fe8fcd39.webp"
   },
   "wheel-0038": {
     "schemaVersion": 3,
@@ -2099,7 +2247,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "환희의 마법 공연",
+    "descriptionKo": "팀 유일: 장비자가 광기 폭발을 사용한 뒤, 3/4/5/6 광기와 35/40/45/50 은열쇠 에너지를 획득한다. 손패 4장마다 1회씩 반복된다. 현재 영역이 \"초차원\"일 경우, 장비자의 카드가 초차원 공간에 들어가면 장비자 공격력 6/8/10/12%의 임시 힘을 획득한다. 매 턴 최대 2회 발동된다.",
+    "infoKrId": "wheel_magical_performance",
+    "infoKrImage": "images/client_art/wheel/wheel_magical_performance-ecc729abe9.webp"
   },
   "wheel-0039": {
     "schemaVersion": 3,
@@ -2160,7 +2312,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "견딜 수 없는 자유",
+    "descriptionKo": "팀 유일: 손패 상한이 2 증가하고, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 장비자의 방어막 및 기본 피해가 9/11/13/15% 증가한다. 초차원 턴에 진입 시, 장비자가 35/50/65/80 광기를 획득한다. 소멸 발동 시 모든 각성체의 임시 크리티컬 피해가 13/17/21/25% 증가한다. 이 효과는 3턴의 쿨타임이 존재한다.",
+    "infoKrId": "wheel_intolerable_freedom",
+    "infoKrImage": "images/client_art/wheel/wheel_intolerable_freedom-05449ab26b.webp"
   },
   "wheel-0040": {
     "schemaVersion": 3,
@@ -2221,7 +2377,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "영원한 진혼곡",
+    "descriptionKo": "팀 유일: 탐색 시작 시, 파괴가 부여된 '은열쇠 새벽빛' 1장을 드로우 덱에 섞는다. 은열쇠 발동 시 장비자의 크리티컬 피해가 2/3/4/5% 증가한다. 장비자가 능동 피해를 입힐 경우, 장비자의 은열쇠 충전의 50/60/70/80%에 해당하는 은열쇠 에너지를 획득하고, 임시 크리티컬 확률이 5/6/7/8% 증가한다. 이 효과는 매 턴 최대 5회까지 발동한다.",
+    "infoKrId": "wheel_eternal_requiem",
+    "infoKrImage": "images/client_art/wheel/wheel_eternal_requiem-c4d031e9d9.webp"
   },
   "wheel-0041": {
     "schemaVersion": 3,
@@ -2289,7 +2449,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "숨겨진 고통",
+    "descriptionKo": "팀 유일: 장비자 광기 폭발로 인한 기본 피해가 35/40/45/50% 증가하고, 은열쇠 충전이 15/20/25/30% 증가한다. 초차원 턴에 진입 시, 모든 각성체가 11/14/17/20 광기를 획득한다. 소멸 발동 시 장비자는 11/14/17/20 광기를 획득한다.",
+    "infoKrId": "wheel_hidden_pain",
+    "infoKrImage": "images/client_art/wheel/wheel_hidden_pain-2614d324e4.webp"
   },
   "wheel-0042": {
     "schemaVersion": 3,
@@ -2339,7 +2503,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "왜곡된 기사의 서사시",
+    "descriptionKo": "팀 유일: 장비자가 카드를 사용해 입히는 기본 피해와 크리티컬 피해가 20/25/30/35% 증가한다. 턴 시작 시와 장비자가 광기 폭발을 발동한 후 '심장의 불' 1스택을 얻고, 장비자가 이번 턴에 명령 카드를 사용 시 '심장의 불' 1스택을 소모하여 최종 피해와 방어막이 9/11/13/15% 증가한다. 초차원 턴에서 이 효과는 '신성한 불꽃'을 얻는 효과로 변경되고, 효과가 두 배가 된다.",
+    "infoKrId": "wheel_twisted_knight_poem",
+    "infoKrImage": "images/client_art/wheel/wheel_twisted_knight_poem-3d8c64f882.webp"
   },
   "wheel-0043": {
     "schemaVersion": 3,
@@ -2376,7 +2544,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "파트너 특훈",
+    "descriptionKo": "팀 유일: 은열쇠 발동 후, 장비자의 크리티컬 확률이 임시로 20/25/30/35% 증가한다.",
+    "infoKrId": "wheel_training_partner",
+    "infoKrImage": "images/client_art/wheel/wheel_training_partner-0980db7c85.webp"
   },
   "wheel-0044": {
     "schemaVersion": 3,
@@ -2412,7 +2584,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "개강일",
+    "descriptionKo": "팀 유일: '융식 흔적'과 '재의 유적'이 새로고침된 후, 장비자는 35/40/45/50 광기를 획득한다.",
+    "infoKrId": "wheel_firstday_of_school",
+    "infoKrImage": "images/client_art/wheel/wheel_firstday_of_school-a07c879681.webp"
   },
   "wheel-0045": {
     "schemaVersion": 3,
@@ -2446,7 +2622,11 @@
     "lore": "\"O you who walk in lifelong penance, may this gift warm your soul, may the Father's love soothe your agony, and bring you sweet, peaceful dreams.\"\n\nThe silver-frosted night neared its end, and the candlelight flickered low.\nFor the first time in a long while, Salvador set aside the heavy stone tablets.\nHe exchanged his solemn, austere robes for a warm, crimson-velvet outfit.\nIn preparation for the coming Solstice Passage, he had visited Daffodil's shop to prepare holiday surprises for the students of Mythag.\n\n\"This is the last gift box...\"\nSalvador settled quietly onto an old chair in a corner of the campus.\nExhaustion finally overtook him, and he unconsciously drifted into a deep slumber.\nIt was a sweet dream.\nThe gift box at his feet mysteriously opened—four gingerbread girls leaped out, their frosting-dotted eyes shining brightly.\nThe scents of cinnamon and clove whirled in a circle in the cold air.\nThat fragrance stirred long-buried memories.\nHe found himself once more in the cathedral cloisters of his childhood, the melting toffee on his tongue sending quiet signals of sweetness.\nAll the blessings once tainted by suffering and plague now quietly awakened, twirling softly to the rhythm of this sugary waltz.\n\nMeanwhile, four sneaky little figures crept toward the sleeping Salvador.\n\"Master... will Master think we are naughty...?\"\n\"Hehe... Aurita's getting so, so curious! Hurry, open it! One, two... wow, so many gingerbread cookies!\"\n\"You, you said your name out loud...! What if... people are gonna hate us...!\"\n\"Then we can just push it on Brown! We're good girls! Didn't do anything!\"\n\nSalvador heard the little gingerbread girls chattering, and felt one of them hop onto his lap, the distinct scent of cinnamon brushing against his wrinkled hand.\nHe realized with a gentle jolt that these were not the phantom sweets of his dream, but the mischievous children of reality.\nHe could easily imagine their happy, glowing faces as they snuck open the gift box.\nFor this moment of beauty, happiness, and peace, he was willing to bear any pain.\n\n\"Oh... my beard, are they tying it to my hair?\"\n\nSalvador pretended to remain fast asleep, allowing the children to continue their joyful \"secret mission.\"",
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "상자 속 천진난만",
+    "descriptionKo": "팀 유일: '융흔'에서 '각인'을 처음 구매하거나 '회색빛 유적지'에서 할인 상품을 처음 구매하는데 필요한 블랙 프린트의 비용이 70/80/90/100% 확률로 0이 됩니다. (탐색당 1회)",
+    "infoKrId": "wheel_fun_in_box",
+    "infoKrImage": "images/client_art/wheel/wheel_fun_in_box-de55a58f43.webp"
   },
   "wheel-0046": {
     "schemaVersion": 3,
@@ -2484,7 +2664,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "카운트다운 순간",
+    "descriptionKo": "팀 고유: 탐험이 시작된 후, 1장의 '카운트다운:5'를 덱에 추가합니다. '카운트다운:5'부터 '카운트다운:1'까지는 사용 후 카드 1장을 뽑고 다음 단계 카드를 버림 패에 넣습니다. '카운트 다운:0' 발동 시 3장의 카드를 뽑고 3 포인트의 산출력을 얻으며, 40/60/80/100% 확률로 '카운트다운:5'를 버림 패에 넣습니다. 모든 '카운트다운' 카드에 파괴가 부여되며, '카운트 다운:0'에는 유지가 부여됩니다.",
+    "infoKrId": "wheel_countdown_moment",
+    "infoKrImage": "images/client_art/wheel/wheel_countdown_moment-2808b70c16.webp"
   },
   "wheel-0047": {
     "schemaVersion": 3,
@@ -2530,7 +2714,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "도박의 지혜",
+    "descriptionKo": "팀 유일: 탐험이 시작된 후, 1장의 \"대박의 지혜\"를 드로우 덱에 섞습니다. \"대박의 지혜\": 1 산출력을 소모합니다. 손에 있는 모든 명령카드를 무작위로 드로우 덱에 섞으며, 섞인 명령카드는 다음에 사용할 때 13/17/21/25% 확률로 1번 추가로 발동합니다. 또한, 1장의 명령 카드를 섞을 떄마다 모든 각성체가 2점의 광기를 얻습니다. 유지, 소모, 고유",
+    "infoKrId": "wheel_wisdom_of_gamble",
+    "infoKrImage": "images/wheel_wisdom_of_gamble.png"
   },
   "wheel-0048": {
     "schemaVersion": 3,
@@ -2559,7 +2747,11 @@
     "lore": "A bouquet that has withered and dried from being left for too long.\nIt will never see its master return.",
     "isMythic": false,
     "isNWheel": true,
-    "hasCombatEffect": false
+    "hasCombatEffect": false,
+    "nameKo": "아직 보내지 않은 꽃",
+    "descriptionKo": "장착한 각성체가 각성체 「라모나」일 경우, 스테이지 완료 시 획득하는 동조율이 50% 증가한다.",
+    "infoKrId": "wheel_unsent_flowers",
+    "infoKrImage": "images/client_art/wheel_thumb/wheel_unsent_flowers.webp"
   },
   "wheel-0049": {
     "schemaVersion": 3,
@@ -2588,7 +2780,11 @@
     "lore": "In a loop that cannot be recorded, Ramona: Timeworn steps over the flowerbed behind the clock tower.\nOut of the corner of her eye, she catches sight of the rose garden, where clusters of vibrant flowers are blooming fiercely.\nAfter a rare moment of pause, she casts aside all unnecessary thoughts and continues her journey to the final battlefield.\nThe mud splashes onto the crimson petals, quickly devoured by the dark D-Slime, leaving only a proud silhouette in the wind.",
     "isMythic": false,
     "isNWheel": true,
-    "hasCombatEffect": false
+    "hasCombatEffect": false,
+    "nameKo": "진창을 밟고 있는 장미",
+    "descriptionKo": "장착한 각성체가 각성체 「순행·라모나」일 경우, 스테이지 완료 시 다른 각성체들이 획득하는 동조율이 50% 증가하지만, 자신은 동조율을 획득하지 않는다.",
+    "infoKrId": "wheel_rose_through_the_mud",
+    "infoKrImage": "images/client_art/wheel_thumb/wheel_rose_through_the_mud.webp"
   },
   "wheel-0050": {
     "schemaVersion": 3,
@@ -2646,7 +2842,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "신왕의 찬송가",
+    "descriptionKo": "팀 유일: 전투 시작 시 장비자는 25/30/35/40 광기를 획득한다. 다른 각성체가 광기 폭발을 사용할 때마다, 장비자는 3/4/5/6 광기를 획득한다. 현재 영역이 \"심해\"일 경우, 장비자가 광기 폭발을 사용한 후, 공격력의 2/3/4/5%만큼의 촉수 피해를 획득한다.",
+    "infoKrId": "wheel_hymn_of_godking",
+    "infoKrImage": "images/client_art/wheel/wheel_hymn_of_godking-d78c55b0dc.webp"
   },
   "wheel-0051": {
     "schemaVersion": 3,
@@ -2717,7 +2917,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "은밀한 탄생",
+    "descriptionKo": "팀 유일: 장비자가 생성하는 방어막이 9/11/13/15% 증가하고, 방어막을 생성할 때 모든 아군이 5/6/7/8%의 임시 크리티컬 확률과 장비자 은열쇠 충전량의 90/110/130/150%만큼 은열쇠 충전량을 획득한다. 이 효과는 매 턴 최대 2회까지 적용된다. 현재 영역이 \"심해\"일 경우, 촉수 1개가 공격할 때마다 장비자가 1 광기를 획득하며, 매 턴 최대 4/6/8/10점까지 획득 가능하다.",
+    "infoKrId": "wheel_secret_birth",
+    "infoKrImage": "images/client_art/wheel/wheel_secret_birth-9b3777b731.webp"
   },
   "wheel-0052": {
     "schemaVersion": 3,
@@ -2758,7 +2962,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "폭우 속에서",
+    "descriptionKo": "팀 유일: 장비자의 '타격'이 55/70/85/100% 확률로 1 산출력을 획득하고 모든 적의 중독 10%를 발동시킨다. 현재 영역이 \"심해\"일 경우, 이 효과가 발동할 때 촉수 1개가 1회 공격한다. 이 효과는 1턴에 1번만 적용된다.",
+    "infoKrId": "wheel_in_the_hard_rain",
+    "infoKrImage": "images/client_art/wheel/wheel_in_the_hard_rain-63ed4c83d2.webp"
   },
   "wheel-0053": {
     "schemaVersion": 3,
@@ -2832,7 +3040,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "상처받은 지느러미",
+    "descriptionKo": "팀 유일: 장비자가 생성하는 방어막과 HP 회복이 장비자 체력의 2.5/3/3.5/4%만큼 증가한다. 장비자가 생성하는 반격이 9/11/13/15% 증가하며, '방어'를 사용할 때 장비자 방어력의 11/14/17/20%만큼 반격을 획득한다. 전투 시작 후, 장비자 체력의 6/8/10/12%만큼의 힘을 획득한다. 현재 영역이 \"심해\"일 경우, 동일한 양의 촉수 피해를 추가로 획득한다.",
+    "infoKrId": "wheel_fin_of_pain",
+    "infoKrImage": "images/client_art/wheel/wheel_fin_of_pain-098db6e516.webp"
   },
   "wheel-0054": {
     "schemaVersion": 3,
@@ -2903,7 +3115,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "바다의 꿈",
+    "descriptionKo": "팀 유일: 장비자가 카드를 사용한 후, 장비자는 1 광기를 획득한다. 전투 시작 시, 장비자의 공격력 6/7/8/9%의 힘을 획득한다. 현재 영역이 \"심해\"일 경우, 추가로 3/4/5/6%만큼 촉수 피해가 증가한다. 이후 매 턴 시작 시, 장비자의 공격력 2.1/2.4/2.7/3%의 힘을 획득한다. 현재 영역이 \"심해\"일 경우, 추가로 1.1/1.4/1.7/2%만큼 촉수 피해가 증가한다.",
+    "infoKrId": "wheel_dream_of_ocean",
+    "infoKrImage": "images/client_art/wheel/wheel_dream_of_ocean-dd161e8039.webp"
   },
   "wheel-0055": {
     "schemaVersion": 3,
@@ -2953,7 +3169,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "거인의 검",
+    "descriptionKo": "팀 유일: 장비자가 광기 폭발을 사용한 후, 그 턴의 장비자 크리티컬 피해가 30/40/50/60% 증가한다. 또한 손패에 있는 모든 장비자의 카드는 20/25/30/35% 확률로 그 턴 동안 산출력 소모가 1 감소한다.",
+    "infoKrId": "wheel_sword_of_giant",
+    "infoKrImage": "images/client_art/wheel/wheel_sword_of_giant-54e131d077.webp"
   },
   "wheel-0056": {
     "schemaVersion": 3,
@@ -3014,7 +3234,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "신앙의 힘",
+    "descriptionKo": "팀 유일: 장비자가 유발하는 광기가 7/8/9/10%, 유발하는 중독이 9/11/13/15% 증가한다. 장비자가 능동 피해를 입힌 후, 모든 각성체의 임시 크리티컬 피해가 장비자의 기초 크리티컬 피해 11/14/17/20%만큼 증가하며, 매 턴 최대 1회 발동한다. 현재 영역이 \"심해\"일 경우, 전투 시작 시 촉수 상한과 촉수 개수가 1 증가한다.",
+    "infoKrId": "wheel_power_of_faith",
+    "infoKrImage": "images/client_art/wheel/wheel_power_of_faith-4abc392185.webp"
   },
   "wheel-0057": {
     "schemaVersion": 3,
@@ -3063,7 +3287,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "산호 여인의 죽음",
+    "descriptionKo": "팀 유일: 장비자의 카드를 사용한 후, 장비자 방어력의 6/8/10/12%에 해당하는 방어막을 획득하며, 촉수 1개마다 방어막이 장비자 방어력의 1.5/2/2.5/3%만큼 증가한다. 이 효과는 1턴에 1번만 적용된다.",
+    "infoKrId": "wheel_death_of_coral_woman",
+    "infoKrImage": "images/client_art/wheel/wheel_death_of_coral_woman-eadc43ba74.webp"
   },
   "wheel-0058": {
     "schemaVersion": 3,
@@ -3112,7 +3340,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "인도하는 돛",
+    "descriptionKo": "팀 유일: 장비자의 HP 회복이 4/6/8/10% 증가한다. 광기 폭발 사용 후, 다음 턴 시작 시 잃은 HP의 4/6/8/10%를 회복한다.",
+    "infoKrId": "wheel_sail_that_guides",
+    "infoKrImage": "images/client_art/wheel/wheel_sail_that_guides-575812cda5.webp"
   },
   "wheel-0059": {
     "schemaVersion": 3,
@@ -3174,7 +3406,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "성화 속 길잡이",
+    "descriptionKo": "팀 유일: 장비자의 광기 폭발로 생성되는 방어막이 15/20/25/30% 증가한다. 광기 폭발 후, 모든 각성체의 임시 크리티컬 피해가 11/14/17/20% 증가하고, 촉수 1개당 추가로 1% 증가한다. 각 탐색 중 처음으로 죽음 저항이 발동한 후, 다음 턴 시작 시 최대 HP의 25%를 회복한다.",
+    "infoKrId": "wheel_guide_in_the_torch",
+    "infoKrImage": "images/client_art/wheel/wheel_guide_in_the_torch-dc3362e95a.webp"
   },
   "wheel-0060": {
     "schemaVersion": 3,
@@ -3234,7 +3470,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "먼 곳의 에덴",
+    "descriptionKo": "팀 유일: 전투 시작 시 13/17/21/25%의 기본 광기에 해당하는 광기를 획득한다. 장비자의 광기 폭발 최종 피해가 기본 광기의 11/14/17/20%만큼 증가한다. 「몰아치는 파도」 자세로 전환할 때 현재 영역 숙련의 20/25/30/35%에 해당하는 임시 영역 숙련을 획득하며, 3턴의 쿨타임이 존재한다.",
+    "infoKrId": "wheel_eden",
+    "infoKrImage": "images/wheel_eden.png"
   },
   "wheel-0061": {
     "schemaVersion": 3,
@@ -3268,7 +3508,11 @@
     "lore": "All things become mine.",
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "폭식",
+    "descriptionKo": "팀 유일: 일반 전투 종료 후, 각인 포기를 선택하고 최대 HP를 11/14/17/20% 증가시킬 수 있다. 이 효과는 최대 2회 적용된다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_gluttony",
+    "infoKrImage": "images/client_art/wheel/wheel_gluttony-87c54c2262.webp"
   },
   "wheel-0062": {
     "schemaVersion": 3,
@@ -3304,7 +3548,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "광란",
+    "descriptionKo": "팀 유일: 융식 흔적의 유물 칸이 3개로 증가하며, 그 중 하나는 저주받은 유물이다. 저주받은 유물을 구매하면 9/11/13/15개의 검은 인장을 획득한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_berserk",
+    "infoKrImage": "images/client_art/wheel/wheel_berserk-b5fea67486.webp"
   },
   "wheel-0063": {
     "schemaVersion": 3,
@@ -3341,7 +3589,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "총애",
+    "descriptionKo": "팀 유일: 탐색 시작 후, 모든 각성체가 11/14/17/20점 광기를 획득한다. 보스 전투 시작 후, 카드를 2장 뽑는다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_favor",
+    "infoKrImage": "images/client_art/wheel/wheel_favor-d3c58dc7d0.webp"
   },
   "wheel-0064": {
     "schemaVersion": 3,
@@ -3374,7 +3626,11 @@
     "lore": "After a great many years of amassing tremendous power, we hereby declare—",
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "발현",
+    "descriptionKo": "팀 유일: 융식 흔적의 새로고침 횟수 +1, 새로고침 가격이 검은 인장 2/3/4/5개만큼 감소한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_manifestation",
+    "infoKrImage": "images/client_art/wheel/wheel_manifestation-24da7c734e.webp"
   },
   "wheel-0065": {
     "schemaVersion": 3,
@@ -3407,7 +3663,11 @@
     "lore": "Call its name: Erexis.",
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "환각",
+    "descriptionKo": "팀 유일: 융식 흔적에서 각성체 소환 가격이 검은 인장 9/11/13/15개만큼 감소, 장비자의 영지 각성은 고유를 획득한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_illusion",
+    "infoKrImage": "images/client_art/wheel/wheel_illusion-42f5588550.webp"
   },
   "wheel-0066": {
     "schemaVersion": 3,
@@ -3443,7 +3703,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "밀담",
+    "descriptionKo": "팀 유일: 전투 종료 후, 광기가 가장 낮은 각성체가 35/40/45/50점 광기를 획득한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_secret_talk",
+    "infoKrImage": "images/client_art/wheel/wheel_secret_talk-37c03ba743.webp"
   },
   "wheel-0067": {
     "schemaVersion": 3,
@@ -3482,7 +3746,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "희망",
+    "descriptionKo": "팀 유일: 새로운 칸을 지날 때마다 잃은 HP의 2/3/4/5%를 회복한다. 응급 영지체를 사용한 후, 모든 각성체의 크리티컬 확률과 크리티컬 피해가 100% 증가한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_hope",
+    "infoKrImage": "images/client_art/wheel/wheel_hope-d4a417aac5.webp"
   },
   "wheel-0068": {
     "schemaVersion": 3,
@@ -3519,7 +3787,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "계시",
+    "descriptionKo": "팀 유일: 탐색 시작 후 400/600/800/1000포인트 은열쇠 에너지를 획득한다. 보스 전투 시작 후, 2점 산출력을 획득한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_revelation",
+    "infoKrImage": "images/client_art/wheel/wheel_revelation-4dd5252d7a.webp"
   },
   "wheel-0069": {
     "schemaVersion": 3,
@@ -3556,7 +3828,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "징벌",
+    "descriptionKo": "팀 유일: 보스 전투 시작 후 최대 50개의 검은 인장을 소모하고, 검은 인장 1개당 죽음 저항 2/3/4/5%를 획득한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_judge",
+    "infoKrImage": "images/client_art/wheel/wheel_judge-1a917b8693.webp"
   },
   "wheel-0070": {
     "schemaVersion": 3,
@@ -3590,7 +3866,11 @@
     "lore": "Immortal. Eternal.",
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "축복",
+    "descriptionKo": "팀 유일: 일반 전투 종료 후 선택 가능한 각인 수가 4개로 증가하며, 장비자의 카드 각인이 15/20/25/30% 확률로 고급 각인으로 업그레이드된다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_bless",
+    "infoKrImage": "images/client_art/wheel/wheel_bless-d8bb942e45.webp"
   },
   "wheel-0071": {
     "schemaVersion": 3,
@@ -3626,7 +3906,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "활성",
+    "descriptionKo": "팀 유일: 연락 지점에서 추가 선택지 제공: 최대 3장의 증상 카드를 제거하고 11/14/17/20개의 검은 인장을 획득한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_active",
+    "infoKrImage": "images/wheel_active.png"
   },
   "wheel-0072": {
     "schemaVersion": 3,
@@ -3662,7 +3946,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "추방",
+    "descriptionKo": "팀 유일: 융식 흔적의 카드 판매에서 증상 카드를 판매할 수 있으며, 증상 카드를 판매한 후 13/17/21/25개의 검은 인장을 획득한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_kicked",
+    "infoKrImage": "images/client_art/wheel/wheel_kicked-5d020fdd40.webp"
   },
   "wheel-0073": {
     "schemaVersion": 3,
@@ -3699,7 +3987,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "흡입",
+    "descriptionKo": "팀 유일: 연락 지점의 회복량이 22/28/34/40% 증가하며, HP 회복 후 '영감' 2장을 덱에 추가한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_sucking",
+    "infoKrImage": "images/client_art/wheel/wheel_sucking-77f1f49168.webp"
   },
   "wheel-0074": {
     "schemaVersion": 3,
@@ -3735,7 +4027,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "숙성",
+    "descriptionKo": "팀 유일: 전투 종료 후 400/600/800/1000포인트 은열쇠 에너지를 획득한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_aging",
+    "infoKrImage": "images/client_art/wheel/wheel_aging-e30fae563d.webp"
   },
   "wheel-0076": {
     "schemaVersion": 3,
@@ -3773,7 +4069,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "통찰",
+    "descriptionKo": "팀 유일: 탐색 중 시야 +1, 맵의 시야가 전부 열린 후 검은 인장 15/20/25/30개를 획득한다. 보스 전투 시작 시, 모든 적에게 1턴 허약과 취약을 부여한다. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_insight",
+    "infoKrImage": "images/client_art/wheel/wheel_insight-e82162eefd.webp"
   },
   "wheel-0077": {
     "schemaVersion": 3,
@@ -3809,7 +4109,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "책임의 무게",
+    "descriptionKo": "팀 유일: 장비자가 광기 폭발을 사용한 후, 모든 아군이 2/3/4/5 광기를 획득한다.",
+    "infoKrId": "wheel_heavy_of_duty",
+    "infoKrImage": "images/client_art/wheel/wheel_heavy_of_duty-e8a89a87d8.webp"
   },
   "wheel-0078": {
     "schemaVersion": 3,
@@ -3845,7 +4149,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "정신 집중",
+    "descriptionKo": "팀 유일: 은열쇠 발동 후, 장비자는 9/11/13/15 광기를 획득한다.",
+    "infoKrId": "wheel_channeling",
+    "infoKrImage": "images/client_art/wheel/wheel_channeling-ff87c0874a.webp"
   },
   "wheel-0079": {
     "schemaVersion": 3,
@@ -3893,7 +4201,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "고통의 저주",
+    "descriptionKo": "팀 유일: 장비자가 입히는 중독이 6/8/10/12% 증가한다. '타격'이 대상 적에게 공격력 9/11/13/15%만큼의 중독을 부여한다. 이 효과는 턴당 최대 3회 발동된다.",
+    "infoKrId": "wheel_pain_curse",
+    "infoKrImage": "images/client_art/wheel/wheel_pain_curse-b67e195874.webp"
   },
   "wheel-0080": {
     "schemaVersion": 3,
@@ -3931,7 +4243,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "절단과 상처",
+    "descriptionKo": "팀 유일: 장비자의 '타격'은 목표 적이 장비자 공격력 6/8/10/12%만큼의 임시 힘을 잃게 한다. 이 효과는 턴당 최대 3회 발동된다.",
+    "infoKrId": "wheel_cut_and_hurt",
+    "infoKrImage": "images/client_art/wheel/wheel_cut_and_hurt-4a1e2c7d03.webp"
   },
   "wheel-0081": {
     "schemaVersion": 3,
@@ -3990,7 +4306,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "밤의 그림자 속에서",
+    "descriptionKo": "팀 유일: 장비자가 입히는 반격이 6/8/10/12% 증가한다. '방어'가 장비자 방어력 15/20/25/30%만큼의 임시 반격을 획득하게 하며, 보스 전투에서는 3배의 임시 반격을 획득한다. 죽음 저항 발동 후, 모든 적에게 보유한 반격 수치의 40/60/80/100%만큼 고정 피해를 입힌다.",
+    "infoKrId": "wheel_int_the_nightshadow",
+    "infoKrImage": "images/client_art/wheel/wheel_int_the_nightshadow-67aea07a44.webp"
   },
   "wheel-0082": {
     "schemaVersion": 3,
@@ -4028,7 +4348,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "모험 가방",
+    "descriptionKo": "팀 유일: 장비자의 '방어'를 발동한 후, 장비자의 공격력 9/12/15/18%만큼의 임시 힘을 획득한다.",
+    "infoKrId": "wheel_adventure_bag",
+    "infoKrImage": "images/client_art/wheel/wheel_adventure_bag-16342b2ff3.webp"
   },
   "wheel-0083": {
     "schemaVersion": 3,
@@ -4065,7 +4389,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "죽음의 해부",
+    "descriptionKo": "팀 유일: 장비자가 적을 처치한 후 11/14/17/20 광기와 1% 크리티컬 피해를 획득한다. 이 효과는 전체 탐색 동안 유효하다.",
+    "infoKrId": "wheel_dessection_of_death",
+    "infoKrImage": "images/client_art/wheel/wheel_dessection_of_death-83f2de1a9a.webp"
   },
   "wheel-0084": {
     "schemaVersion": 3,
@@ -4102,7 +4430,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "나의 소중한 친구에게",
+    "descriptionKo": "팀 유일: 장비자가 광기 폭발을 사용한 후, 이 턴 모든 아군의 크리티컬 확률이 13/17/21/25% 증가한다.",
+    "infoKrId": "wheel_dear_my_friend",
+    "infoKrImage": "images/client_art/wheel/wheel_dear_my_friend-9bceccbea6.webp"
   },
   "wheel-0085": {
     "schemaVersion": 3,
@@ -4138,7 +4470,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "기억증후군",
+    "descriptionKo": "팀 유일: 증상 카드를 1장 사용할 때마다 장비자는 9/10/11/12 광기를 획득한다. 이 효과는 한 턴에 2번까지 발동할 수 있다. 장비자가 명령 카드를 1장 사용한 후, 1 광기를 획득한다.",
+    "infoKrId": "wheel_memory_syndrom",
+    "infoKrImage": "images/client_art/wheel/wheel_memory_syndrom-091af9e031.webp"
   },
   "wheel-0086": {
     "schemaVersion": 3,
@@ -4175,7 +4511,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "마음의 장벽",
+    "descriptionKo": "팀 유일: 장비자가 광기 폭발을 사용한 후, 장비자의 방어력 16/19/22/25%만큼의 방어막을 획득한다.",
+    "infoKrId": "wheel_mind_wall",
+    "infoKrImage": "images/client_art/wheel/wheel_mind_wall-acdfa7066d.webp"
   },
   "wheel-0087": {
     "schemaVersion": 3,
@@ -4212,7 +4552,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "임계점",
+    "descriptionKo": "팀 유일: 장비자가 능동 피해를 입혔을 때 크리티컬 확률이 4/6/8/10% 증가하고, 크리티컬을 발동한 후 이 효과로 얻은 크리티컬 확률은 사라진다.",
+    "infoKrId": "wheel_critical_point",
+    "infoKrImage": "images/client_art/wheel/wheel_critical_point-23580963f3.webp"
   },
   "wheel-0088": {
     "schemaVersion": 3,
@@ -4260,7 +4604,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "귀족의 지팡이",
+    "descriptionKo": "팀 유일: 장비자의 광기 폭발 기본 피해가 15/20/25/30% 증가하고, 방어막과 HP 회복이 9/11/13/15% 증가한다.",
+    "infoKrId": "wheel_lords_cane",
+    "infoKrImage": "images/client_art/wheel/wheel_lords_cane-35605b607c.webp"
   },
   "wheel-0089": {
     "schemaVersion": 3,
@@ -4308,7 +4656,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "정보가 곧 생명",
+    "descriptionKo": "팀 유일: 장비자 명령 카드의 기본 피해가 15/20/25/30% 증가하고, 방어막과 HP 회복이 9/11/13/15% 증가한다.",
+    "infoKrId": "wheel_info_is_life",
+    "infoKrImage": "images/client_art/wheel/wheel_info_is_life-d01b3a0bc0.webp"
   },
   "wheel-0090": {
     "schemaVersion": 3,
@@ -4344,7 +4696,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "모임의 순간",
+    "descriptionKo": "팀 유일: 장비자의 카드를 1장 사용할 때마다 20/30/40/50 은열쇠 에너지를 획득한다. 이 효과는 한 턴에 최대 3번 적용된다.",
+    "infoKrId": "wheel_meeting_moment",
+    "infoKrImage": "images/client_art/wheel/wheel_meeting_moment-d30100c13c.webp"
   },
   "wheel-0091": {
     "schemaVersion": 3,
@@ -4382,7 +4738,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "존재하지 않는 곳",
+    "descriptionKo": "팀 유일: 탐색 시작 시 장비자의 '방어' 1장을 덱에 추가하고, 장비자의 '방어' 방어막이 22/28/34/40% 증가한다.",
+    "infoKrId": "wheel_non-existent",
+    "infoKrImage": "images/client_art/wheel/wheel_non-existent-fc02545c2c.webp"
   },
   "wheel-0092": {
     "schemaVersion": 3,
@@ -4419,7 +4779,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "망각의 손",
+    "descriptionKo": "팀 유일: 탐색 시작 시 장비자의 '타격' 1장을 덱에 추가하고, 장비자의 '타격' 기본 피해가 22/28/34/40% 증가한다.",
+    "infoKrId": "wheel_hand_of_forget",
+    "infoKrImage": "images/client_art/wheel/wheel_hand_of_forget-660814e103.webp"
   },
   "wheel-0093": {
     "schemaVersion": 3,
@@ -4472,7 +4836,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "35mm의 마법",
+    "descriptionKo": "팀 유일: 장비자의 방어막과 중독 피해가 4/6/8/10% 증가한다. 죽음 저항이 발동할 때마다, 모든 각성체의 임시 크리티컬 확률과 크리티컬 피해가 9/11/13/15% 증가한다. 장착자가 「릴리」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「이야기의 마법」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_magic_of_35mm",
+    "infoKrImage": "images/client_art/wheel/wheel_magic_of_35mm-2f9abc9aa0.webp"
   },
   "wheel-0094": {
     "schemaVersion": 3,
@@ -4523,7 +4891,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "이살라우의 주시",
+    "descriptionKo": "팀 유일: 장비자의 방어막과 반격이 4/6/8/10% 증가한다. 공격을 받을 때마다 70/80/90/100% 확률로 모든 각성체에게 1 광기를 부여한다. 장착자가 「완다」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「불타는 군연」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_isallu_eye",
+    "infoKrImage": "images/client_art/wheel/wheel_isallu_eye-4d1ca26444.webp"
   },
   "wheel-0095": {
     "schemaVersion": 3,
@@ -4567,7 +4939,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "거울 속의 사람",
+    "descriptionKo": "팀 유일: 턴 종료 시, 장비자는 5 광기를 획득한다. 능동 또는 촉수 피해를 받을 때, 다음 턴 시작 시 받은 피해의 1.5/2/2.5/3%만큼 방어막을 획득한다. 현재 영역이 \"혈육\"일 경우, 지연 방어막을 획득하지 않고 대신 받은 피해의 1.5/2/2.5/3%만큼 회복량을 핏빛 용광로에 축적한다. 장착자가 「살바도르」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「영혼의 목자」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_man_in_mirror",
+    "infoKrImage": "images/client_art/wheel/wheel_man_in_mirror-1793445ba3.webp"
   },
   "wheel-0096": {
     "schemaVersion": 3,
@@ -4616,7 +4992,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "은빛 물고기의 결심",
+    "descriptionKo": "팀 유일: 탐색 시작 후, 장비자는 은대구 인격 상태에 진입한다. 장비자가 광기 폭발을 사용한 후 은대구 인격과 고양이 인격 사이에서 전환된다. 은대구 인격: 장비자가 능동 피해를 입힌 후 25/30/35/40 은열쇠 에너지를 획득한다. 고양이 인격: 장비자가 능동 피해를 입힌 후, 장비자의 임시 크리티컬 피해가 1/2/3/4% 증가한다. 이 두 효과는 매 턴 합계 최대 5회 발동 가능하다. 장착자가 「24」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「다중 치유」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_silver_fish",
+    "infoKrImage": "images/client_art/wheel/wheel_silver_fish-5939cf50d2.webp"
   },
   "wheel-0097": {
     "schemaVersion": 3,
@@ -4666,7 +5046,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "설산이 녹을 때까지",
+    "descriptionKo": "팀 유일: 장비자가 입히는 기본 피해가 9/11/13/15% 증가한다. 전투 시작 시, 장비자는 25스택의 '빙설'을 획득하며, 장비자가 카드를 사용하면 2 광기를 획득하고 1스택을 제거한다. '빙설'이 모두 제거된 뒤, 장비자는 11/14/17/20% 크리티컬 확률을 획득한다. 장착자가 「혈쇄·히로」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「설산이 녹아내릴 때」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_until_snowmt_melt",
+    "infoKrImage": "images/client_art/wheel/wheel_until_snowmt_melt-6d03721333.webp"
   },
   "wheel-0098": {
     "schemaVersion": 3,
@@ -4716,7 +5100,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "심연의 부름",
+    "descriptionKo": "팀 유일: 전투 시작 후, 장비자 공격력 5/6/7/8%의 힘을 획득한다. 현재 영역이 \"심해\"일 경우, 장비자의 공격력 5/6/7/8%만큼 촉수 피해가 증가한다. 장착자가 「미리암」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「심연의 제물」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_call_of_abyss",
+    "infoKrImage": "images/client_art/wheel/wheel_call_of_abyss-1530e45212.webp"
   },
   "wheel-0099": {
     "schemaVersion": 3,
@@ -4765,7 +5153,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "작별의 키스",
+    "descriptionKo": "팀 유일: 장비자가 광기 폭발을 사용한 후, 공격력의 1.5/2/2.5/3%만큼 힘을 획득한다. 현재 영역이 \"혈육\"일 경우, 광기 폭발 발동 시 배아 융합이 4/6/8/10% 증가한다. 장착자가 「타이스」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「욕해번파」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_goodbye_kiss",
+    "infoKrImage": "images/client_art/wheel/wheel_goodbye_kiss-4f50c112fe.webp"
   },
   "wheel-0100": {
     "schemaVersion": 3,
@@ -4806,7 +5198,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "지난날의 꽃과 시",
+    "descriptionKo": "팀 유일: 전투 시작 시 장비자의 명령 카드를 1장 뽑으며, 40/60/80/100% 확률로 그 산출력 소모가 1 감소한다. 죽음 저항이 발동할 때마다 해당 효과는 1회 반복된다. 장착자가 「오를라」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「봄에 쇠락하기 전에」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_flowers_and_poems",
+    "infoKrImage": "images/client_art/wheel/wheel_flowers_and_poems-abf3552b4d.webp"
   },
   "wheel-0101": {
     "schemaVersion": 3,
@@ -4846,7 +5242,11 @@
     "lore": "It slithers through the vast chaos, only occasionally casting a fleeting glance at the beings crawling in the world.\n\nThose who catch its eye, like Sorel, are offered \"Contract terms\" that are hard to refuse. \nThose coarse and tedious, it strips of their flesh, leaving behind an eye that can no longer weep.\nThese eyes are also known as \"the favoured ones.\" \n\nThey flicker in and out in the cave, filled with both hope and despair, awaiting His Summon.\nYet a thousand years pass, ten thousand years pass, the favoured ones remain forgotten in the shadows.\n\n\"Then... you must have been left behind for some reason. What is your mission?\" \n\"We are waiting.\" \n\"Waiting for what?\" \n\"Just waiting.\" \n\"Will it cause pain?\" \n\"On the contrary. The love of the adult fills us entirely. Because that's the only thing we can do.\" \n\"Only by understanding this can one become a true believer.\"",
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "무수한 총애의 시선",
+    "descriptionKo": "팀 유일: 장비자가 입히는 피해가 장비자의 공격력 6/8/10/12%만큼 증가한다. 팀에 혈육 각성체가 있을 경우, 장비자가 포식을 발동할 때마다 장비자가 입히는 피해가 장비자 공격력 0.03%(소수점 올림)만큼 추가로 증가한다. 이 추가 효과는 전투 종료 시 제거된다. 장착자가 「소렐」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「장미와 책」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_million_eyes",
+    "infoKrImage": "images/client_art/wheel/wheel_million_eyes-e55ad9b269.webp"
   },
   "wheel-0102": {
     "schemaVersion": 3,
@@ -4908,7 +5308,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "빙하 아래에 잠든",
+    "descriptionKo": "팀 유일: 장비자가 생성하는 방어막이 4/6/8/10 증가한다. 은열쇠 발동 후, 모든 각성체가 4/6/8/10%의 임시 크리티컬 확률과 크리티컬 피해를 획득하지만, 최대 HP의 3%에 해당하는 희생이 추가된다. 현재 영역이 \"심해\"일 경우, 은열쇠 발동 후 장비자 공격력의 1.5/2/2.5/3%만큼 촉수 피해가 증가한다. 장착자가 「머피」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「별무리 제자리」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_sleep_under_iceburg",
+    "infoKrImage": "images/client_art/wheel/wheel_sleep_under_iceburg-2a88ba190b.webp"
   },
   "wheel-0103": {
     "schemaVersion": 3,
@@ -4967,7 +5371,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "운명의 룰렛",
+    "descriptionKo": "팀 유일: 장비자의 크리티컬 확률이 5/6/7/8% 증가한다. 장비자가 적을 처치한 뒤 3/4/5/6개의 검은 인장을 획득하며, 탐색 중 최대 3회까지 발동할 수 있다. 3회 발동 후, 이번 탐색에서 장비자의 크리티컬 확률이 영구적으로 3/4/5/6% 증가한다. 장착자가 「라이커」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「명탐정 수첩」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_roullet_of_destiny",
+    "infoKrImage": "images/client_art/wheel/wheel_roullet_of_destiny-11141966bb.webp"
   },
   "wheel-0104": {
     "schemaVersion": 3,
@@ -5006,7 +5414,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "진리의 문",
+    "descriptionKo": "팀 유일: 전투 시작 후, 장비자의 은열쇠 충전량 200/300/400/500%에 해당하는 은열쇠 에너지를 획득한다. 매 전투에서 처음 은열쇠를 발동한 뒤, 이 효과를 다시 발동한다. 장착자가 「타비」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「만상 게이트웨이」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_door_of_truth",
+    "infoKrImage": "images/client_art/wheel/wheel_door_of_truth-4224292acf.webp"
   },
   "wheel-0105": {
     "schemaVersion": 3,
@@ -5049,7 +5461,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "끝없는 연주",
+    "descriptionKo": "팀 유일: 턴 종료 시 장비자는 5 광기를 얻는다. 장비자가 광기 폭발을 사용한 후, 장비자가 이번 턴에 사용하는 다음 명령 카드의 크리티컬 확률, 크리티컬 피해, 방어막, HP 회복이 11/14/17/20% 증가한다. 장착자가 「하멜른」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「무형 교향곡」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_never_stop_show",
+    "infoKrImage": "images/client_art/wheel/wheel_never_stop_show-7649e87b36.webp"
   },
   "wheel-0106": {
     "schemaVersion": 3,
@@ -5088,7 +5504,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "목동의 지팡이",
+    "descriptionKo": "팀 유일: 전투 시작 시, 장비자는 장비자의 광기 회복 70/80/90/100%만큼의 광기를 획득한다. 장비자가 각 전투에서 처음 광기 폭발을 사용한 후, 해당 효과가 한 번 더 발동된다.",
+    "infoKrId": "wheel_stick_of_shepered",
+    "infoKrImage": "images/client_art/wheel/wheel_stick_of_shepered-35a31eb867.webp"
   },
   "wheel-0107": {
     "schemaVersion": 3,
@@ -5128,7 +5548,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "청석 왕좌",
+    "descriptionKo": "팀 유일: 전투 시작 시, 드로우 덱에서 산출력 소모가 3 이상인 장비자의 모든 명령 카드에 \"불멸의 지배\" 효과를 부여한다: 이 카드는 유지 효과를 가지며, 사용 후 모든 각성체의 임시 크리티컬 확률이 4/6/8/10% 증가하고 \"불멸의 지배\"가 제거된다. 현재 영역이 \"심해\"일 경우, \"불멸의 지배\"가 제거된 후 1점 산출력을 획득한다. 장착자가 「투루」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「신왕 부활」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_blue_stone_seat",
+    "infoKrImage": "images/client_art/wheel/wheel_blue_stone_seat-55881b1212.webp"
   },
   "wheel-0109": {
     "schemaVersion": 3,
@@ -5174,7 +5598,11 @@
     "lore": "Only the quietly dying are worth savoring.\nThe living struggle, and struggle makes the taste bitter.\n\nWhen the platter arrives, the heart at its center is still faintly warm, its surface rising slightly as if mid-beat.\nTwo eyes gaze up from the side, their pupils boiled docile—milky white, preserving a final instant of shock.\n\nHe lifts the knife, then pauses.\n\nThe soul inside still screams.\nA poet's heart, steeped in sickness and relief, yet tangled with one last regret.\nHe sets the blade down.\nFolds his hands.\nListens.\n\nTo truly honor this dish, he must wait.\n\nWait for the obsession in the meat to unravel.\nWait for the poet's last memories to soften into aroma—ink and herbs, a lover's trembling breath, the shyness of dawn.\n\nHe inhales deeply.\nThe air hums with stories.\n\nUnder the whispering tree, he sits, patient as a grave.\nThe fruit will fall when it is ripe.",
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "진미",
+    "descriptionKo": "팀 유일: 장비자가 입히는 기본 피해가 9/11/13/15% 증가한다. 현재 영역이 \"혈육\"일 경우, 장비자가 적을 처치할 때 장비자의 공격력 8/12/16/20%만큼 핏빛 용광로를 축적한다.",
+    "infoKrId": "wheel_great_dish",
+    "infoKrImage": "images/client_art/wheel/wheel_great_dish-92ccccd9e2.webp"
   },
   "wheel-0110": {
     "schemaVersion": 3,
@@ -5222,7 +5650,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "마녀의 모자",
+    "descriptionKo": "팀 유일: 장비자가 각 턴에 사용하는 첫 번째 명령 카드가 주는 기본 피해가 30/40/50/60% 증가한다. 만약 그 카드가 초차원 공간에 진입하면, 장비자는 5/6/7/8 광기를 획득한다.",
+    "infoKrId": "wheel_hat_of_witch",
+    "infoKrImage": "images/client_art/wheel/wheel_hat_of_witch-8c0bcf0983.webp"
   },
   "wheel-0111": {
     "schemaVersion": 3,
@@ -5262,7 +5694,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "푸른 고리 독소",
+    "descriptionKo": "팀 유일: 장착자의 은열쇠 충전, 광기 폭발로 발생하는 최종 피해 및 방어막이 5/6/7/8% 증가합니다. 장착자가 「탄망·머피」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「신탄의 제례」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_blue_ring_poison",
+    "infoKrImage": "images/client_art/wheel/wheel_blue_ring_poison-c155df6d0d.webp"
   },
   "wheel-0112": {
     "schemaVersion": 3,
@@ -5311,7 +5747,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "고독한 깃털",
+    "descriptionKo": "팀 유일: 장비자가 생성하는 방어막이 6/8/10/12% 증가한다. 턴 종료 시 장비자 방어력 4/6/8/10%만큼의 방어막을 획득하고, 매 턴 방어력이 2% 증가한다. 장착자가 「카스토르」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「미러 죄수」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_alone_feather",
+    "infoKrImage": "images/client_art/wheel/wheel_alone_feather-c0348f627c.webp"
   },
   "wheel-0113": {
     "schemaVersion": 3,
@@ -5350,7 +5790,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "성자의 얼굴",
+    "descriptionKo": "팀 유일: 초차원 턴에 장비자는 '심장의 불' 3스택을 얻고, 장비자가 그 턴 명령 카드를 사용할 때 1스택을 소모하여 최종 피해와 방어막을 9/11/13/15% 증가시킨다. 장착자가 「폴룩스」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「극야의 종야」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_holy_face",
+    "infoKrImage": "images/client_art/wheel/wheel_holy_face-01cbfa6251.webp"
   },
   "wheel-0114": {
     "schemaVersion": 3,
@@ -5390,7 +5834,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "바다의 길잡이",
+    "descriptionKo": "팀 유일: 전투 시작 시 장비자의 방어력 15/20/25/30%만큼의 방어막을 획득한다. 죽음 저항 발동 후, 다음 턴 시작 시 이 효과가 다시 발동된다. 장착자가 「코퍼산트」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「폭우 속에서 흔들리며」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_guide_sea",
+    "infoKrImage": "images/client_art/wheel/wheel_guide_sea-3c5e4b80f2.webp"
   },
   "wheel-0115": {
     "schemaVersion": 3,
@@ -5430,7 +5878,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "갈망의 붓",
+    "descriptionKo": "팀 유일: 장비자가 광기 폭발을 발동한 후 1개의 \"공창\"을 획득한다. 이번 턴 다른 각성체의 광기 폭발은 \"공창\"을 소모할 수 있으며, 소모 후 이번 광기 폭발의 크리티컬 확률이 13/17/21/25% 증가한다. 또한 \"공창\"을 소모한 각성체는 장비자의 광기 회복 13/17/21/25%만큼 광기를 획득한다.",
+    "infoKrId": "wheel_brush_of_yearning",
+    "infoKrImage": "images/client_art/wheel/wheel_brush_of_yearning-09058d1962.webp"
   },
   "wheel-0116": {
     "schemaVersion": 3,
@@ -5479,7 +5931,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "임박한 태양",
+    "descriptionKo": "팀 유일: 장비자가 입히는 기본 피해가 9/11/13/15% 증가한다. 장비자의 명령 카드를 5장 사용한 후, 장비자는 11/14/17/20%의 임시 크리티컬 확률을 획득한다. 이 효과는 매 턴 1회만 발동된다. 장착자가 「카티구라」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「강림하는 무수한 빛」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_comming_sun",
+    "infoKrImage": "images/client_art/wheel/wheel_comming_sun-700f069a0b.webp"
   },
   "wheel-0117": {
     "schemaVersion": 3,
@@ -5518,7 +5974,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "이성의 등불",
+    "descriptionKo": "팀 유일: 매 턴 첫 번째 키령을 해제한 후 55/70/85/100% 확률로 장비자의 '타격' 카드를 뽑습니다. 장착자가 「무셰트」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「안개 경계의 번제」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_light_of_intellect",
+    "infoKrImage": "images/client_art/wheel/wheel_light_of_intellect-5ba8cba819.webp"
   },
   "wheel-0118": {
     "schemaVersion": 3,
@@ -5567,7 +6027,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "백합의 미끼",
+    "descriptionKo": "팀 유일 : 장비자가 초래하는 고정 중독과 발동 중독 효과가 4/6/8/10% 증가합니다. 장비자가 매 턴 처음으로 '공명'을 발동할 때 4/6/8/10의 광기를 획득합니다. 장착자가 「서」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「해성의 옛이야기」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_otori_lily",
+    "infoKrImage": "images/wheel_otori_lily.png"
   },
   "wheel-0119": {
     "schemaVersion": 3,
@@ -5606,7 +6070,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "갇힌 발광",
+    "descriptionKo": "팀 유일 : \"몰아치는 파도\"자세로 전환할 떄 현재 영역 숙련의 11/14/17/20%에 해당하는 임시 영역 숙련을 획득하며, 3턴 쿨다운. 장착자가 「모스」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「머스크스의 호출」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_stucked_madness",
+    "infoKrImage": "images/wheel_stucked_madness.png"
   },
   "wheel-0120": {
     "schemaVersion": 3,
@@ -5643,7 +6111,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "아쿠트의 봄",
+    "descriptionKo": "팀 유일: 턴 종료 시 장비자가 9/11/13/15 광기를 획득하며, 장비자의 은열쇠 충전과 동일한 은열쇠 에너지를 획득한다.",
+    "infoKrId": "wheel_spring_of_yakut",
+    "infoKrImage": "images/client_art/wheel/wheel_spring_of_yakut-a0f0259db4.webp"
   },
   "wheel-0121": {
     "schemaVersion": 3,
@@ -5693,7 +6165,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "태양의 추락",
+    "descriptionKo": "팀 유일: 장비자가 입히는 기본 피해, 중독 및 반격이 11/14/17/20% 증가하며, 크리티컬 확률과 크리티컬 피해가 11/14/17/20% 증가한다.",
+    "infoKrId": "wheel_falling_sun",
+    "infoKrImage": "images/client_art/wheel/wheel_falling_sun-c08f97de79.webp"
   },
   "wheel-0122": {
     "schemaVersion": 3,
@@ -5753,7 +6229,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "영혼의 탄생",
+    "descriptionKo": "팀 유일: 팀의 최대 HP가 10% 증가한다. 장비자의 HP 회복과 방어막이 4/6/8/10% 증가한다. 장비자가 '타격'을 사용한 후, 잃은 HP의 3/4/5/6%를 회복한다. 장비자가 '방어'를 사용한 후, 현재 HP의 3/4/5/6%에 해당하는 방어막을 획득한다. 이 두 효과는 매 턴 각각 최대 1회 발동된다.",
+    "infoKrId": "wheel_birth_of_soul",
+    "infoKrImage": "images/client_art/wheel/wheel_birth_of_soul-1370278007.webp"
   },
   "wheel-0123": {
     "schemaVersion": 3,
@@ -5801,7 +6281,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "극야와 새벽",
+    "descriptionKo": "팀 유일: 턴 종료 시 은열쇠 에너지를 125/150/175/200 획득한다. 죽음 저항 발동 시 은열쇠 에너지를 700/800/900/1000 획득한다. 응급 영지체 사용 시, 산출력 상한이 3 증가하고 매 턴 뽑는 카드 수가 3 증가한다.",
+    "infoKrId": "wheel_dusk_and_dawn",
+    "infoKrImage": "images/client_art/wheel/wheel_dusk_and_dawn-93ec4091e3.webp"
   },
   "wheel-0124": {
     "schemaVersion": 3,
@@ -5859,7 +6343,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "순은의 초심",
+    "descriptionKo": "팀 유일: 은열쇠 발동 후, 장비자의 공격력 1.5/2/2.5/3%의 힘과 방어력 6/9/12/15%의 방어막을 획득한다. 응급 영지체 사용 시, 턴 종료 시 모든 각성체가 15/20/25/30 광기를 획득한다.",
+    "infoKrId": "wheel_pure_silver_light",
+    "infoKrImage": "images/client_art/wheel/wheel_pure_silver_light-6715bed392.webp"
   },
   "wheel-0125": {
     "schemaVersion": 3,
@@ -5917,7 +6405,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "폐허로부터의 부활",
+    "descriptionKo": "팀 유일: 장비자가 광기 폭발을 발동한 뒤, 광기 폭발의 기본 피해가 7/8/9/10% 증가하고, 방어막과 HP 회복이 2/3/4/5% 증가한다. 최대 5회 중첩 가능. 탐색 완료 시 장비자가 얻는 동조율이 10/15/20/25% 증가한다.",
+    "infoKrId": "wheel_revive_from_ruins",
+    "infoKrImage": "images/client_art/wheel/wheel_revive_from_ruins-c5a3a3a788.webp"
   },
   "wheel-0126": {
     "schemaVersion": 3,
@@ -5954,7 +6446,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "다시 만날 거야",
+    "descriptionKo": "팀 유일: 촉수 태세를 변경하거나, 핏빛 용광로를 사용하거나, 소멸을 사용할 경우 장비자의 명령 카드 1장을 뽑는다. 이 효과에는 각각 3턴의 쿨타임이 있다. 탐험 완료 후, 모든 각성체가 얻는 동조율이 4/6/8/10% 증가한다.",
+    "infoKrId": "wheel_you_and_me_will_meet",
+    "infoKrImage": "images/client_art/wheel/wheel_you_and_me_will_meet-a1f15e250a.webp"
   },
   "wheel-0128": {
     "schemaVersion": 3,
@@ -6014,7 +6510,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "영원한 직조의 그물",
+    "descriptionKo": "파티 유일 : 장비자가 가하는 보호막이 13/17/21/25% 증가하고, 장비자가「추격」시 + 25/30/35/40% 임시 강화, 매턴 최대 5회 발동.「차원 이동」발동 시마다 장비자가 4/6/8/10포인트의 광기를 획득한다.",
+    "infoKrId": "wheel_web_of_ancient",
+    "infoKrImage": "images/wheel_web_of_ancient.png"
   },
   "wheel-0130": {
     "schemaVersion": 3,
@@ -6060,7 +6560,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "은밀한 오후 휴식 시간",
+    "descriptionKo": "파티 유일 : 탐색 시작 후,「은밀한 낮잠 시간」1장을 드로우 더미에 셔플.「은밀한 낮잠 시간」: 산출력 1 소모, 임시 크리티컬 피해 50/60/70/80%. 유지, 소모",
+    "infoKrId": "wheel_fontain",
+    "infoKrImage": "images/client_art/wheel/wheel_fontain-85e4b0b128.webp"
   },
   "wheel-0131": {
     "schemaVersion": 3,
@@ -6120,7 +6624,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "어둠 속의 안식",
+    "descriptionKo": "팀 유일: 손패 상한이 2 증가하고, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 장비자의 은열쇠 충전 및 광기 폭발로 인한 최종 피해, 방어막이 11/14/17/20% 증가한다. '고요한 바다' 태세로 전환 시 장비자가 15/20/25/30 광기를 획득하며, 3턴의 쿨타임이 존재한다. '몰아치는 파도' 태세로 전환 시 모든 적에게 강생 의식 4/6/8/10스택을 부여하며, 3턴의 쿨타임이 존재한다.",
+    "infoKrId": "wheel_peace_sleep_in_dark",
+    "infoKrImage": "images/client_art/wheel/wheel_peace_sleep_in_dark-c21d3141e6.webp"
   },
   "wheel-0132": {
     "schemaVersion": 3,
@@ -6170,7 +6678,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "숙명의 물레",
+    "descriptionKo": "파티 유일 : 장비자가 가하는 보호막이 4/6/8/10% 증가하고, 장비자가「추격」시 +9/11/13/15% 임시 강화, 매턴 최대 5회 발동 장착자가 「아라크네」라면, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「직조자의 자승자박」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_wheel_of_fate",
+    "infoKrImage": "images/wheel_wheel_of_fate.png"
   },
   "wheel-0136": {
     "schemaVersion": 3,
@@ -6206,7 +6718,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "탐욕",
+    "descriptionKo": "팀 유일: 탐색 시작 후, 15/20/25/30개의 검은 인장을 획득, 유물 상한 +2. [성신편] 스테이지에서는 효과가 \"장비자의 차원 영상 유물 등장 확률이 100%로 증가\"로 변경된다.",
+    "infoKrId": "wheel_greed",
+    "infoKrImage": "images/client_art/wheel/wheel_greed-a426c425b4.webp"
   },
   "wheel-0137": {
     "schemaVersion": 3,
@@ -6247,7 +6763,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "최면 진자",
+    "descriptionKo": "팀 유일: 장비자의 은열쇠 충전이 4/6/8/10% 증가한다. 첫 번째 전투 시작 후, 모든 적에게 1턴 허약과 취약을 부여한다.",
+    "infoKrId": "wheel_hypnotic_pendulum",
+    "infoKrImage": "images/client_art/wheel/wheel_hypnotic_pendulum-a15f7e6059.webp"
   },
   "wheel-0165": {
     "schemaVersion": 3,
@@ -6301,7 +6821,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "벚꽃 아래의 미혹",
+    "descriptionKo": "팀 유일: 탐색 시작 후「봄의 편지」1장을 생성하여 덱에 넣습니다. \n 「봄의 편지」: 산출력 1, 은열쇠 에너지 100/150/200/250을 획득하고, 사용 후 영구적으로 「만개한 벚꽃」으로 변화합니다. 유지. \n「만개한 벚꽃」 : 산출력 1, 은열쇠 에너지 200/300/400/500을 획득하고, 사용 후 영구적으로 「꽃가루 눈」으로 변화합니다. 유지. \n「꽃가루 눈」: 산출력 1, 은열쇠 에너지 300/450/600/750을 획득하고, 사용 후 영구적으로 「일기일회」로 변화합니다. 유지. \n 「일기일회」: 산출력 1, 이미 해제된 3개의 무작위 은열쇠중 1개를 선택하여 즉시 발동하며, 2회 적용됩니다. 사용 후 영구적으로 「봄의 편지」로 변화합니다. 유지.",
+    "infoKrId": "wheel_illusion_of_sakura",
+    "infoKrImage": "images/wheel_illusion_of_sakura.png"
   },
   "wheel-0166": {
     "schemaVersion": 3,
@@ -6340,7 +6864,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "별들에게",
+    "descriptionKo": "팀 유일: 장비자 자신, 명륜, 비밀 계약이 각각 1%의 검은 인장 드롭을 가질 때마다, 전투 종료 후 최대 HP의 0.15/0.2/0.25/0.3%만큼 회복됩니다. 매 턴 종료 시 해당 회복 효과가 30%씩 감소하며, 여러 번 독립적으로 계산됩니다.「잿빛 유적」에서「감지」를 사용한 후, 이번「재의 유적」새로고침은 검은 인장을 소모하지 않습니다.",
+    "infoKrId": "wheel_for_the_star",
+    "infoKrImage": "images/client_art/wheel/wheel_for_the_star-2035cb96ad.webp"
   },
   "wheel-0167": {
     "schemaVersion": 3,
@@ -6389,7 +6917,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "세상이 향기로 물들기를",
+    "descriptionKo": "팀 유일: 산출력 상한 +1, 동일한 유형의 효과는 중첩되지 않는다. 장비자의 기초 광기 10당 가하는 고정 침식이 2/3/4/5%씩 증가하며, 가하는 배아 융합이 0.9/1.1/1.3/1.5% 증가한다.",
+    "infoKrId": "wheel_saya_ssr",
+    "infoKrImage": "images/client_art/wheel/wheel_saya_ssr-807c7c5133.webp"
   },
   "wheel-0168": {
     "schemaVersion": 3,
@@ -6428,7 +6960,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "진흙 속의 동화",
+    "descriptionKo": "팀 유일: '핏빛 용광로'를 사용한 이후, 장비자가 기초 광기의 4/6/8/10%에 해당하는 광기를 획득하며, 쿨타임은 3턴입니다. 장착자가 「사야」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「뒤바뀐 신생」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_saya_sr",
+    "infoKrImage": "images/client_art/wheel/wheel_saya_sr-dff9ee6879.webp"
   },
   "wheel-0169": {
     "schemaVersion": 3,
@@ -6476,7 +7012,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "갈림길을 가리키는 나침반",
+    "descriptionKo": "팀 유일: 장착자의 힘 감소 효과가 9/11/13/15% 증가한다. 「노도」자세로 전환한 후 임시 치명타 피해가 증가하며, 증가량은 자신의 기초 크리티컬 피해의 9/11/13/15%에 해당한다. 재사용 대기 시간 3턴 장착자가 「폰토스」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「영원한 에뷔노스」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_pontos_sr",
+    "infoKrImage": "images/client_art/wheel/wheel_pontos_sr-95c64f953b.webp"
   },
   "wheel-0170": {
     "schemaVersion": 3,
@@ -6523,7 +7063,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "이상한 나라의 릴리",
+    "descriptionKo": "팀 유일: 탐색 시작 후, 「이상한 나라의 릴리」 1장을 덱에 추가. 「이상한 나라의 릴리」: 행동력 2 소모, 장비자가 광기 20/30/40/50과 「의식 간섭」 3스택 획득. 유지, 소모. 「의식 간섭」: 행동 불가. 턴 종료 시 의식 간섭 1층 제거. 모두 제거되면 각성체가 다음 1회 광기 폭발 발동 시 초월 폭발 발동으로 간주하며, 발동 시 이미 초월 폭발 상태라면 기초 광기 100% 반환으로 변경된다.",
+    "infoKrId": "wheel_alice_lily",
+    "infoKrImage": "images/client_art/wheel/wheel_alice_lily-63d8c0409a.webp"
   },
   "wheel-0171": {
     "schemaVersion": 3,
@@ -6572,7 +7116,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "살아있는 감옥",
+    "descriptionKo": "팀 유일: 장착자가 힘 감소 효과를 20/25/30/35%만큼 증가시킨다. 적을 1명 처치할 때마다 장착자의 이번 탐색 턴 종료 시 고정 회복되는 광기가 2점 증가하며, 최대 4/6/8/10회 중첩된다. \"성난 파도\"자세로 전환 시 임시 치명타 피해가 증가하며, 증가량은 자신의 치명타 피해의 20/25/30/35%에 해당한다. 재사용 대기 시간 3턴.",
+    "infoKrId": "wheel_living_prison",
+    "infoKrImage": "images/client_art/wheel/wheel_living_prison-4fc4c3d851.webp"
   },
   "wheel-0172": {
     "schemaVersion": 3,
@@ -6623,7 +7171,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "하늘의 추락",
+    "descriptionKo": "팀 유일: 장착자의 「타격」 크리티컬 피해가 30/45/60/75% 증가한다. 턴 종료 시 장착자의 다음 광기 폭발의 크리티컬 피해가 증가하며, 증가량은 장착자의 기초 광기의 11/14/17/20%에 해당한다. 최대 5회까지 중첩된다.",
+    "infoKrId": "wheel_lotan_cetarchon_ssr",
+    "infoKrImage": "images/client_art/wheel/wheel_lotan_cetarchon_ssr-a55300932f.webp"
   },
   "wheel-0173": {
     "schemaVersion": 3,
@@ -6663,7 +7215,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "불멸의 곯은 뼈",
+    "descriptionKo": "팀 유일: 장착자의 「타격」 크리티컬 피해가 20/30/40/50% 증가한다. 장착자가 「침식·로탄」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「리바이어던의 게임」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_lotan_cetarchon_sr",
+    "infoKrImage": "images/client_art/wheel/wheel_lotan_cetarchon_sr-3aad4df4af.webp"
   },
   "wheel-0174": {
     "schemaVersion": 3,
@@ -6724,7 +7280,11 @@
     "lore": "In the long eons of her vigil, Tawil once set foot upon a mortal realm.\nUnseen, she walked the fringes of the mortal world, quietly observing the deeds of every living thing.\n\nOn an ordinary nightfall, a dense sea of lights in the city's outskirts caught her eye.\nStage settings, songs and dances, vendors hawking pastries, children frolicking, idlers raising cups in hearty toasts. It was the very breath of life, a fleeting moment of respite.\nEnchanted, she could not help but take mortal form.\n\n\"Greetings. One sugar painting, please.\"\n\"Right away, miss. What shall I draw for you?\"\nTawil tilted her head gently. She only remembered to offer the unclaimed coins she had chanced upon, forgetting entirely that she could voice a wish of her own.\n\"If you can't decide, how about I draw one in your likeness? You're as beautiful as a goddess.\"\nTawil smiled and nodded. The vendor called out cheerfully, raised a ladle of melted sugar and began to paint.\n\n<Italic:Drip. Drip.>\nWhat fell upon the stone slab was not honey-colored syrup.\nBut rain—black rain.\nBlack ichor dripped from an unfathomable height, melting open a horrific rift across the sky.\n\nThen, Tawil began to fall upward.\nIt was the world that was sinking. The vendor's smile froze in her memory, then drowned along with all else in the black ocean. All reduced to a mere speck among countless dead stars, fading into a past forever beyond her reach.\nThis was the upheaval she had caused, and the retribution she was meant to bear.\nShe gazed into the distance, silent and still. She simply kept falling upward.\nFor this was the place she was meant to guard—the Silver Gate that \"transcends time and space\".\nHere she would keep watch, for all eternity.",
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "위를 향한 추락",
+    "descriptionKo": "팀 유일: 탐색 시작 후, '인세로의 내림' 1장을 생성하여 덱에 넣는다.\n\n인세로의 내림: 행동력 0 소모. 모든 적에게 장착자의 공격력 1500/2000/2500/3000% 및 대상 최대 HP의 0.4/0.6/0.8/1%만큼 침식 피해를 입히고, 다른 각성체의 명령 카드에 [인지 착란]을 부여한다. '위로 향한 추락' 1장을 생성하여 드로우 덱에 넣는다. 유지. 소모.\n\n위로 향한 추락: 행동력 3 소모. 광기 70/80/90/100을 획득한다. 모든 카드의 [인지 착란] 효과를 제거한다. 유지. 준비. 소모.",
+    "infoKrId": "wheel_falling_upward",
+    "infoKrImage": "images/wheel_falling_upward.png"
   },
   "wheel-0175": {
     "schemaVersion": 3,
@@ -6765,7 +7325,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "달콤한 열매의 낭설",
+    "descriptionKo": "팀 유일: 장착자의 광기 폭발로 생성되는 기본 방어막이 22/28/34/40% 증가한다. 장착자가 [허약]을 부여하는 명령 카드를 사용한 후, 다음 명령 카드가 생성하는 기본 방어막이 22/28/34/40% 증가한다. [진홍빛 용광로] 사용 시 장착자의 행동력 소모가 가장 높은 스킬 카드 1장을 드로우하고, 배아 융합이 22/28/34/40% 증가한다. 이 효과는 3턴의 쿨타임이 있다.",
+    "infoKrId": "wheel_caraboo_ssr",
+    "infoKrImage": "images/client_art/wheel/wheel_caraboo_ssr-16573d04e5.webp"
   },
   "wheel-0176": {
     "schemaVersion": 3,
@@ -6805,7 +7369,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "평온한 진실",
+    "descriptionKo": "팀 유일: 장착자가 「허약」을 부여하는 명령 카드를 사용한 후, 다음 명령 카드가 생성하는 기본 방어막이 22/28/34/40% 증가한다. 장착자가 「카라부」라면 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「초승달과 깊은 눈」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_caraboo_sr",
+    "infoKrImage": "images/client_art/wheel/wheel_caraboo_sr-b6c5b16733.webp"
   },
   "wheel-0177": {
     "schemaVersion": 3,
@@ -6861,7 +7429,11 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "영혼의 동조",
+    "descriptionKo": "팀 유일: 탐색 시작 시, 「영혼의 동조」 1장을 생성하여 덱에 넣는다. 「영혼의 동조」: 행동력 소모 0, 사용 시 행동력을 1pt 회복한다. 보유: 장착자 체력의 3/4/5/6%에 해당하는 고정 HP 회복량과 고정 광기 1/2/3/4pt를 해당 카드에 적립한다. 해당 카드가 소멸되지 않았다면, 죽음을 1회 면역하고 적립된 모든 HP 회복량과 광기를 방출한 후, 카드를 소멸시킨다.",
+    "infoKrId": "wheel_soul_sync",
+    "infoKrImage": "images/client_art/wheel/wheel_soul_sync-8acb0a9df0.webp"
   },
   "wheel-0178": {
     "schemaVersion": 3,
@@ -6922,7 +7494,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "태양을 향한 피어남",
+    "descriptionKo": "파티 유일: 장착자의 「광기 폭발」로 생성되는 기본 방어막과 고정 힘이 15/20/25/30% 증가한다. 장착자의 「방어」로 생성되는 기본 방어막이 20/30/40/50% 증가한다. 장착자가 「방어」를 사용한 후 장착자 공격력의 2/3/4/5%만큼의 힘을 획득한다.",
+    "infoKrId": "wheel_GOgier_ssr",
+    "infoKrImage": "images/client_art/wheel/wheel_GOgier_ssr-4bb2879586.webp"
   },
   "wheel-0179": {
     "schemaVersion": 3,
@@ -6962,7 +7538,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "그림자처럼 따라붙는 과거",
+    "descriptionKo": "파티 유일: 장착자의 「광기 폭발」로 생성되는 기본 방어막과 고정 힘이 9/11/13/15% 증가한다. 장착자가 「서약·오지에」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「영광이 돌아오지 않는다면」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_GOgier_sr",
+    "infoKrImage": "images/client_art/wheel/wheel_GOgier_sr-947e2b5b2d.webp"
   },
   "wheel-0180": {
     "schemaVersion": 3,
@@ -7009,7 +7589,11 @@
     "lore": "O you who sleep in darkness, hear my call.\nThe world you once knew is besieged by a darkness called Oblivion. Silent chaos is devouring every trace of your existence.\nFrom the distant past, before land was born, to this very moment—\nthrough the three centuries and more since the Great Flood, the black tide has reached everywhere and spared nothing.\nIt washes over your soul, leaving shining drops of silver.\nThey are the light that guides the way.\nWe pray for your awakening, for your bond with those who lead the way.\nWe pray that the radiance of your soul may become the bedrock of civilization—a foundation that endures beyond darkness, unto immortality.\nMay the Silver Key guide us.",
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "어둠에서 어둠으로",
+    "descriptionKo": "팀 유일: 탐색 시작 후 「밤으로의 추락」 1장을 생성하여 드로우 덱에 넣는다. 「밤으로의 추락」: 행동력 3pt를 소모하고, 장착자가 고정 광기를 18/22/26/30pt 획득한다. 사용 후 「영성 진화」로 변화하여 패로 돌아온다. 보존. 소모. 예비 3. 「영성 진화」: 행동력 6pt를 소모하고, 장착자의 모든 「타격」을 드로우하며, 해당 카드들은 다음 사용 전까지 보존을 획득한다. 사용 후 「흑조 재생」으로 변화되어 패로 돌아온다. 보존. 소모. 예비 3. 「흑조 재생」: 행동력 9pt를 소모하고, 모든 각성체의 다음 「타격」이 1회 추가로 발동한다. 보존. 소모. 예비 3.",
+    "infoKrId": "wheel_dark_to_dark",
+    "infoKrImage": "images/client_art/wheel/wheel_dark_to_dark-11a21780de.webp"
   },
   "wheel-0181": {
     "schemaVersion": 3,
@@ -7072,7 +7656,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "선지자의 수수께끼",
+    "descriptionKo": "팀 유일: 장착자가 발생시키는 고정 침식 효과가 30/40/50/60% 증가하고, 광기 폭발로 발생하는 고정 HP 회복이 15/20/25/30% 증가한다. 장착자가 광기 폭발을 사용한 후 현재 영구 힘의 13/17/21/25%에 해당하는 임시 힘을 획득한다. 재사용 대기 시간 3턴.",
+    "infoKrId": "wheel_vivian_ssr",
+    "infoKrImage": "images/wheel_vivian_ssr_client.png"
   },
   "wheel-0182": {
     "schemaVersion": 3,
@@ -7124,7 +7712,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "그녀와 그녀의 나무 구멍",
+    "descriptionKo": "팀 유일: 장착자가 발생시키는 고정 침식 효과가 15/20/25/30% 증가하고, 광기 폭발로 발생하는 고정 HP 회복이 9/11/13/15% 증가한다. 장착자가 「비비안」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「아무도 살아남지 못한 밤」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_vivian_sr",
+    "infoKrImage": "images/client_art/wheel/wheel_vivian_sr-e81d452d2d.webp"
   },
   "wheel-0183": {
     "schemaVersion": 3,
@@ -7169,7 +7761,11 @@
     "lore": "Rain and night had wrapped themselves around the city of Londinium. A perfectly ordinary detective from the very bottom rung of the ladder knocked on the door of this room. He had been sent to investigate a suspect, yet in the blink of an eye, he found himself already sitting at the table.\n\nThe dim yellow lamp cast the shadow of an insect onto the wall, its feelers trembling.\n\n\"You know, Doctor, I didn't even want this assignment... but I came anyway. For myself, not for anyone else, damn them all... Yes, that must be it!\"\n\nGlittering dust drifted down through the lamplight like crumbs of a soul, or crumbs of a biscuit that had been dunked in far too much sugar.\n\n\"My boss told me this job would be easy—that pig! He always says that. Last time he said it, my partner died. The time before that, I got two ribs broken!\"\n\nThe butterfly fluttered up and down, dancing, because it longed to confess, longed to let go, longed to be free.\n\n\"Ha! I've interrogated so many suspects who swore they had their reasons. They complained to me, shouted at me, begged me to understand, but who understands my suffering? Doctor, I know you can work wonders. Please, just listen to me a little longer...\"\n\n<Italic:Snap.> Just as the butterfly reached the top of its flight, an invisible blade pierced its wings and made it eternal, frozen at its most beautiful moment. Titled <Italic:A Certain Man's Suffering>, it was a rare piece of art no collector would miss.\n\nClementine simply smiled and listened. The patient, who was still talking and showed no sign of stopping, had no idea that every thought buried deep in his heart, along with a few he had never actually had, was being squeezed out of him down to the very last drop.\n\nNor did he know that his twisted face and his dreadful howl were, at that very moment, being frozen in place, for the person across the table to admire and savor again and again.\n\n...\n\n\"What a delightful session. If any of your colleagues have similar troubles, do send them my way.\"\n\nThat day, Clementine's psychology practice gained a new and rather special butterfly specimen. It would not be the last. The lovingly crafted display cabinet still had plenty of room, enough for more, and more, and more...\n\nThe hunter sat at the table, eyes half-closed and contented. She meant to savor this particular pain for a good long while. She never had to lure anyone. People always delivered their honey-sweet feelings to her in person, and quite often forgot why they had come in the first place.\n\nThe rain kept falling, covering up a great many sounds that shouldn't have been there. But the crisp crack of an insect breaking out of its cocoon, and the hum that called out to chaos, always arrived right on time, weaving together high above the city into a symphony that belonged to her and her kind alone. Every specimen was a song about suffering.",
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "이마고의 진료실",
+    "descriptionKo": "팀 유일: 탐색 시작 후 「이마고의 진료실」을 1장 생성하여 덱에 넣는다.\n「이마고의 진료실」: 행동력을 3pt 소모하고, 이번 턴에 능동 또는 촉수 피해를 1회 받을 때마다 다음 턴 시작 시 장착자가 「경청 기록」을 1스택 획득하며, 1스택당 자신의 「명령 카드」가 「강화」를 4/6/8/10스택 보유한 것으로 간주하고, 이는 최대 5스택까지 중첩되며, 턴 종료 시 제거된다. 이번 탐색에서 「경청 기록」이 누적 5·10·15·20·25스택 획득 시, 「곤충 표본」 1장을 생성하여 덱에 영구히 넣는다. 소모. 예비 1.\n「곤충 표본」: 「원초의 기억」에서 3종을 발견하고, 1개를 선택하여 1회 적용되게 하며 임시 차용 사용으로는 간주하지 않는다. 보존. 소모.",
+    "infoKrId": "wheel_imago_clinic",
+    "infoKrImage": "images/wheel_imago_clinic.png"
   },
   "wheel-0184": {
     "schemaVersion": 3,
@@ -7209,7 +7805,11 @@
     "lore": "Mythag University Awakening Studies Department\nAwakener Off-Campus Activity Registration Archive No. ████\n\nActivity Category: Class B-█ (Non-Mission Accompanying Field Outing)\nApplication Basis: Mystia Treaty, Supplementary Provisions Art. ██ / University Charter §7.2\nApplicant: Keeper %player%\nAwakener Accompanied: Caecus\nTime: A.F. ███, █/█\nLocation: Royal Aquarium, Londinium\nLink Sync Rate: Stable throughout\nEmotional Fluctuation Grade: Class I (within normal range)\nPublic Exposure Risk: None\nCarried Items Review: Paper brochure ×1 (registered, no anomalies)\n\n—The following exceeds archival requirements. It consists of remarks the subject made unprompted on the return trip, retained here in full with the Awakener’s own consent.\n\n<Italic:(\"Leave it in. So you forgetful humans can’t come back later and pretend you never said it.\")>\n\n1. ...Four points, barely. Three for that whale skeleton... and one for the octopus that changed color. I’d assumed it would be a few tanks of herring and a couple of crabs missing their legs... it turned out to be rather large. Cross out what I just said. Don’t write it down.\n\n2. I did not press my face against the glass. You saw wrong! ...Fine. Perhaps I pressed it a little. Because it suddenly flushed purple-red... Uncle Ornn’s books say octopuses speak in color. It’s the tongue of the lesser sea-races, but it still beats your human yammering by a wide margin. What did it say? How should I know. I’m not an octopus!\n\n3. The workmanship on those fake corals is dreadful! Real coral looks nothing like that. It ought to be... it’s... In any case, it isn’t what the books describe. Don’t make that face. Someday I’ll take you to see the real ones, the finest coral in the deep. There’s no harm in looking at the fakes first.\n\n4. The brochure was forced on me. The human at the entrance was simply insufferable about it. Naturally I have no need for a human’s primer on marine life. I brought it back only to... to broaden Castor and his brother’s horizons.\n\n5. A tedious place like this, I... hmph. Seeing how pleased you were... next time it rains, it’s not like I can't come with you again.\n\nHandled by: Professor Sylvia ████ ✓\nReviewed and approved ／ Same-category applications hereafter granted\n\n\"Link stable. Subject’s mental health shows positive improvement relative to the previous assessment. Remarks section read. May be retained as is. —S\"",
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "다음 비 오는 날",
+    "descriptionKo": "파티 유일: 탐색 시작 후, 35/40/45/50점의 검은 인장을 획득하고, 「다음 비 오는 날」 1장을 생성하여 덱에 넣습니다.",
+    "infoKrId": "wheel_next_rainy_day",
+    "infoKrImage": "images/client_art/wheel_thumb/wheel_next_rainy_day.webp"
   },
   "wheel-0185": {
     "schemaVersion": 3,
@@ -7271,7 +7871,11 @@
     ],
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "잠들지 않는 소망",
+    "descriptionKo": "파티 유일: 최대 산출력 +1, 동일한 효과는 중첩되지 않는다. 장착자가 발생시키는 고정 피해가 20% 증가하고, 촉수에 명령하는 효과가 20% 증가한다. 촉수의 자동 공격으로 인한 피해 배율이 20% 증가한다.",
+    "infoKrId": "wheel_tulu_godking_ssr",
+    "infoKrImage": "images/client_art/wheel_thumb/wheel_tulu_godking_ssr.webp"
   },
   "wheel-0186": {
     "schemaVersion": 3,
@@ -7330,7 +7934,11 @@
     "lore": "A star chart hung before the Blue Stone Throne.\n\nIts golden tracks were far from neat. Some ran to the edge of the slate; some broke off halfway. Each time Lemuria collapsed, the stargazing priests recovered the old charts from whatever records survived, and carved the stars' present positions beside them.\n\nAfter one rebuilding, the chart brought to the Godking held a track that no one had carried on. The priest charged with watching it had died in the catastrophe. Those who came after searched the whole Valley of Stelae, and never found the last record he left.\n\n\"It's one star,\" said the Little Octopus. \"There are plenty more up there.\"\n\nThe Godking had it look at the broken line.\n\nLemuria had lost cities, roads, and more names than anyone could count. But as long as the chart remained, they could still follow the positions their forebears had left, and find the hour when the stars would meet again.\n\n\"This One needs to know where it went.\"\n\nIn the nights that followed, He watched that star Himself.\n\nThe sea hung high beneath the vault of the sky, and at times it hid the starlight. Then He would wait for the water to still, check the bearing, and add one more point to the slate.\n\nUntil one night, the newly carved points joined the old track at last.\n\nThe Little Octopus looked at it for a long while, and still thought it no different from any other star.\n\nBut the Godking remembered where it had broken off. He remembered, too, the people who never got to finish the chart.\n\nYears later, many more lines had been added. He watched the star tracks lengthen one by one, as if He could already see the night the stars would converge.\n\nWhen that night came, He would draw back the veil of the sky with His own hands. The names left on the stones, and the roads no one had finished walking, would all see daylight again, after that ancient and deathly silence.",
     "isMythic": false,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "불멸의 꿈",
+    "descriptionKo": "장착자의 촉수 지휘 효과가 9% 증가한다. 촉수 자동 공격의 피해 배율이 13% 증가한다. 장착자가 「신왕·툴루」일 경우, 조사로 획득하는 동조율이 10/15/20/25% 증가한다. 「미완의 나라를 향해」 이벤트 기간에는 해당 동조율 보너스 효과가 두 배가 된다.",
+    "infoKrId": "wheel_tulu_godking_sr",
+    "infoKrImage": "images/client_art/wheel_thumb/wheel_tulu_godking_sr.webp"
   },
   "wheel-0187": {
     "schemaVersion": 3,
@@ -7380,6 +7988,10 @@
     ],
     "isMythic": true,
     "isNWheel": false,
-    "hasCombatEffect": true
+    "hasCombatEffect": true,
+    "nameKo": "미답의 땅",
+    "descriptionKo": "장착자의 「영지 각성」을 사용하면 현재 턴 수에 따라 임시 치명타 피해를 획득합니다. 턴마다 7/8/9/10%. 장착자는 「은열쇠 각성」 후 소모한 은열쇠 에너지의 35/40/45/50%를 획득합니다.",
+    "infoKrId": "wheel_a_shore_unreached",
+    "infoKrImage": "images/client_art/wheel_thumb/wheel_a_shore_unreached.webp"
   }
 }

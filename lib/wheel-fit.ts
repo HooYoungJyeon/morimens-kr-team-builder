@@ -65,7 +65,8 @@ const MAINSTAT_PURPOSE: Record<string, WheelPurpose> = {
   SIGIL_YIELD: 'economy',
 }
 
-// Effect-text patterns, checked against descriptionTemplate.
+// English effect-text patterns, checked against descriptionTemplate. Used only
+// for a wheel with no Korean text (see TEXT_PURPOSE_KO below).
 const TEXT_PURPOSE: [RegExp, WheelPurpose][] = [
   // "Inflict Fixed Corrosion" is the 2.6.x wording for what used to read "deal fixed Corrosion DMG".
   [/Base DMG|Final DMG|Active DMG|DMG Amplification|deal .*DMG|Exalt DMG|Pursuit|Fixed \{?Corrosion/i, 'offense'],
@@ -84,10 +85,35 @@ const TEXT_PURPOSE: [RegExp, WheelPurpose][] = [
   [/Sigil|shop|stock/i, 'economy'],
 ]
 
+// Korean effect-text patterns, checked against descriptionKo (Morimens.Info.kr).
+// Korean is the primary source: Info.kr refreshes it daily, while the English
+// text is a frozen SKeyDB snapshot. On the 153 wheels both exist for, these
+// agree with the English patterns on 136; most of the rest are English misses
+// (e.g. "치명타" wording, HP heals phrased "HP의 N%를 회복").
+const TEXT_PURPOSE_KO: [RegExp, WheelPurpose][] = [
+  [/기본 피해|최종 피해|피해 증폭|피해를 .{0,6}입|능동 피해|광기 폭발.{0,10}피해|추격|고정 (부식|침식)|(부식|침식) 피해/, 'offense'],
+  [/크리티컬|치명타/, 'crit'],
+  [/힘/, 'str'],
+  [/방어막|실드|보호막/, 'shield'],
+  [/HP.{0,15}회복|회복량|치유/, 'heal'],
+  [/죽음 저항/, 'death_resist'],
+  [/은열쇠 (에너지|충전)/, 'keyflare'],
+  // "광기 폭발" is Exalt, a skill name, not Aliemus gain.
+  [/광기(?! 폭발)/, 'aliemus'],
+  // "드로우 덱/더미" is the draw pile; shuffling a card in is not card economy.
+  [/드로우(?! (덱|더미))|\d+장을? 뽑|카드를 뽑|산출력 소모|손패 (한도|상한)|버림 패|손패로/, 'card_economy'],
+  [/촉수/, 'tentacle'],
+  [/중독/, 'poison'],
+  [/반격/, 'counter'],
+  [/배아/, 'embryo'],
+  [/검은 인장|블랙 프린트|상점|재고|구매|할인/, 'economy'],
+]
+
 /** All purposes a wheel serves. Overrides > searchTags/text > mainstat. */
 export function deriveWheelPurposes(
   wheel: Pick<EnrichedWheel, 'id' | 'mainstatKey' | 'descriptionTemplate'> & {
     searchTags?: string[]
+    descriptionKo?: string
   },
   overrides?: WheelPurposeOverrides
 ): Set<WheelPurpose> {
@@ -99,8 +125,9 @@ export function deriveWheelPurposes(
     const p = TAG_PURPOSE[t]
     if (p) purposes.add(p)
   }
-  const desc = wheel.descriptionTemplate ?? ''
-  for (const [re, p] of TEXT_PURPOSE) {
+  const ko = wheel.descriptionKo?.trim()
+  const [rules, desc] = ko ? [TEXT_PURPOSE_KO, ko] : [TEXT_PURPOSE, wheel.descriptionTemplate ?? '']
+  for (const [re, p] of rules) {
     if (re.test(desc)) purposes.add(p)
   }
   if (purposes.size === 0) {
@@ -162,6 +189,7 @@ const SUPPORT_MAINSTATS = new Set([
 export function wheelFitScore(
   wheel: Pick<EnrichedWheel, 'id' | 'mainstatKey' | 'descriptionTemplate'> & {
     searchTags?: string[]
+    descriptionKo?: string
   },
   role: TeamRole | string | undefined,
   overrides?: WheelPurposeOverrides

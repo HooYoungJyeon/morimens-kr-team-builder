@@ -73,23 +73,75 @@ function pickBisVariant(awakenerId: string, role?: string): BisVariant | null {
 function recommendedWheelsFor(
   awakener: EnrichedAwakener,
   role?: string
-): { tier: WheelTier; wheelIds: string[] }[] {
+): { tier: WheelTier; wheelIds: string[]; substitute?: boolean }[] {
+  type Rec = { tier: WheelTier; wheelIds: string[]; substitute?: boolean }
   const bis = pickBisVariant(awakener.id, role)
-  if (bis && bis.wheels.length) {
-    return bis.wheels.map((w) => ({ tier: normTier(w.tier), wheelIds: [w.wheelId] }))
+  const base: Rec[] =
+    bis && bis.wheels.length
+      ? bis.wheels.map((w) => ({ tier: normTier(w.tier), wheelIds: [w.wheelId] }))
+      : (primaryVariant(awakener)?.recommendedWheels ?? []).map((r) => ({
+          tier: r.tier,
+          wheelIds: r.wheelIds,
+        }))
+  const kr = pickInfoKrVariant(awakener, role)?.recommendedWheels ?? []
+  if (!kr.length) return base
+  // The guide's main picks go first and its substitutes last. The tier sort
+  // downstream is stable, so within a tier Info.kr's main pick stays ahead of
+  // the BiS one, and the BiS alternates stay ahead of Info.kr's substitutes.
+  // Another character's signature wheel is left out of the Info.kr picks: real
+  // clears rarely follow those (Miriam's guide names Murphy's 어둠 속의 안식,
+  // while 36% of her clears wear her own 신앙의 힘 and 0% that), and taking one
+  // can strip its owner on the same lineup.
+  const wheels = getWheels()
+  const othersSignature = (id: string) => {
+    const owner = wheels[id]?.ownerAwakenerId
+    return !!owner && owner !== awakener.id
   }
-  const variant = primaryVariant(awakener)
-  return (variant?.recommendedWheels ?? []).map((r) => ({
-    tier: r.tier,
-    wheelIds: r.wheelIds,
-  }))
+  const seen = new Set<string>()
+  const out: Rec[] = []
+  const mains = kr.filter((r) => !r.substitute)
+  const subs = kr.filter((r) => r.substitute)
+  const fromKr = new Set<Rec>([...mains, ...subs])
+  for (const r of [...mains, ...base, ...subs] as Rec[]) {
+    const ids = r.wheelIds.filter((id) => !seen.has(id) && !(fromKr.has(r) && othersSignature(id)))
+    ids.forEach((id) => seen.add(id))
+    if (ids.length) out.push({ tier: r.tier, wheelIds: ids, ...(r.substitute ? { substitute: true } : {}) })
+  }
+  return out
 }
 
-// Recommended covenant ids for a unit, BiS-first.
+// Recommended covenant ids for a unit, BiS-first. Info.kr's covenant picks are
+// not merged in: tried both ahead of and behind BiS, and either way the
+// assigned covenants matched real D-Tide clears slightly worse.
 function recommendedCovenantsFor(awakener: EnrichedAwakener, role?: string): string[] {
   const bis = pickBisVariant(awakener.id, role)
   if (bis && bis.covenants.length) return bis.covenants.map((c) => c.covenantId)
   return primaryVariant(awakener)?.recommendedCovenantIds ?? []
+}
+
+/**
+ * The Info.kr setting (hand-curated from Korean community guides) that fits
+ * the role. Its wheel picks go ahead of the Mythag BiS tables because they
+ * match real D-Tide clears better: in season 75 its first wheel is among the
+ * three most-used wheels for 39 of 62 characters (BiS: 32), and across 42 test
+ * rosters the share of assigned wheels seen in real clears rose from 67% to
+ * 69% (mean usage share 7.5% to 8.4%). See docs/kr/character-db.md.
+ */
+const KR_DPS_LABEL = /딜/
+const KR_SUPPORT_LABEL = /탱|서폿|서포|힐|죽음 저항|죽저|은열쇠|셔틀|디버퍼|인장|영역 숙련/
+export function pickInfoKrVariant(
+  awakener: EnrichedAwakener,
+  role?: string
+): SkeyBuildVariant | null {
+  const builds = awakener.infoKrBuild?.builds ?? []
+  if (!builds.length) return null
+  if (builds.length === 1) return builds[0]
+  const wantsDps = !!role && /dps|carry/i.test(role)
+  const dps = builds.find((b) => KR_DPS_LABEL.test(b.label))
+  const sup = builds.find((b) => KR_SUPPORT_LABEL.test(b.label) && !KR_DPS_LABEL.test(b.label))
+  if (wantsDps && dps) return dps
+  if (!wantsDps && sup) return sup
+  return builds[0]
 }
 
 /**
@@ -439,10 +491,16 @@ function allCopiesBound(
  * Whether a covenant's 6-piece bonus is Team Unique. A second copy of such a
  * set on the same team does nothing, so it may only be worn once per team.
  * Read from the set text rather than a hand list so new covenants are covered.
+ * The Korean text (Info.kr) says "파티 유일" or "팀 유일"; the English text
+ * sometimes wraps the keyword in braces ("{Team Unique}.").
  */
 export function isTeamUniqueCovenant(covenantId: string): boolean {
   const cov = getCovenants()[covenantId]
-  return !!cov?.setEffects?.some((e) => /^Team Unique\b/i.test(e.descriptionTemplate ?? ''))
+  if (!cov) return false
+  if (cov.setEffectsKo?.length) {
+    return cov.setEffectsKo.some((e) => /^\s*(팀|파티)\s*(유일|고유)/.test(e.text ?? ''))
+  }
+  return !!cov.setEffects?.some((e) => /^\{?Team Unique\b/i.test(e.descriptionTemplate ?? ''))
 }
 
 export function recommendCovenant(
@@ -767,6 +825,9 @@ export function reserveBisWheels(
       if (!awakener) continue
       const role = awakener.annotation?.teamRoles?.[0] ?? 'flex'
       for (const rec of recommendedWheelsFor(awakener, role)) {
+        // An Info.kr guide's substitute is a fallback, not a claim: reserving
+        // it would keep a generic wheel (아쿠트의 봄) from teammates who need it.
+        if (rec.substitute) continue
         for (const wheelId of rec.wheelIds) {
           if (!getWheelEntry(roster, wheelId).owned) continue
           if (!reserved.has(wheelId)) reserved.set(wheelId, id)

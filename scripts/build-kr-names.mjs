@@ -31,7 +31,7 @@ async function loadInfoKr(file) {
   return res.json()
 }
 async function loadDb(file) {
-  const raw = JSON.parse(await readFile(path.join(ROOT, 'db', file), 'utf8'))
+  const raw = JSON.parse(await readFile(path.join(ROOT, 'db', 'legacy', file), 'utf8'))
   return Array.isArray(raw) ? raw : Object.values(raw)
 }
 
