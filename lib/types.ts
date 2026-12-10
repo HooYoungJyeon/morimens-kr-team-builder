@@ -136,7 +136,8 @@ export interface SkeyBuildVariant {
   id: string
   label: string
   recommendedCovenantIds: string[]
-  recommendedWheels: Array<{ wheelIds: string[]; tier: WheelTier }>
+  /** `substitute`: an Info.kr guide alternate, ranked after the BiS list. */
+  recommendedWheels: Array<{ wheelIds: string[]; tier: WheelTier; substitute?: boolean }>
   substatPriorityGroups: string[][]
   recommendedWheelMainstats: string[]
 }

@@ -209,16 +209,31 @@ function talentsFromInfoKr(id, name, e, g) {
   })
 }
 
-/** Info.kr's guide-based recommended setting, in the engine's build shape. */
-export function buildFromSettings(awakenerId, settingsList, wheelId, covenantId) {
+/**
+ * Info.kr's guide-based recommended setting, in the engine's build shape.
+ * @param {string} awakenerId
+ * @param {any[]} settingsList
+ * @param {(id: string) => string | null} wheelId
+ * @param {(id: string) => string | null} covenantId
+ * @param {(wheelId: string) => boolean} [isHighRarity]
+ */
+export function buildFromSettings(awakenerId, settingsList, wheelId, covenantId, isHighRarity = () => false) {
   if (!settingsList?.length) return null
+  // The tier follows the wheel's own rarity, not the guide's slot: guides
+  // often put an SSR in the "SR" slot (e.g. Miriam's 끝나지 않는 계산).
+  const tierOf = (id, main) => (isHighRarity(id) ? (main ? 'BIS_SSR' : 'ALT_SSR') : main ? 'BIS_SR' : 'GOOD')
   const builds = settingsList.map((s, i) => {
     const wheels = []
-    for (const [key, tier] of [['myeongryun_ssr', 'BIS_SSR'], ['myeongryun_sr', 'BIS_SR'], ['myeongryun', 'BIS_SSR']]) {
+    for (const key of ['myeongryun_ssr', 'myeongryun_sr', 'myeongryun']) {
       const slot = s[key]
       if (!slot?.main_id) continue
       const ids = [slot.main_id, ...(slot.substitutes ?? [])].map(wheelId).filter(Boolean)
-      if (ids.length) wheels.push({ wheelIds: [ids[0]], tier }, ...(ids.length > 1 ? [{ wheelIds: ids.slice(1), tier: tier === 'BIS_SR' ? 'GOOD' : 'ALT_SSR' }] : []))
+      ids.forEach((id, j) => {
+        const tier = tierOf(id, j === 0)
+        const last = wheels[wheels.length - 1]
+        if (j > 0 && last?.tier === tier && last.substitute) last.wheelIds.push(id)
+        else wheels.push({ wheelIds: [id], tier, ...(j > 0 ? { substitute: true } : {}) })
+      })
     }
     const covenants = [s.covenant?.main_id, ...(s.covenant?.substitutes ?? [])].map(covenantId).filter(Boolean)
     return {
@@ -282,6 +297,8 @@ export function buildDb({ infoKr: src, legacy, idMap, annotations }) {
   const covIds = new Set(src.covenants.map((c) => c.english_name))
   const wheelId = (infoId) => (wheelIds.has(infoId) ? wheelLegacy[infoId] ?? `ikr-${infoId}` : null)
   const covenantId = (infoId) => (covIds.has(infoId) ? covLegacy[infoId] ?? `ikr-${infoId}` : null)
+  const wheelGrade = Object.fromEntries(src.wheels.map((w) => [wheelId(w.english_name), String(w.grade ?? '').toUpperCase()]))
+  const highRarityWheel = (id) => wheelGrade[id] === 'SSR'
 
   // --- Awakeners ----------------------------------------------------------
   const awakeners = {}
@@ -341,9 +358,10 @@ export function buildDb({ infoKr: src, legacy, idMap, annotations }) {
       rec.substatsLv1 = { ...(old?.substatsLv1 ?? {}), ...stats.substats }
     }
     rec.ko = koreanTexts(e)
-    rec.infoKrBuild = buildFromSettings(id, src.settings[c.id], wheelId, covenantId)
-    // New characters use Info.kr's setting right away. For known ones the
-    // engine keeps the legacy build until it switches over as a reviewed step.
+    rec.infoKrBuild = buildFromSettings(id, src.settings[c.id], wheelId, covenantId, highRarityWheel)
+    // New characters use Info.kr's setting as their build. Known ones keep the
+    // SKeyDB build (substat priorities, viability); the engine reads
+    // infoKrBuild directly to rank wheels (lib/assign.ts pickInfoKrVariant).
     if (!old && rec.infoKrBuild) rec.build = rec.infoKrBuild
 
     // The annotation embedded in the legacy record is the maintained copy

@@ -75,21 +75,71 @@ function recommendedWheelsFor(
   role?: string
 ): { tier: WheelTier; wheelIds: string[] }[] {
   const bis = pickBisVariant(awakener.id, role)
-  if (bis && bis.wheels.length) {
-    return bis.wheels.map((w) => ({ tier: normTier(w.tier), wheelIds: [w.wheelId] }))
+  const base =
+    bis && bis.wheels.length
+      ? bis.wheels.map((w) => ({ tier: normTier(w.tier), wheelIds: [w.wheelId] }))
+      : (primaryVariant(awakener)?.recommendedWheels ?? []).map((r) => ({
+          tier: r.tier,
+          wheelIds: r.wheelIds,
+        }))
+  const kr = pickInfoKrVariant(awakener, role)?.recommendedWheels ?? []
+  if (!kr.length) return base
+  // The guide's main picks go first and its substitutes last. The tier sort
+  // downstream is stable, so within a tier Info.kr's main pick stays ahead of
+  // the BiS one, and the BiS alternates stay ahead of Info.kr's substitutes.
+  // A main pick that is another character's signature wheel counts as a
+  // substitute: real clears rarely follow those (Miriam's guide names Murphy's
+  // 어둠 속의 안식, while 36% of her clears wear her own 신앙의 힘 and 0% that).
+  const wheels = getWheels()
+  const othersSignature = (id: string) => {
+    const owner = wheels[id]?.ownerAwakenerId
+    return !!owner && owner !== awakener.id
   }
-  const variant = primaryVariant(awakener)
-  return (variant?.recommendedWheels ?? []).map((r) => ({
-    tier: r.tier,
-    wheelIds: r.wheelIds,
-  }))
+  const isMain = (r: (typeof kr)[number]) => !r.substitute && !r.wheelIds.some(othersSignature)
+  const seen = new Set<string>()
+  const out: { tier: WheelTier; wheelIds: string[] }[] = []
+  const mains = kr.filter(isMain)
+  const subs = kr.filter((r) => !isMain(r))
+  for (const r of [...mains, ...base, ...subs]) {
+    const ids = r.wheelIds.filter((id) => !seen.has(id))
+    ids.forEach((id) => seen.add(id))
+    if (ids.length) out.push({ tier: r.tier, wheelIds: ids })
+  }
+  return out
 }
 
-// Recommended covenant ids for a unit, BiS-first.
+// Recommended covenant ids for a unit, BiS-first. Info.kr's covenant picks are
+// not merged in: tried both ahead of and behind BiS, and either way the
+// assigned covenants matched real D-Tide clears slightly worse.
 function recommendedCovenantsFor(awakener: EnrichedAwakener, role?: string): string[] {
   const bis = pickBisVariant(awakener.id, role)
   if (bis && bis.covenants.length) return bis.covenants.map((c) => c.covenantId)
   return primaryVariant(awakener)?.recommendedCovenantIds ?? []
+}
+
+/**
+ * The Info.kr setting (hand-curated from Korean community guides) that fits
+ * the role. Its wheel picks go ahead of the Mythag BiS tables because they
+ * match real D-Tide clears better: in season 75 its first wheel is among the
+ * three most-used wheels for 39 of 62 characters (BiS: 32), and across 42 test
+ * rosters the share of assigned wheels seen in real clears rose from 67% to
+ * 72%. See docs/kr/character-db.md.
+ */
+const KR_DPS_LABEL = /딜/
+const KR_SUPPORT_LABEL = /탱|서폿|서포|힐|죽음 저항|죽저|은열쇠|셔틀|디버퍼|인장|영역 숙련/
+export function pickInfoKrVariant(
+  awakener: EnrichedAwakener,
+  role?: string
+): SkeyBuildVariant | null {
+  const builds = awakener.infoKrBuild?.builds ?? []
+  if (!builds.length) return null
+  if (builds.length === 1) return builds[0]
+  const wantsDps = !!role && /dps|carry/i.test(role)
+  const dps = builds.find((b) => KR_DPS_LABEL.test(b.label))
+  const sup = builds.find((b) => KR_SUPPORT_LABEL.test(b.label) && !KR_DPS_LABEL.test(b.label))
+  if (wantsDps && dps) return dps
+  if (!wantsDps && sup) return sup
+  return builds[0]
 }
 
 /**
