@@ -1,0 +1,73 @@
+# Weekly check that the team builder's character DB is still current.
+#
+# Pulls the latest SKeyDB data and Info.kr Korean names into the runner (not
+# into the repo), runs the tests against it, and opens or updates a GitHub
+# issue when there are new characters or gear, or when something would break.
+# Nothing is committed: applying an update stays a reviewed change.
+name: Check character DB
+
+on:
+  schedule:
+    - cron: "0 21 * * 0" # Monday 06:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Sync SKeyDB into the working tree
+        run: node scripts/sync-skeydb.mjs
+      - name: Compare with the committed DB
+        id: drift
+        run: |
+          {
+            echo "### 항목 수"
+            node scripts/db-drift-report.mjs
+          } > report.md
+      - name: Check Korean names
+        id: names
+        continue-on-error: true
+        run: node scripts/build-kr-names.mjs --check > names.log 2>&1
+      - name: Run tests against the new data
+        id: tests
+        continue-on-error: true
+        run: npx vitest run > tests.log 2>&1
+      - name: Open or update the issue
+        if: steps.drift.outputs.added != '0' || steps.names.outcome == 'failure' || steps.tests.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "최신 SKeyDB·Info.kr 데이터로 점검한 결과예요. 저장소에는 아직 반영하지 않았어요."
+            echo
+            cat report.md
+            echo
+            echo "### 한국어 이름 매칭: ${{ steps.names.outcome }}"
+            echo '```'
+            tail -n 20 names.log
+            echo '```'
+            echo "### 테스트: ${{ steps.tests.outcome }}"
+            echo '```'
+            grep -E "FAIL|✗|×|Tests " tests.log | tail -n 20
+            echo '```'
+            echo
+            echo "실행 기록: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          } > body.md
+          title="캐릭터 DB 업데이트 점검 필요"
+          number=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file body.md
+          else
+            gh issue create --title "$title" --body-file body.md
+          fi
