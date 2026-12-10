@@ -1,11 +1,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-// @ts-expect-error plain ESM build scripts, no type declarations
 import { makeFixture } from '../scripts/dtide/fixture.mjs'
-// @ts-expect-error plain ESM build scripts, no type declarations
 import { aggregate } from '../scripts/dtide/build.mjs'
-// @ts-expect-error plain ESM build scripts, no type declarations
 import { decodeUsage, fnv1a as fnvScript, covenantKey } from '../scripts/dtide/usage-codec.mjs'
 import {
   characterUsage,
@@ -42,7 +39,8 @@ describe('D-Tide stats build', () => {
     const row = decoded[0].rows[0]
     expect(row.members).toHaveLength(4)
     expect(row.members.some((m: { characterId: string }) => m.characterId === decoded[0].characterId)).toBe(true)
-    const withCov = decoded.flatMap((s: { rows: { members: unknown[] }[] }) => s.rows.flatMap((r) => r.members)).find((m: { covenant: unknown }) => m.covenant)
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const withCov = decoded.flatMap((s: any) => s.rows.flatMap((r: any) => r.members)).find((m: any) => m.covenant)
     expect(covenantKey(withCov)).toMatch(/^covenant_[^:]+:\d/)
   })
 
@@ -80,7 +78,7 @@ describe('D-Tide stats build', () => {
     const { summary, settings } = build()
     const s = summary as DtideSummary
     const top = partyRows(s, { zone: null, grade: null, include: [], owned: null, maxEnlighten: null })[0]
-    const found: TeamSettings = settings[shardOf(top.key)][top.key]
+    const found = (settings as Record<string, TeamSettings>[])[shardOf(top.key)][top.key]
     expect(found).toBeDefined()
     for (const id of top.members) {
       const m = found.members[id]

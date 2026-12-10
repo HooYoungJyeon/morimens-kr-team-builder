@@ -156,7 +156,7 @@ function MemberCard({
         </ul>
         {m.m.length > 0 && (
           <button onClick={() => setDetail(!detail)} className="mt-1.5 text-[11px] text-[var(--gold)] hover:text-[var(--gold-bright)]">
-            {detail ? "계약 옵션 접기" : "계약 옵션 보기"}
+            {detail ? "주옵·부옵 접기" : "주옵·부옵 보기"}
           </button>
         )}
         {detail && (
