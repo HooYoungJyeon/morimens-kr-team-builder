@@ -1,0 +1,157 @@
+{
+  "source": "Morimens.Info.kr (CC BY-NC-SA 4.0) + db/legacy (SKeyDB snapshot)",
+  "newAwakeners": [],
+  "newWheels": [],
+  "newCovenants": [],
+  "diffs": [
+    {
+      "kind": "awakener",
+      "id": "awakener-0062",
+      "field": "statScaling",
+      "infoKr": {
+        "CON": 1.65,
+        "ATK": 1.05,
+        "DEF": 1.15
+      }
+    },
+    {
+      "kind": "awakener",
+      "id": "awakener-0061",
+      "field": "statScaling",
+      "infoKr": {
+        "CON": 1.55,
+        "ATK": 1.9,
+        "DEF": 1.6
+      }
+    },
+    {
+      "kind": "awakener",
+      "id": "awakener-0063",
+      "field": "statScaling",
+      "infoKr": {
+        "CON": 1.85,
+        "ATK": 2.15,
+        "DEF": 1.2
+      }
+    },
+    {
+      "kind": "awakener",
+      "id": "awakener-0058",
+      "field": "statScaling",
+      "infoKr": {
+        "CON": 2,
+        "ATK": 1.45,
+        "DEF": 1.95
+      }
+    },
+    {
+      "kind": "awakener",
+      "id": "awakener-0060",
+      "field": "statScaling",
+      "infoKr": {
+        "CON": 1,
+        "ATK": 1.2,
+        "DEF": 1.65
+      }
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0014",
+      "field": "ownerAwakenerId",
+      "legacy": "awakener-0042",
+      "infoKr": "awakener-0020"
+    }
+  ],
+  "infoKrGaps": [
+    {
+      "kind": "wheel",
+      "id": "wheel-0170",
+      "field": "owner",
+      "kept": "awakener-0029"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0058",
+      "field": "owner",
+      "kept": "awakener-0009"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0054",
+      "field": "owner",
+      "kept": "awakener-0005"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0032",
+      "field": "owner",
+      "kept": "awakener-0049"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0110",
+      "field": "owner",
+      "kept": "awakener-0012"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0101",
+      "field": "owner",
+      "kept": "awakener-0046"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0093",
+      "field": "owner",
+      "kept": "awakener-0029"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0102",
+      "field": "owner",
+      "kept": "awakener-0034"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0095",
+      "field": "owner",
+      "kept": "awakener-0044"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0099",
+      "field": "owner",
+      "kept": "awakener-0048"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0098",
+      "field": "owner",
+      "kept": "awakener-0032"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0097",
+      "field": "owner",
+      "kept": "awakener-0019"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0104",
+      "field": "owner",
+      "kept": "awakener-0047"
+    },
+    {
+      "kind": "wheel",
+      "id": "wheel-0106",
+      "field": "owner",
+      "kept": "awakener-0018"
+    }
+  ],
+  "pendingAnnotation": [],
+  "counts": {
+    "awakeners": 63,
+    "wheels": 153,
+    "covenants": 24
+  }
+}

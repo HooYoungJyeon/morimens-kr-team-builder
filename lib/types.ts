@@ -255,11 +255,26 @@ export interface AwakenerAnnotation {
 // Enriched awakener (base + annotation merged)
 // ---------------------------------------------------------------------------
 
+export interface InfoKrTexts {
+  skills: { type: string; name: string; cost: { type?: string; value?: number } | null; effect: string; levels: Record<string, unknown>[]; breakthroughs: Record<string, unknown>[] }[]
+  enlighten: { name: string; effect: string; cost: { type?: string; value?: number } | null }[]
+  traits: { name: string; effect: string; levelRange: string | null }[]
+}
+
 export interface EnrichedAwakener {
   id: string
   name: string
   /** Original English name, kept when APP_LOCALE=ko swaps `name` to Korean. */
   nameEn?: string
+  /** Korean name from Morimens.Info.kr (scripts/build-db.mjs). */
+  nameKo?: string
+  /** Morimens.Info.kr character ID. */
+  infoKrId?: string
+  clientId?: number | null
+  /** Korean skill, enlighten and trait text from Info.kr, for display. */
+  ko?: InfoKrTexts | null
+  /** Info.kr's guide-based recommended settings, in the build shape. */
+  infoKrBuild?: SkeyBuild | null
   realm: Realm
   type: AwakenerType
   faction: string
@@ -305,6 +320,10 @@ export interface EnrichedWheel {
   name: string
   /** Original English name, kept when APP_LOCALE=ko swaps `name` to Korean. */
   nameEn?: string
+  nameKo?: string
+  /** Korean effect text from Info.kr. */
+  descriptionKo?: string
+  infoKrId?: string
   rarity: Rarity
   realm: string
   mainstatKey: string
@@ -337,6 +356,11 @@ export interface EnrichedCovenant {
   name: string
   /** Original English name, kept when APP_LOCALE=ko swaps `name` to Korean. */
   nameEn?: string
+  nameKo?: string
+  /** Korean 3-set and 6-set effect text from Info.kr. */
+  setEffectsKo?: { set: number; text: string }[]
+  tagsKo?: string[]
+  infoKrId?: string
   setEffects: CovenantSetEffect[]
   setBonuses?: number[]
   acquisitionSource?: string

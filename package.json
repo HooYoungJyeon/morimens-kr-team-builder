@@ -12,6 +12,8 @@
     "sync": "node scripts/sync-skeydb.mjs",
     "sync:kr": "node scripts/build-kr-names.mjs",
     "sync:kr:check": "node scripts/build-kr-names.mjs --check",
+    "sync:db": "node scripts/build-db.mjs",
+    "sync:db:check": "node scripts/build-db.mjs --check",
     "sync:usage": "node scripts/build-usage-stats.mjs",
     "sync:tokens": "node scripts/sync-lineup-tokens.mjs",
     "sync:tokens:check": "node scripts/sync-lineup-tokens.mjs --check",
