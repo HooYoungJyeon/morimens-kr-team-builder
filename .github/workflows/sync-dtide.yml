@@ -1,0 +1,53 @@
+# Refresh the D-Tide (융재금구) statistics once a day.
+#
+# Downloads Morimens.Info.kr's public clear records (only the characters whose
+# snapshot changed since the last run, using the cached copy), rebuilds the
+# small files under public/dtide/, and commits them when they changed. The
+# commit triggers a normal Vercel deployment.
+name: Sync D-Tide stats
+
+on:
+  schedule:
+    - cron: "30 20 * * *" # 05:30 KST
+  workflow_dispatch:
+  push:
+    branches: ["kr/step3-dtide-stats"]
+    paths: ["scripts/dtide/**", ".github/workflows/sync-dtide.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-dtide-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Restore raw snapshots
+        uses: actions/cache@v4
+        with:
+          path: .cache/dtide
+          key: dtide-raw-${{ github.run_id }}
+          restore-keys: dtide-raw-
+      - name: Fetch changed snapshots
+        run: node scripts/dtide/fetch.mjs
+      - name: Build statistics
+        run: node scripts/dtide/build.mjs
+      - name: Commit if changed
+        run: |
+          git add public/dtide
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update D-Tide stats"
+          git push

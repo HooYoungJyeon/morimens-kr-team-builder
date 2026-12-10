@@ -13,6 +13,7 @@
     "sync:kr": "node scripts/build-kr-names.mjs",
     "sync:kr:check": "node scripts/build-kr-names.mjs --check",
     "sync:usage": "node scripts/build-usage-stats.mjs",
+    "sync:dtide": "node scripts/dtide/fetch.mjs && node scripts/dtide/build.mjs",
     "sync:tokens": "node scripts/sync-lineup-tokens.mjs",
     "sync:tokens:check": "node scripts/sync-lineup-tokens.mjs --check",
     "verify:tokens": "node scripts/verify-lineup-tokens.mjs",
